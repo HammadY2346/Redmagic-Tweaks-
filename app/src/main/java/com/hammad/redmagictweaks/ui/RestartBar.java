@@ -72,7 +72,7 @@ final class RestartBar {
             s = new StringBuilder("Update installed: reboot the phone to load it");
             if (!parts.isEmpty()) s.append(" (Restart only reloads ").append(join(parts)).append("; game and system tweaks need the reboot)");
         }
-        text.setText(s);
+        text.setText(com.hammad.redmagictweaks.RussianText.t(s));
         if (!parts.isEmpty()) {
             action.setText("Restart");
             action.setOnClickListener(v -> restart());
