@@ -67,7 +67,7 @@ public class CategoryActivity extends BaseActivity {
 
     private static final class Row {
         final int type; final String text; final Catalog.Item item; final boolean first, last;
-        Row(int type, String text, Catalog.Item item, boolean first, boolean last) { this.type = type; this.text = text; this.item = item; this.first = first; this.last = last; }
+        Row(int type, String text, Catalog.Item item, boolean first, boolean last) { this.type = type; this.text = com.hammad.redmagictweaks.RussianText.t(text); this.item = item; this.first = first; this.last = last; }
     }
     private final List<Row> rows = new ArrayList<>();
     /** New settings shown on this visit: they keep their "NEW" badge until the page is left (WhatsNew). */
