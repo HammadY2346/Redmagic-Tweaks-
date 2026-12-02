@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="language">App language</string>
+    <string name="language_system">System default</string>
+    <string name="language_english">English</string>
+    <string name="language_russian">Русский</string>
     <string name="xposed_description">One UI 8 look and tweaks for REDMAGIC phones (NX789J, RedMagic OS 11): status bar, Control Center, lock screen, launcher and recent apps, Game Space, charging and fingerprint animations.</string>
     <string name="status_active">Module active</string>
     <string name="status_inactive">Module not active — enable the module in LSPosed and reboot</string>
