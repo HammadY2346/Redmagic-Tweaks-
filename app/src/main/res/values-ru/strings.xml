@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="xposed_description">Оформление One UI 8 и твики для смартфонов REDMAGIC (NX789J, RedMagic OS 11): строка состояния, Центр управления, экран блокировки, лаунчер и недавние приложения, Игровое пространство, анимации зарядки и отпечатка пальца.</string>
+    <string name="status_active">Модуль активен</string>
+    <string name="status_inactive">Модуль не активен — включите модуль в LSPosed и перезагрузите устройство</string>
+    <string name="status_scope_hint">Область применения: отметьте все приложения из списка в LSPosed, затем перезапустите их (или перезагрузите смартфон).</string>
+    <string name="logs">Журнал</string>
+    <string name="log_empty">Записей пока нет. Откройте приложение с хуками (Игровое пространство, Лаунчер…) и вернитесь сюда.</string>
+    <string name="clear">Очистить</string>
+    <string name="share">Поделиться</string>
+    <string name="copy">Копировать</string>
+    <string name="log_share_txt">Отправить как .txt</string>
+    <string name="log_save_txt">Сохранить .txt в Загрузки</string>
+    <string name="log_switch">Запись журнала</string>
+    <string name="log_on">Вкл.: твики записывают сюда свои действия</string>
+    <string name="log_off">Выкл.: ничего не записывается (ошибки по-прежнему идут в лог LSPosed)</string>
+    <string name="log_off_empty">Запись журнала отключена. Включите переключатель выше, затем выполните нужное действие для проверки.</string>
+    <string name="restart_hint">Изменения вступят в силу после перезапуска приложения (остановите его принудительно или перезагрузите смартфон).</string>
+    <string name="enabled_of">Включено: %1$d из %2$d</string>
+    <string name="all">Все</string>
+    <string name="errors">Ошибки</string>
+    <string name="hooks">Хуки</string>
+</resources>
