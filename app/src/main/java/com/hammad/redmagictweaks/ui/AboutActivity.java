@@ -115,7 +115,7 @@ public class AboutActivity extends BaseActivity {
 
     private TextView text(String s, float sp, int color, int weight, int gravity, int topDp) {
         TextView t = new TextView(this);
-        t.setText(s);
+        t.setText(com.hammad.redmagictweaks.RussianText.t(s));
         t.setTextSize(sp);
         t.setTextColor(getColor(color));
         t.setGravity(gravity);
