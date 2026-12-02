@@ -56,6 +56,10 @@ public final class Entry implements IXposedHookLoadPackage, IXposedHookZygoteIni
             XposedHelpers.findAndHookMethod(Application.class, "attach", Context.class, new XC_MethodHook() {
                 @Override protected void afterHookedMethod(MethodHookParam p) {
                     try { Lx.attach((Context) p.args[0]); } catch (Throwable ignored) { }
+                    if ("cn.nubia.gamelauncher".equals(pkg) || "cn.nubia.gameassist".equals(pkg)) {
+                        try { GsProbe.start(pkg, lp.classLoader, (Context) p.args[0]); }
+                        catch (Throwable t) { Lx.e("Game Space probe start", t); }
+                    }
                 }
             });
         } catch (Throwable t) { Lx.e("Application.attach hook", t); }
