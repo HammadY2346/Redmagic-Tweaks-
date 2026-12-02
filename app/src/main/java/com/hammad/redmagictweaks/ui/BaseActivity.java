@@ -40,6 +40,7 @@ public abstract class BaseActivity extends AppCompatActivity {
 
     @Override public void setContentView(int layoutResID) {
         super.setContentView(layoutResID);
+        com.hammad.redmagictweaks.RussianText.apply(findViewById(android.R.id.content));
         Ui.fonts(findViewById(android.R.id.content));
         android.view.View col = findViewById(R.id.collapsing);
         if (col instanceof com.google.android.material.appbar.CollapsingToolbarLayout) {
@@ -52,6 +53,7 @@ public abstract class BaseActivity extends AppCompatActivity {
 
     @Override protected void onResume() {
         super.onResume();
+        com.hammad.redmagictweaks.RussianText.apply(findViewById(android.R.id.content));
         if (restartBar != null) restartBar.update();
         com.hammad.redmagictweaks.ModuleUpdate.check(this);
     }
