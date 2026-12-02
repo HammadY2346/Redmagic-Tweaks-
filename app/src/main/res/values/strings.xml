@@ -1,6 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="language">App language</string>
+    <string name="menu_advanced">Show advanced settings</string>
+    <string name="menu_detailed">Detailed mode (show descriptions)</string>
+    <string name="menu_oneui_home">I use One UI Home (hide stock launcher &amp; recents)</string>
+    <string name="menu_new_badges">NEW badges…</string>
+    <string name="menu_export_icons">Export app icons (for a theme)</string>
+    <string name="menu_global">Global tweaks only (hide China-only)</string>
+    <string name="menu_restart_sysui">Restart System UI</string>
+    <string name="menu_restart_all">Restart all tweaked apps</string>
+    <string name="menu_soft_reboot">Soft reboot</string>
+    <string name="menu_reboot">Reboot</string>
+    <string name="menu_reset_all">Reset all settings…</string>
+    <string name="menu_setup">Setup guide</string>
+    <string name="menu_reset_page">Reset this page to stock…</string>
     <string name="language_system">System default</string>
     <string name="language_english">English</string>
     <string name="language_russian">Русский</string>
