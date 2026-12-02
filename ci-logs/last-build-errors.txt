@@ -1,66 +1,151 @@
-43:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/RestartBar.java:75: error: incompatible types: StringBuilder cannot be converted to String
-46:Note: Some input files use or override a deprecated API.
-47:Note: Recompile with -Xlint:deprecation for details.
-48:Note: /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/ThemeStoreHooks.java uses unchecked or unsafe operations.
-49:Note: Recompile with -Xlint:unchecked for details.
-50:Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-53:> Task :app:compilePublicReleaseJavaWithJavac FAILED
-58:* What went wrong:
-66:BUILD FAILED in 1m 31s
-
-Welcome to Gradle 8.7!
-
-Here are the highlights of this release:
- - Compiling and testing with Java 22
- - Cacheable Groovy script compilation
- - New methods in lazy collection properties
-
-For more details see https://docs.gradle.org/8.7/release-notes.html
-
-To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.7/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
-Daemon will be stopped at the end of the build 
-> Task :app:preBuild UP-TO-DATE
-> Task :app:prePublicReleaseBuild UP-TO-DATE
-> Task :app:generatePublicReleaseBuildConfig
-> Task :app:javaPreCompilePublicRelease
-> Task :app:checkPublicReleaseAarMetadata
-> Task :app:generatePublicReleaseResValues
-> Task :app:mapPublicReleaseSourceSetPaths
-> Task :app:generatePublicReleaseResources
-> Task :app:packagePublicReleaseResources
-> Task :app:mergePublicReleaseResources
-> Task :app:createPublicReleaseCompatibleScreenManifests
-> Task :app:extractDeepLinksPublicRelease
-> Task :app:parsePublicReleaseLocalResources
-> Task :app:processPublicReleaseMainManifest
-> Task :app:processPublicReleaseManifest
-> Task :app:extractProguardFiles
-> Task :app:processPublicReleaseManifestForPackage
-> Task :app:mergePublicReleaseJniLibFolders
-> Task :app:mergePublicReleaseNativeLibs NO-SOURCE
-> Task :app:stripPublicReleaseDebugSymbols NO-SOURCE
-> Task :app:extractPublicReleaseNativeSymbolTables NO-SOURCE
-> Task :app:mergePublicReleaseNativeDebugMetadata NO-SOURCE
-> Task :app:desugarPublicReleaseFileDependencies
-> Task :app:mergePublicReleaseStartupProfile
-> Task :app:checkPublicReleaseDuplicateClasses
-> Task :app:mergePublicReleaseArtProfile
-> Task :app:processPublicReleaseResources
-> Task :app:mergeExtDexPublicRelease
-
-> Task :app:compilePublicReleaseJavaWithJavac
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/RestartBar.java:75: error: incompatible types: StringBuilder cannot be converted to String
-        text.setText(com.hammad.redmagictweaks.RussianText.t(s));
-                                                             ^
-Note: Some input files use or override a deprecated API.
-Note: Recompile with -Xlint:deprecation for details.
-Note: /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/ThemeStoreHooks.java uses unchecked or unsafe operations.
-Note: Recompile with -Xlint:unchecked for details.
-Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1 error
+52:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:335: error: '}' expected
+55:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:335: error: ';' expected
+58:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:335: error: ';' expected
+61:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:335: error: illegal start of type
+64:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:335: error: <identifier> expected
+67:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:336: error: not a statement
+70:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:336: error: ';' expected
+73:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:336: error: illegal start of type
+76:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:336: error: <identifier> expected
+79:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:337: error: not a statement
+82:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:337: error: ';' expected
+85:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:339: error: class, interface, enum, or record expected
+88:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:343: error: class, interface, enum, or record expected
+91:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:344: error: class, interface, enum, or record expected
+94:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:346: error: class, interface, enum, or record expected
+97:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:347: error: class, interface, enum, or record expected
+100:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:348: error: class, interface, enum, or record expected
+103:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:349: error: class, interface, enum, or record expected
+106:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:350: error: class, interface, enum, or record expected
+109:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:351: error: class, interface, enum, or record expected
+112:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:353: error: class, interface, enum, or record expected
+115:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:355: error: class, interface, enum, or record expected
+118:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:357: error: class, interface, enum, or record expected
+121:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:358: error: class, interface, enum, or record expected
+124:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:359: error: class, interface, enum, or record expected
+127:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:360: error: class, interface, enum, or record expected
+130:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:361: error: class, interface, enum, or record expected
+133:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:364: error: class, interface, enum, or record expected
+136:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:364: error: class, interface, enum, or record expected
+139:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:364: error: class, interface, enum, or record expected
+142:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:365: error: class, interface, enum, or record expected
+145:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:368: error: class, interface, enum, or record expected
+148:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:370: error: class, interface, enum, or record expected
+151:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:371: error: class, interface, enum, or record expected
+154:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:371: error: class, interface, enum, or record expected
+157:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:371: error: class, interface, enum, or record expected
+160:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:372: error: class, interface, enum, or record expected
+163:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:373: error: class, interface, enum, or record expected
+168:> Task :app:compilePublicReleaseJavaWithJavac FAILED
+173:* What went wrong:
+181:BUILD FAILED in 1m 24s
+                                                                                                                                                ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:335: error: <identifier> expected
+            {"Skip the APK scan","Пропустить проверку APK"},{"Hide "install from the store" prompt","Скрыть предложение установить из магазина"},
+                                                                                                                                                 ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:336: error: not a statement
+            {"Hide risk / fraud warnings","Скрыть предупреждения о риске / мошенничестве"},
+             ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:336: error: ';' expected
+            {"Hide risk / fraud warnings","Скрыть предупреждения о риске / мошенничестве"},
+                                         ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:336: error: illegal start of type
+            {"Hide risk / fraud warnings","Скрыть предупреждения о риске / мошенничестве"},
+                                                                                          ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:336: error: <identifier> expected
+            {"Hide risk / fraud warnings","Скрыть предупреждения о риске / мошенничестве"},
+                                                                                           ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:337: error: not a statement
+            {"Hide pure-mode switch","Скрыть переключатель чистого режима"}
+             ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:337: error: ';' expected
+            {"Hide pure-mode switch","Скрыть переключатель чистого режима"}
+                                    ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:339: error: class, interface, enum, or record expected
+        for (String[] p : finalFeatureLabels) TEXT.put(p[0], p[1]);
+        ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:343: error: class, interface, enum, or record expected
+    }
+    ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:344: error: class, interface, enum, or record expected
+    public static String t(String value) {
+                  ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:346: error: class, interface, enum, or record expected
+        String translated = TEXT.get(value);
+        ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:347: error: class, interface, enum, or record expected
+        if (translated != null) return translated;
+        ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:348: error: class, interface, enum, or record expected
+        String trimmed = value.trim();
+        ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:349: error: class, interface, enum, or record expected
+        translated = TEXT.get(trimmed);
+        ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:350: error: class, interface, enum, or record expected
+        return translated == null ? value : value.replace(trimmed, translated);
+        ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:351: error: class, interface, enum, or record expected
+    }
+    ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:353: error: class, interface, enum, or record expected
+    public static void apply(View root) {
+                  ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:355: error: class, interface, enum, or record expected
+        if (root instanceof TextView) {
+        ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:357: error: class, interface, enum, or record expected
+            CharSequence value = tv.getText();
+            ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:358: error: class, interface, enum, or record expected
+            if (value instanceof String) tv.setText(t((String) value));
+            ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:359: error: class, interface, enum, or record expected
+            CharSequence description = tv.getContentDescription();
+            ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:360: error: class, interface, enum, or record expected
+            if (description instanceof String) tv.setContentDescription(t((String) description));
+            ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:361: error: class, interface, enum, or record expected
+        }
+        ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:364: error: class, interface, enum, or record expected
+            for (int i = 0; i < group.getChildCount(); i++) apply(group.getChildAt(i));
+            ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:364: error: class, interface, enum, or record expected
+            for (int i = 0; i < group.getChildCount(); i++) apply(group.getChildAt(i));
+                            ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:364: error: class, interface, enum, or record expected
+            for (int i = 0; i < group.getChildCount(); i++) apply(group.getChildAt(i));
+                                                       ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:365: error: class, interface, enum, or record expected
+        }
+        ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:368: error: class, interface, enum, or record expected
+    public static String[] choices(String[] values) {
+                  ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:370: error: class, interface, enum, or record expected
+        String[] out = values.clone();
+        ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:371: error: class, interface, enum, or record expected
+        for (int i = 0; i < out.length; i++) out[i] = t(out[i]);
+        ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:371: error: class, interface, enum, or record expected
+        for (int i = 0; i < out.length; i++) out[i] = t(out[i]);
+                        ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:371: error: class, interface, enum, or record expected
+        for (int i = 0; i < out.length; i++) out[i] = t(out[i]);
+                                        ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:372: error: class, interface, enum, or record expected
+        return out;
+        ^
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:373: error: class, interface, enum, or record expected
+    }
+    ^
+38 errors
 
 > Task :app:compilePublicReleaseJavaWithJavac FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796241709354.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796241860274.json
 
 FAILURE: Build failed with an exception.
 
@@ -72,5 +157,5 @@ Execution failed for task ':app:compilePublicReleaseJavaWithJavac'.
 > Run with --info option to get more log output.
 > Run with --scan to get full insights.
 
-BUILD FAILED in 1m 31s
-23 actionable tasks: 23 executed
+BUILD FAILED in 1m 24s
+29 actionable tasks: 29 executed
