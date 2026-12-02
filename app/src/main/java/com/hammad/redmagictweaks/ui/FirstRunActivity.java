@@ -39,7 +39,7 @@ public class FirstRunActivity extends BaseActivity {
     @Override protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_first_run);
-        ((CollapsingToolbarLayout) findViewById(R.id.collapsing)).setTitle("Welcome");
+        ((CollapsingToolbarLayout) findViewById(R.id.collapsing)).setTitle(com.hammad.redmagictweaks.RussianText.t("Welcome"));
         LinearLayout c = findViewById(R.id.content);
         final boolean oneUi = !com.hammad.redmagictweaks.FlavorBits.leftOut("preset_one_ui");   // the public build has no One UI look
         c.addView(text(oneUi ? BuildConfig.APP_NAME + " gives your REDMAGIC a One UI 8 look and " + Catalog.total(this) + " tweaks. Three steps and you're set."
@@ -175,7 +175,7 @@ public class FirstRunActivity extends BaseActivity {
 
     private TextView text(String s, float sp, int color, int weight, int topDp) {
         TextView t = new TextView(this);
-        t.setText(s);
+        t.setText(com.hammad.redmagictweaks.RussianText.t(s));
         t.setTextSize(sp);
         t.setTextColor(getColor(color));
         t.setTypeface(Typeface.create(Typeface.DEFAULT, weight, false));
