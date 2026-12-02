@@ -280,7 +280,7 @@ public final class Catalog {
             .group("Home screen", "launcher_cols", "launcher_rows", "launcher_hotseat", "launcher_hotseat_text", "launcher_two_line", "launcher_circle_scroll",
                     "launcher_rotation", "launcher_folder_cols", "launcher_folder_rows");
         b.cat("gaming", "Gaming", "Game Space, key mapping, fan light", R.drawable.ic_game, false)
-            .group("Game Space", "game_unfreeze", "game_macro_any", "game_combo_speed", "game_tgk_link_all", "game_sr_balance", "game_sr_coexist",
+            .group("Game Space", "game_unfreeze", "game_macro_any", "game_eq_any", "game_combo_speed", "game_tgk_link_all", "game_sr_balance", "game_sr_coexist",
                     "game_no_dialogs", "game_keep_redmagic_time", "game_ai_speed", "game_record_free", "game_active_mode_keep",
                     "game_gfrc_all", "game_gfrc_target", "game_fullscreen", "game_view", "game_view_only_game", "game_view_gs_stretch", "game_view_gs_custom", "game_view_strength", "game_view_games", "game_launch_boost", "game_assist_defer")
             .group("Controls and lights", "key_continuous", "key_xgravity", "light_fan", "light_new_protocol")
