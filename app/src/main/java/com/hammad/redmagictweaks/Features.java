@@ -41,8 +41,8 @@ public final class Features {
         public Feature(String key, String title, String desc) { this(key, title, desc, Type.SWITCH, null, 0); }
         public Feature(String key, String title, String desc, Type type, String[] choices, int def) {
             // the build flavour may rename options and trim descriptions (the public build: no One UI layouts)
-            this.key = key; this.title = title; this.desc = FlavorBits.desc(key, desc); this.type = type;
-            this.choices = FlavorBits.labels(key, choices); this.def = def;
+            this.key = key; this.title = RussianText.t(title); this.desc = RussianText.t(FlavorBits.desc(key, desc)); this.type = type;
+            this.choices = RussianText.choices(FlavorBits.labels(key, choices)); this.def = def;
         }
 
         /** Option {@code i} is offered in this build (the public build hides the One UI looks). */
@@ -57,7 +57,7 @@ public final class Features {
         public final String[] packages;
         public final Feature[] features;
         public Section(String id, String title, String subtitle, int icon, String[] packages, Feature... features) {
-            this.id = id; this.title = title; this.subtitle = subtitle; this.icon = icon; this.packages = packages;
+            this.id = id; this.title = RussianText.t(title); this.subtitle = RussianText.t(subtitle); this.icon = icon; this.packages = packages;
             Feature[] extra = FlavorBits.extraFeatures(id);
             if (extra == null || extra.length == 0) this.features = features;
             else {
