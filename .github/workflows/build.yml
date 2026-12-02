@@ -136,6 +136,13 @@ jobs:
           if [ -n "$RELEASE_TAG" ]; then V="$RELEASE_TAG"; else V="$(git rev-parse --short HEAD)"; fi
           cp app/build/outputs/apk/$FLAVOR/release/app-$FLAVOR-release.apk "out/${APK_NAME}-${V}.apk"
           ls -l out
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.APK_NAME }}-${{ github.sha }}
+          path: out/*.apk
+          if-no-files-found: error
+          retention-days: 14
       - name: Release
         # private: every build is a release; public: only versions (a v* tag, or "release" on a manual run), with release-notes/<version>.md
         # (a private build of another branch, e.g. a compile check, is not released)
