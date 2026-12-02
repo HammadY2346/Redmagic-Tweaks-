@@ -1,12 +1,12 @@
-42:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/RestartBar.java:75: error: incompatible types: StringBuilder cannot be converted to String
-45:Note: Some input files use or override a deprecated API.
-46:Note: Recompile with -Xlint:deprecation for details.
-47:Note: /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/ThemeStoreHooks.java uses unchecked or unsafe operations.
-48:Note: Recompile with -Xlint:unchecked for details.
-49:Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-52:> Task :app:compilePublicReleaseJavaWithJavac FAILED
-57:* What went wrong:
-65:BUILD FAILED in 1m 15s
+56:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/RestartBar.java:75: error: incompatible types: StringBuilder cannot be converted to String
+59:Note: Some input files use or override a deprecated API.
+60:Note: Recompile with -Xlint:deprecation for details.
+61:Note: /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/ThemeStoreHooks.java uses unchecked or unsafe operations.
+62:Note: Recompile with -Xlint:unchecked for details.
+63:Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+66:> Task :app:compilePublicReleaseJavaWithJavac FAILED
+71:* What went wrong:
+79:BUILD FAILED in 1m 22s
 
 Welcome to Gradle 8.7!
 
@@ -31,21 +31,35 @@ Daemon will be stopped at the end of the build
 > Task :app:mergePublicReleaseResources
 > Task :app:createPublicReleaseCompatibleScreenManifests
 > Task :app:extractDeepLinksPublicRelease
-> Task :app:processPublicReleaseMainManifest
 > Task :app:parsePublicReleaseLocalResources
+> Task :app:processPublicReleaseMainManifest
 > Task :app:processPublicReleaseManifest
 > Task :app:extractProguardFiles
 > Task :app:mergePublicReleaseJniLibFolders
-> Task :app:processPublicReleaseManifestForPackage
 > Task :app:mergePublicReleaseNativeLibs NO-SOURCE
 > Task :app:stripPublicReleaseDebugSymbols NO-SOURCE
 > Task :app:extractPublicReleaseNativeSymbolTables NO-SOURCE
 > Task :app:mergePublicReleaseNativeDebugMetadata NO-SOURCE
 > Task :app:desugarPublicReleaseFileDependencies
-> Task :app:checkPublicReleaseDuplicateClasses
 > Task :app:mergePublicReleaseStartupProfile
-> Task :app:processPublicReleaseResources
+> Task :app:checkPublicReleaseDuplicateClasses
+> Task :app:mergePublicReleaseArtProfile
+> Task :app:mergePublicReleaseShaders
+> Task :app:compilePublicReleaseShaders NO-SOURCE
+> Task :app:generatePublicReleaseAssets UP-TO-DATE
+> Task :app:mergePublicReleaseAssets
+> Task :app:extractPublicReleaseVersionControlInfo
+> Task :app:processPublicReleaseJavaRes NO-SOURCE
+> Task :app:processPublicReleaseManifestForPackage
+> Task :app:compressPublicReleaseAssets
+> Task :app:mergePublicReleaseJavaResource
 > Task :app:mergeExtDexPublicRelease
+> Task :app:collectPublicReleaseDependencies
+> Task :app:sdkPublicReleaseDependencyData
+> Task :app:validateSigningPublicRelease
+> Task :app:writePublicReleaseAppMetadata
+> Task :app:writePublicReleaseSigningConfigVersions
+> Task :app:processPublicReleaseResources
 
 > Task :app:compilePublicReleaseJavaWithJavac
 /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/RestartBar.java:75: error: incompatible types: StringBuilder cannot be converted to String
@@ -59,7 +73,7 @@ Note: Some messages have been simplified; recompile with -Xdiags:verbose to get 
 1 error
 
 > Task :app:compilePublicReleaseJavaWithJavac FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796241671351.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796241674635.json
 
 FAILURE: Build failed with an exception.
 
@@ -71,5 +85,5 @@ Execution failed for task ':app:compilePublicReleaseJavaWithJavac'.
 > Run with --info option to get more log output.
 > Run with --scan to get full insights.
 
-BUILD FAILED in 1m 15s
-22 actionable tasks: 22 executed
+BUILD FAILED in 1m 22s
+33 actionable tasks: 33 executed
