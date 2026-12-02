@@ -1,5 +1,6 @@
 package com.hammad.redmagictweaks.ui;
 
+import android.content.Context;
 import android.os.Bundle;
 import android.view.MenuItem;
 import android.widget.EditText;
@@ -29,6 +30,10 @@ import java.util.List;
  */
 public abstract class BaseActivity extends AppCompatActivity {
     protected RestartBar restartBar;
+
+    @Override protected void attachBaseContext(Context newBase) {
+        super.attachBaseContext(AppLanguage.wrap(newBase));
+    }
 
     /** Settings changed from a dialog (a look or layout applied, a reset): the screen redraws. */
     protected abstract void onSettingsChanged();
