@@ -1,12 +1,12 @@
-43:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/RestartBar.java:75: error: incompatible types: StringBuilder cannot be converted to String
-46:Note: Some input files use or override a deprecated API.
-47:Note: Recompile with -Xlint:deprecation for details.
-48:Note: /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/ThemeStoreHooks.java uses unchecked or unsafe operations.
-49:Note: Recompile with -Xlint:unchecked for details.
-50:Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-53:> Task :app:compilePublicReleaseJavaWithJavac FAILED
-58:* What went wrong:
-66:BUILD FAILED in 1m 8s
+39:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/RestartBar.java:75: error: incompatible types: StringBuilder cannot be converted to String
+42:Note: Some input files use or override a deprecated API.
+43:Note: Recompile with -Xlint:deprecation for details.
+44:Note: /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/ThemeStoreHooks.java uses unchecked or unsafe operations.
+45:Note: Recompile with -Xlint:unchecked for details.
+46:Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+49:> Task :app:compilePublicReleaseJavaWithJavac FAILED
+54:* What went wrong:
+62:BUILD FAILED in 56s
 
 Welcome to Gradle 8.7!
 
@@ -31,22 +31,18 @@ Daemon will be stopped at the end of the build
 > Task :app:mergePublicReleaseResources
 > Task :app:createPublicReleaseCompatibleScreenManifests
 > Task :app:extractDeepLinksPublicRelease
-> Task :app:parsePublicReleaseLocalResources
 > Task :app:processPublicReleaseMainManifest
+> Task :app:parsePublicReleaseLocalResources
 > Task :app:processPublicReleaseManifest
 > Task :app:extractProguardFiles
+> Task :app:processPublicReleaseManifestForPackage
 > Task :app:mergePublicReleaseJniLibFolders
 > Task :app:mergePublicReleaseNativeLibs NO-SOURCE
 > Task :app:stripPublicReleaseDebugSymbols NO-SOURCE
 > Task :app:extractPublicReleaseNativeSymbolTables NO-SOURCE
 > Task :app:mergePublicReleaseNativeDebugMetadata NO-SOURCE
-> Task :app:desugarPublicReleaseFileDependencies
-> Task :app:mergePublicReleaseStartupProfile
-> Task :app:checkPublicReleaseDuplicateClasses
-> Task :app:processPublicReleaseManifestForPackage
-> Task :app:mergePublicReleaseArtProfile
 > Task :app:processPublicReleaseResources
-> Task :app:mergeExtDexPublicRelease
+> Task :app:checkPublicReleaseDuplicateClasses
 
 > Task :app:compilePublicReleaseJavaWithJavac
 /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/RestartBar.java:75: error: incompatible types: StringBuilder cannot be converted to String
@@ -60,7 +56,7 @@ Note: Some messages have been simplified; recompile with -Xdiags:verbose to get 
 1 error
 
 > Task :app:compilePublicReleaseJavaWithJavac FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796241641195.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796241665537.json
 
 FAILURE: Build failed with an exception.
 
@@ -72,5 +68,5 @@ Execution failed for task ':app:compilePublicReleaseJavaWithJavac'.
 > Run with --info option to get more log output.
 > Run with --scan to get full insights.
 
-BUILD FAILED in 1m 8s
-23 actionable tasks: 23 executed
+BUILD FAILED in 56s
+19 actionable tasks: 19 executed
