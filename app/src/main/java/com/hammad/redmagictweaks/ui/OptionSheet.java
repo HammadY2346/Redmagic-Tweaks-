@@ -95,7 +95,7 @@ final class OptionSheet {
         ((TextView) v.findViewById(R.id.sheet_title)).setText(item.feature.title);
         TextView sub = v.findViewById(R.id.sheet_sub);
         String hint = Previews.hint(item.key());
-        sub.setText(hint != null ? hint : screenCategory != null || provider != null ? "Tap an option to see it here. Nothing changes until you apply it." : "Nothing changes until you apply it.");
+        sub.setText(com.hammad.redmagictweaks.RussianText.t(hint != null ? hint : screenCategory != null || provider != null ? "Tap an option to see it here. Nothing changes until you apply it." : "Nothing changes until you apply it."));
         preview = v.findViewById(R.id.sheet_preview);
         list = v.findViewById(R.id.sheet_list);
         boolean grid = provider != null;
