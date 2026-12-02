@@ -1,7 +1,7 @@
 name: Build
 on:
   push:
-    branches: [main]
+    branches: [main, 'test/game-plugins-russian']
     tags: ['v*']
   workflow_dispatch:
     inputs:
@@ -124,11 +124,13 @@ jobs:
           grep -n -E "error:|e: |warning: \[|FAILED|What went wrong|Caused by|\.java:[0-9]+" build.log | head -300 > build-errors.txt || true
           tail -120 build.log >> build-errors.txt
           B64=$(base64 -w0 build-errors.txt)
-          SHA=$(gh api "repos/${GITHUB_REPOSITORY}/contents/ci-logs/last-build-errors.txt?ref=main" --jq .sha 2>/dev/null || true)
+          LOG_BRANCH="$GITHUB_REF_NAME"
+          if [ "$GITHUB_REF_TYPE" = tag ]; then LOG_BRANCH=main; fi
+          SHA=$(gh api "repos/${GITHUB_REPOSITORY}/contents/ci-logs/last-build-errors.txt?ref=$LOG_BRANCH" --jq .sha 2>/dev/null || true)
           if [ -n "$SHA" ]; then
-            gh api -X PUT "repos/${GITHUB_REPOSITORY}/contents/ci-logs/last-build-errors.txt" -f message="ci: build errors ${GITHUB_SHA::7} [skip ci]" -f content="$B64" -f branch=main -f sha="$SHA" >/dev/null
+            gh api -X PUT "repos/${GITHUB_REPOSITORY}/contents/ci-logs/last-build-errors.txt" -f message="ci: build errors ${GITHUB_SHA::7} [skip ci]" -f content="$B64" -f branch="$LOG_BRANCH" -f sha="$SHA" >/dev/null
           else
-            gh api -X PUT "repos/${GITHUB_REPOSITORY}/contents/ci-logs/last-build-errors.txt" -f message="ci: build errors ${GITHUB_SHA::7} [skip ci]" -f content="$B64" -f branch=main >/dev/null
+            gh api -X PUT "repos/${GITHUB_REPOSITORY}/contents/ci-logs/last-build-errors.txt" -f message="ci: build errors ${GITHUB_SHA::7} [skip ci]" -f content="$B64" -f branch="$LOG_BRANCH" >/dev/null
           fi
       - name: Rename
         run: |
