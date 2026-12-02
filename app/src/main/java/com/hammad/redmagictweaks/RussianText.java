@@ -213,6 +213,63 @@ public final class RussianText {
         };
         for (String[] p : featureLabels) TEXT.put(p[0], p[1]);
 
+        String[][] moreFeatureLabels = {
+            {"Clock font","Шрифт часов"},{"Bold clock","Жирные часы"},{"Italic clock","Курсивные часы"},
+            {"Clock colour","Цвет часов"},{"Clock size","Размер часов"},{"Letter spacing","Межбуквенный интервал"},
+            {"Date next to the clock","Дата рядом с часами"},{"Date position","Положение даты"},{"Date separator","Разделитель даты"},
+            {"Date letter case","Регистр букв даты"},{"Nudge sideways","Смещение по горизонтали"},{"Nudge up / down","Смещение вверх / вниз"},
+            {"Hide the status bar clock","Скрыть часы строки состояния"},{"Status bar battery icon","Значок батареи в строке состояния"},
+            {"Level inside the custom battery icon","Уровень заряда внутри пользовательского значка батареи"},
+            {"Hide the charging symbol","Скрыть символ зарядки"},{"Battery icon size","Размер значка батареи"},
+            {"System UI font","Шрифт System UI"},{"Lock screen clock font","Шрифт часов экрана блокировки"},
+            {"Import a clock font file…","Импортировать файл шрифта часов…"},
+            {"Gestures: double-tap to sleep","Жесты: двойное касание для выключения экрана"},
+            {"Gestures: raise to wake","Жесты: поднять для включения экрана"},
+            {"Gestures: swipe up for split screen","Жесты: провести вверх для разделения экрана"},
+            {"Gestures: off-screen letter gestures","Жесты букв на выключенном экране"},
+            {"Gestures: three-finger area screenshot","Жесты: снимок области тремя пальцами"},
+            {"Gestures: pocket mode","Жесты: режим в кармане"},{"Gestures: shake for flashlight","Жесты: встряхнуть для включения фонарика"},
+            {"Gestures: motion for calls and alarms","Жесты движения для звонков и будильников"},
+            {"Battery: ultra power saving mode","Батарея: режим ультраэкономии энергии"},
+            {"Battery: refresh-rate options in power saving","Батарея: параметры частоты обновления в режиме энергосбережения"},
+            {"Battery: charge separation switch","Батарея: переключатель разделения зарядки"},
+            {"Battery: charge separation up to 100 %","Батарея: разделение зарядки до 100 %"},
+            {"Battery: long-charging reminder switch","Батарея: напоминание о длительной зарядке"},
+            {"Battery: remaining-time estimate","Батарея: оценка оставшегося времени"},
+            {"Battery: 5G power saving menu","Батарея: меню энергосбережения 5G"},
+            {"Battery: battery health page","Батарея: страница состояния аккумулятора"},
+            {"Key mapping: shoulder-trigger continuous click","Назначение клавиш: непрерывное нажатие бокового триггера"},
+            {"Key mapping: X-Gravity gamepad options","Назначение клавиш: параметры геймпада X-Gravity"},
+            {"Lights: fan light settings","Подсветка: настройки подсветки вентилятора"},
+            {"Lights: new light protocol","Подсветка: новый протокол подсветки"},
+            {"Phone Manager: no ads","Диспетчер телефона: без рекламы"},
+            {"Phone Manager: allow landscape","Диспетчер телефона: разрешить альбомную ориентацию"},
+            {"Magic Voice: allow in phone calls","Magic Voice: разрешить во время телефонных звонков"},
+            {"Screen cast: high FPS PC mirror","Трансляция экрана: высокая частота кадров при зеркалировании на ПК"},
+            {"NFC: no tap sound","NFC: отключить звук касания"},{"NFC: read tags with the screen off / locked","NFC: считывать метки при выключенном / заблокированном экране"},
+            {"App cloning: clone any app","Клонирование приложений: клонировать любое приложение"},
+            {"App cloning: no clone-count limit","Клонирование приложений: без ограничения количества копий"},
+            {"Screen cast: show every projection option","Трансляция экрана: показать все параметры проекции"},
+            {"Custom fingerprint animation","Пользовательская анимация отпечатка пальца"},
+            {"Animation set","Набор анимации"},{"Animation size","Размер анимации"},
+            {"Import custom fingerprint frames…","Импортировать кадры анимации отпечатка…"},
+            {"Custom idle fingerprint icon","Пользовательский значок отпечатка в режиме ожидания"},
+            {"Icon style","Стиль значка"},{"Icon colour","Цвет значка"},{"Icon size","Размер значка"},
+            {"Icon opacity","Непрозрачность значка"},{"Icon nudge left / right","Смещение значка влево / вправо"},
+            {"Icon nudge up / down","Смещение значка вверх / вниз"},{"Hide fingerprint icon","Скрыть значок отпечатка пальца"},
+            {"Icon pack","Пакет значков"},{"Wi-Fi icon style","Стиль значка Wi-Fi"},{"Mobile signal style","Стиль индикатора мобильной сети"},
+            {"Status icon colour","Цвет значков строки состояния"},{"System icon size","Размер системных значков"},
+            {"System icon opacity","Непрозрачность системных значков"},{"Nudge system icons sideways","Смещение системных значков по горизонтали"},
+            {"Nudge system icons up / down","Смещение системных значков вверх / вниз"},
+            {"Hide all system status icons","Скрыть все системные значки строки состояния"},
+            {"Notification icon opacity","Непрозрачность значков уведомлений"},{"Hide notification icons","Скрыть значки уведомлений"},
+            {"Hide cooling-fan icon","Скрыть значок вентилятора охлаждения"},
+            {"Hide liquid-cooling icon","Скрыть значок жидкостного охлаждения"},
+            {"Hide refresh-rate icon","Скрыть значок частоты обновления"}
+        };
+        for (String[] p : moreFeatureLabels) TEXT.put(p[0], p[1]);
+
+
     }
     public static String t(String value) {
         if (value == null) return null;
