@@ -1,15 +1,12 @@
-42:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:108: error: cannot find symbol
-47:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:143: error: cannot find symbol
-52:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:144: error: cannot find symbol
-57:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:145: error: cannot find symbol
-62:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:149: error: cannot find symbol
-67:Note: Some input files use or override a deprecated API.
-68:Note: Recompile with -Xlint:deprecation for details.
-69:Note: /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/ThemeStoreHooks.java uses unchecked or unsafe operations.
-70:Note: Recompile with -Xlint:unchecked for details.
-73:> Task :app:compilePublicReleaseJavaWithJavac FAILED
-78:* What went wrong:
-86:BUILD FAILED in 1m 32s
+42:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/RestartBar.java:75: error: incompatible types: StringBuilder cannot be converted to String
+45:Note: Some input files use or override a deprecated API.
+46:Note: Recompile with -Xlint:deprecation for details.
+47:Note: /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/ThemeStoreHooks.java uses unchecked or unsafe operations.
+48:Note: Recompile with -Xlint:unchecked for details.
+49:Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+52:> Task :app:compilePublicReleaseJavaWithJavac FAILED
+57:* What went wrong:
+65:BUILD FAILED in 1m 35s
 
 Welcome to Gradle 8.7!
 
@@ -43,47 +40,26 @@ Daemon will be stopped at the end of the build
 > Task :app:stripPublicReleaseDebugSymbols NO-SOURCE
 > Task :app:extractPublicReleaseNativeSymbolTables NO-SOURCE
 > Task :app:mergePublicReleaseNativeDebugMetadata NO-SOURCE
-> Task :app:processPublicReleaseManifestForPackage
-> Task :app:checkPublicReleaseDuplicateClasses
 > Task :app:desugarPublicReleaseFileDependencies
 > Task :app:mergePublicReleaseStartupProfile
+> Task :app:processPublicReleaseManifestForPackage
+> Task :app:checkPublicReleaseDuplicateClasses
 > Task :app:processPublicReleaseResources
 > Task :app:mergeExtDexPublicRelease
 
 > Task :app:compilePublicReleaseJavaWithJavac
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:108: error: cannot find symbol
-            if (id == R.id.action_language) { chooseLanguage(); return true; }
-                          ^
-  symbol:   variable action_language
-  location: class id
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:143: error: cannot find symbol
-                getString(R.string.language_system),
-                                  ^
-  symbol:   variable language_system
-  location: class string
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:144: error: cannot find symbol
-                getString(R.string.language_english),
-                                  ^
-  symbol:   variable language_english
-  location: class string
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:145: error: cannot find symbol
-                getString(R.string.language_russian)
-                                  ^
-  symbol:   variable language_russian
-  location: class string
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:149: error: cannot find symbol
-                .setTitle(R.string.language)
-                                  ^
-  symbol:   variable language
-  location: class string
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/RestartBar.java:75: error: incompatible types: StringBuilder cannot be converted to String
+        text.setText(com.hammad.redmagictweaks.RussianText.t(s));
+                                                             ^
 Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/ThemeStoreHooks.java uses unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-5 errors
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+1 error
 
 > Task :app:compilePublicReleaseJavaWithJavac FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796241055418.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796241497215.json
 
 FAILURE: Build failed with an exception.
 
@@ -95,5 +71,5 @@ Execution failed for task ':app:compilePublicReleaseJavaWithJavac'.
 > Run with --info option to get more log output.
 > Run with --scan to get full insights.
 
-BUILD FAILED in 1m 32s
+BUILD FAILED in 1m 35s
 22 actionable tasks: 22 executed
