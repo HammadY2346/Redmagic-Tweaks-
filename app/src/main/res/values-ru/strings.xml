@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="language">Язык приложения</string>
+    <string name="language_system">Как в системе</string>
+    <string name="language_english">Английский</string>
+    <string name="language_russian">Русский</string>
     <string name="xposed_description">Оформление One UI 8 и твики для смартфонов REDMAGIC (NX789J, RedMagic OS 11): строка состояния, Центр управления, экран блокировки, лаунчер и недавние приложения, Игровое пространство, анимации зарядки и отпечатка пальца.</string>
     <string name="status_active">Модуль активен</string>
     <string name="status_inactive">Модуль не активен — включите модуль в LSPosed и перезагрузите устройство</string>
