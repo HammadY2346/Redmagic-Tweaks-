@@ -1,6 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="language">Язык приложения</string>
+    <string name="menu_advanced">Показывать расширенные настройки</string>
+    <string name="menu_detailed">Подробный режим (показывать описания)</string>
+    <string name="menu_oneui_home">Использую One UI Home (скрыть стандартный лаунчер и недавние приложения)</string>
+    <string name="menu_new_badges">Метки NEW…</string>
+    <string name="menu_export_icons">Экспорт значков приложений (для темы)</string>
+    <string name="menu_global">Только глобальные твики (скрыть функции для Китая)</string>
+    <string name="menu_restart_sysui">Перезапустить System UI</string>
+    <string name="menu_restart_all">Перезапустить все изменённые приложения</string>
+    <string name="menu_soft_reboot">Мягкая перезагрузка</string>
+    <string name="menu_reboot">Перезагрузка</string>
+    <string name="menu_reset_all">Сбросить все настройки…</string>
+    <string name="menu_setup">Руководство по настройке</string>
+    <string name="menu_reset_page">Сбросить эту страницу…</string>
     <string name="language_system">Как в системе</string>
     <string name="language_english">Английский</string>
     <string name="language_russian">Русский</string>
