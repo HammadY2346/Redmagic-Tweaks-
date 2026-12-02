@@ -49,7 +49,7 @@ public final class Catalog {
     public static final class Group {
         public final String title;
         public final List<Item> items = new ArrayList<>();
-        Group(String title) { this.title = title; }
+        Group(String title) { this.title = RussianText.t(title); }
     }
 
     public static final class Category {
@@ -59,7 +59,7 @@ public final class Catalog {
         public final boolean advanced;
         public final List<Group> groups = new ArrayList<>();
         Category(String id, String title, String subtitle, int icon, boolean advanced) {
-            this.id = id; this.title = title; this.subtitle = subtitle; this.icon = icon; this.advanced = advanced;
+            this.id = id; this.title = RussianText.t(title); this.subtitle = RussianText.t(subtitle); this.icon = icon; this.advanced = advanced;
         }
         public List<Item> items() {
             List<Item> l = new ArrayList<>();
