@@ -300,7 +300,7 @@ final class GameAssistHooks {
                     p.setResult(add);
                     if (!logged) {
                         logged = true;
-                        Lx.i("GameAssist: plugin list + Equalizer (" + ((java.util.List<?>) r).size() + " -> " + add.size() + ")");
+                        Lx.i("GameAssist: plugin list + discovered plugin IDs (" + ((java.util.List<?>) r).size() + " -> " + add.size() + ")");
                     }
                 }
             });

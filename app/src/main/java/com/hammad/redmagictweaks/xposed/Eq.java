@@ -1,21 +1,31 @@
 package com.hammad.redmagictweaks.xposed;
 
+import java.lang.reflect.Array;
 import java.lang.reflect.Field;
 import java.lang.reflect.Modifier;
 import java.util.ArrayList;
+import java.util.Collection;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-/** Verified Equalizer plugin ID plus audio-related IDs exposed by the firmware PluginConfig. */
+/**
+ * Builds the Game Assist plugin list from the IDs exposed by the firmware PluginConfig.
+ * The Equalizer ID is kept as a known fallback, while other IDs are discovered from
+ * static strings, arrays, collections, maps and JSON-like catalogue fields at runtime.
+ */
 final class Eq {
     private Eq() {}
     static final String SOUND = "sound_effect";
     private static final Pattern KEY = Pattern.compile("(^|_)(eq|equalizer|sound|audio|effect|effects|dts)(_|$)");
     private static final Pattern JSON_KEY = Pattern.compile("\"([A-Za-z0-9_]+)\"\\s*:");
     private static final Pattern ID = Pattern.compile("[a-z][a-z0-9_]{2,39}");
+    private static final java.util.Set<String> NOT_IDS = new java.util.HashSet<>(java.util.Arrays.asList(
+            "true", "false", "null", "none", "default", "enabled", "disabled", "plugin", "plugins",
+            "success", "failure", "unknown", "visible", "hidden", "on", "off"));
 
     static boolean isEq(String id) {
         if (id == null) return false;
@@ -23,31 +33,65 @@ final class Eq {
         return SOUND.equals(s) || KEY.matcher(s).find();
     }
 
-    /** Copy the firmware list and append missing audio plugin IDs. */
+    /**
+     * Copy the current firmware list and append every plausible plugin ID exposed by
+     * PluginConfig. This avoids hard-coding a short list that becomes stale across ROMs.
+     */
     static List<String> withEq(List<?> current, Class<?> config) {
-        List<String> out = new ArrayList<>(current == null ? 4 : current.size() + 4);
-        if (current != null) for (Object o : current) out.add(String.valueOf(o));
+        List<String> out = new ArrayList<>(current == null ? 8 : current.size() + 8);
+        if (current != null) for (Object o : current) {
+            String value = String.valueOf(o);
+            if (!out.contains(value)) out.add(value);
+        }
+
         LinkedHashSet<String> ids = new LinkedHashSet<>();
         ids.add(SOUND);
         if (config != null) {
             for (Field f : config.getDeclaredFields()) {
-                if (!Modifier.isStatic(f.getModifiers()) || f.getType() != String.class || f.isSynthetic()) continue;
+                if (!Modifier.isStatic(f.getModifiers()) || f.isSynthetic()) continue;
                 try {
                     f.setAccessible(true);
-                    Object v = f.get(null);
-                    if (!(v instanceof String)) continue;
-                    String value = ((String) v).trim();
-                    if (value.startsWith("{") && value.contains(":")) {
-                        Matcher m = JSON_KEY.matcher(value);
-                        while (m.find()) if (isEq(m.group(1))) ids.add(m.group(1));
-                    } else if (isEq(f.getName()) && ID.matcher(value).matches() && isEq(value)) {
-                        ids.add(value);
-                    }
+                    collect(f.get(null), ids);
                 } catch (Throwable ignored) { }
             }
         }
+
         int before = out.size();
         for (String id : ids) if (!out.contains(id)) out.add(id);
         return out.size() == before ? null : out;
+    }
+
+    private static void collect(Object value, LinkedHashSet<String> ids) {
+        if (value == null) return;
+        if (value instanceof String) {
+            String s = ((String) value).trim();
+            Matcher m = JSON_KEY.matcher(s);
+            while (m.find()) add(m.group(1), ids);
+            add(s, ids);
+            return;
+        }
+        if (value instanceof Map) {
+            Map<?, ?> map = (Map<?, ?>) value;
+            for (Map.Entry<?, ?> e : map.entrySet()) {
+                collect(e.getKey(), ids);
+                collect(e.getValue(), ids);
+            }
+            return;
+        }
+        if (value instanceof Collection) {
+            for (Object item : (Collection<?>) value) collect(item, ids);
+            return;
+        }
+        Class<?> type = value.getClass();
+        if (type.isArray()) {
+            int n = Array.getLength(value);
+            for (int i = 0; i < n; i++) collect(Array.get(value, i), ids);
+        }
+    }
+
+    private static void add(String value, LinkedHashSet<String> ids) {
+        if (value == null) return;
+        String id = value.trim().toLowerCase(Locale.ROOT);
+        if (ID.matcher(id).matches() && !NOT_IDS.contains(id)) ids.add(id);
     }
 }
