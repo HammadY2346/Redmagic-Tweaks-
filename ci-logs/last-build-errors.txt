@@ -6,7 +6,7 @@
 49:Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
 52:> Task :app:compilePublicReleaseJavaWithJavac FAILED
 57:* What went wrong:
-65:BUILD FAILED in 1m 35s
+65:BUILD FAILED in 1m 25s
 
 Welcome to Gradle 8.7!
 
@@ -35,15 +35,15 @@ Daemon will be stopped at the end of the build
 > Task :app:processPublicReleaseMainManifest
 > Task :app:processPublicReleaseManifest
 > Task :app:extractProguardFiles
+> Task :app:processPublicReleaseManifestForPackage
 > Task :app:mergePublicReleaseJniLibFolders
 > Task :app:mergePublicReleaseNativeLibs NO-SOURCE
 > Task :app:stripPublicReleaseDebugSymbols NO-SOURCE
 > Task :app:extractPublicReleaseNativeSymbolTables NO-SOURCE
 > Task :app:mergePublicReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:checkPublicReleaseDuplicateClasses
 > Task :app:desugarPublicReleaseFileDependencies
 > Task :app:mergePublicReleaseStartupProfile
-> Task :app:processPublicReleaseManifestForPackage
-> Task :app:checkPublicReleaseDuplicateClasses
 > Task :app:processPublicReleaseResources
 > Task :app:mergeExtDexPublicRelease
 
@@ -59,7 +59,7 @@ Note: Some messages have been simplified; recompile with -Xdiags:verbose to get 
 1 error
 
 > Task :app:compilePublicReleaseJavaWithJavac FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796241497215.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796241510624.json
 
 FAILURE: Build failed with an exception.
 
@@ -71,5 +71,5 @@ Execution failed for task ':app:compilePublicReleaseJavaWithJavac'.
 > Run with --info option to get more log output.
 > Run with --scan to get full insights.
 
-BUILD FAILED in 1m 35s
+BUILD FAILED in 1m 25s
 22 actionable tasks: 22 executed
