@@ -46,7 +46,7 @@ public class AboutActivity extends BaseActivity {
     @Override protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_about);
-        ((CollapsingToolbarLayout) findViewById(R.id.collapsing)).setTitle("About");
+        ((CollapsingToolbarLayout) findViewById(R.id.collapsing)).setTitle(com.hammad.redmagictweaks.RussianText.t("About"));
         MaterialToolbar tb = findViewById(R.id.toolbar);
         tb.setNavigationOnClickListener(v -> finish());
         LinearLayout c = findViewById(R.id.content);
