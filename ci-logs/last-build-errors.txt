@@ -1,7 +1,15 @@
-38:> Task :app:processPublicReleaseResources FAILED
-44:* What went wrong:
-48:     ERROR: /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/res/menu/main_menu.xml:3: AAPT: error: resource string/language (aka com.hammad.redmagictweaks:string/language) not found.
-57:BUILD FAILED in 1m 11s
+42:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:108: error: cannot find symbol
+47:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:143: error: cannot find symbol
+52:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:144: error: cannot find symbol
+57:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:145: error: cannot find symbol
+62:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:149: error: cannot find symbol
+67:Note: Some input files use or override a deprecated API.
+68:Note: Recompile with -Xlint:deprecation for details.
+69:Note: /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/ThemeStoreHooks.java uses unchecked or unsafe operations.
+70:Note: Recompile with -Xlint:unchecked for details.
+73:> Task :app:compilePublicReleaseJavaWithJavac FAILED
+78:* What went wrong:
+86:BUILD FAILED in 1m 32s
 
 Welcome to Gradle 8.7!
 
@@ -35,28 +43,57 @@ Daemon will be stopped at the end of the build
 > Task :app:stripPublicReleaseDebugSymbols NO-SOURCE
 > Task :app:extractPublicReleaseNativeSymbolTables NO-SOURCE
 > Task :app:mergePublicReleaseNativeDebugMetadata NO-SOURCE
-> Task :app:desugarPublicReleaseFileDependencies
 > Task :app:processPublicReleaseManifestForPackage
 > Task :app:checkPublicReleaseDuplicateClasses
+> Task :app:desugarPublicReleaseFileDependencies
 > Task :app:mergePublicReleaseStartupProfile
-> Task :app:processPublicReleaseResources FAILED
+> Task :app:processPublicReleaseResources
 > Task :app:mergeExtDexPublicRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796241059655.json
+
+> Task :app:compilePublicReleaseJavaWithJavac
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:108: error: cannot find symbol
+            if (id == R.id.action_language) { chooseLanguage(); return true; }
+                          ^
+  symbol:   variable action_language
+  location: class id
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:143: error: cannot find symbol
+                getString(R.string.language_system),
+                                  ^
+  symbol:   variable language_system
+  location: class string
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:144: error: cannot find symbol
+                getString(R.string.language_english),
+                                  ^
+  symbol:   variable language_english
+  location: class string
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:145: error: cannot find symbol
+                getString(R.string.language_russian)
+                                  ^
+  symbol:   variable language_russian
+  location: class string
+/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/MainActivity.java:149: error: cannot find symbol
+                .setTitle(R.string.language)
+                                  ^
+  symbol:   variable language
+  location: class string
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/ThemeStoreHooks.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+5 errors
+
+> Task :app:compilePublicReleaseJavaWithJavac FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796241055418.json
 
 FAILURE: Build failed with an exception.
 
 * What went wrong:
-Execution failed for task ':app:processPublicReleaseResources'.
-> A failure occurred while executing com.android.build.gradle.internal.res.LinkApplicationAndroidResourcesTask$TaskAction
-   > Android resource linking failed
-     ERROR: /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/res/menu/main_menu.xml:3: AAPT: error: resource string/language (aka com.hammad.redmagictweaks:string/language) not found.
-         
+Execution failed for task ':app:compilePublicReleaseJavaWithJavac'.
+> Compilation failed; see the compiler error output for details.
 
 * Try:
-> Run with --stacktrace option to get the stack trace.
-> Run with --info or --debug option to get more log output.
+> Run with --info option to get more log output.
 > Run with --scan to get full insights.
-> Get more help at https://help.gradle.org.
 
-BUILD FAILED in 1m 11s
-21 actionable tasks: 21 executed
+BUILD FAILED in 1m 32s
+22 actionable tasks: 22 executed
