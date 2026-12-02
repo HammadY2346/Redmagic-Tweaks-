@@ -105,6 +105,7 @@ public class MainActivity extends BaseActivity {
         setupOneUiHome(tb.getMenu());
         tb.setOnMenuItemClickListener(item -> {
             int id = item.getItemId();
+            if (id == R.id.action_language) { chooseLanguage(); return true; }
             if (id == R.id.action_oneui_home) { toggleOneUiHome(item); return true; }
             if (id == R.id.action_new_badges) { pickNewBadges(); return true; }
             if (id == R.id.action_export_icons) { IconExport.run(this); return true; }
@@ -135,6 +136,29 @@ public class MainActivity extends BaseActivity {
             rootState = r.ok() && r.out.contains("uid=0") ? "granted" : "not granted";
             runOnUiThread(() -> onSettingsChanged());
         }).start();
+    }
+
+    private void chooseLanguage() {
+        final String[] labels = {
+                getString(R.string.language_system),
+                getString(R.string.language_english),
+                getString(R.string.language_russian)
+        };
+        final String[] values = {"system", "en", "ru"};
+        new com.google.android.material.dialog.MaterialAlertDialogBuilder(this)
+                .setTitle(R.string.language)
+                .setSingleChoiceItems(labels, AppLanguage.selectedIndex(this), (dialog, which) -> {
+                    String current = AppLanguage.get(this);
+                    if (!values[which].equals(current)) {
+                        AppLanguage.set(this, values[which]);
+                        dialog.dismiss();
+                        recreate();
+                    } else {
+                        dialog.dismiss();
+                    }
+                })
+                .setNegativeButton(android.R.string.cancel, null)
+                .show();
     }
 
     @Override protected void onResume() {
