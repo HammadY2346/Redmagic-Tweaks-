@@ -1,5 +1,8 @@
 package com.hammad.redmagictweaks;
 
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.TextView;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -83,7 +86,17 @@ public final class RussianText {
             {"Pick a starting look","Выберите начальное оформление"},{"One UI 8 look","Оформление One UI 8"},
             {"Stock RedMagic","Стандартное оформление RedMagic"},{"About","О приложении"},{"Links","Ссылки"},
             {"Credits","Авторы и благодарности"},{"Source code","Исходный код"},
-            {"Report a problem","Сообщить о проблеме"},{"Open-source licences","Лицензии открытого ПО"}
+            {"Report a problem","Сообщить о проблеме"},{"Open-source licences","Лицензии открытого ПО"},
+            {"Copied","Скопировано"},{"Logging on","Запись журнала включена"},{"Logging off","Запись журнала выключена"},
+            {"Nothing to share","Нет данных для отправки"},{"Nothing to save","Нет данных для сохранения"},
+            {"Can't share the log: ","Не удалось отправить журнал: "},{"Can't save the log: ","Не удалось сохранить журнал: "},
+            {"Saved Download/","Сохранено в Download/"},{"Advanced: fine-tuning and the Advanced category are shown","Расширенный режим: доступны точные настройки и категория «Дополнительно»"},
+            {"Simple: fine-tuning is hidden","Простой режим: точные настройки скрыты"},{"NEW badges","Метки NEW"},
+            {"Mark all as seen","Отметить все как просмотренные"},{"Every NEW badge is cleared","Все метки NEW удалены"},
+            {"Detailed mode: every setting shows what it does","Подробный режим: описание каждой настройки отображается"},
+            {"Compact mode: tap (i) for what a setting does","Компактный режим: нажмите (i), чтобы узнать о настройке"},
+            {"Done","Готово"},{"Go","Выполнить"},{"Apply","Применить"},{"Saved layouts","Сохранённые макеты"},
+            {"Nothing matches. Try another word, or turn on “Show advanced settings” in the menu.","Ничего не найдено. Попробуйте другое слово или включите «Показывать расширенные настройки» в меню."}
         };
         for (String[] p : pairs) TEXT.put(p[0], p[1]);
     }
@@ -95,6 +108,22 @@ public final class RussianText {
         translated = TEXT.get(trimmed);
         return translated == null ? value : value.replace(trimmed, translated);
     }
+    /** Translate any currently visible hard-coded TextView labels in an activity's view tree. */
+    public static void apply(View root) {
+        if (root == null) return;
+        if (root instanceof TextView) {
+            TextView tv = (TextView) root;
+            CharSequence value = tv.getText();
+            if (value instanceof String) tv.setText(t((String) value));
+            CharSequence description = tv.getContentDescription();
+            if (description instanceof String) tv.setContentDescription(t((String) description));
+        }
+        if (root instanceof ViewGroup) {
+            ViewGroup group = (ViewGroup) root;
+            for (int i = 0; i < group.getChildCount(); i++) apply(group.getChildAt(i));
+        }
+    }
+
     public static String[] choices(String[] values) {
         if (values == null) return null;
         String[] out = values.clone();
