@@ -50,7 +50,7 @@ public class MainActivity extends BaseActivity {
 
     private static final class Row {
         final int type; final String text; final Catalog.Category cat; final int icon; final Runnable click;
-        Row(int type, String text, Catalog.Category cat, int icon, Runnable click) { this.type = type; this.text = text; this.cat = cat; this.icon = icon; this.click = click; }
+        Row(int type, String text, Catalog.Category cat, int icon, Runnable click) { this.type = type; this.text = com.hammad.redmagictweaks.RussianText.t(text); this.cat = cat; this.icon = icon; this.click = click; }
     }
     private final List<Row> rows = new ArrayList<>();
 
