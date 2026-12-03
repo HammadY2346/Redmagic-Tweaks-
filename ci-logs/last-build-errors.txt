@@ -1,161 +1,122 @@
-52:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:335: error: '}' expected
-55:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:335: error: ';' expected
-58:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:335: error: ';' expected
-61:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:335: error: illegal start of type
-64:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:335: error: <identifier> expected
-67:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:336: error: not a statement
-70:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:336: error: ';' expected
-73:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:336: error: illegal start of type
-76:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:336: error: <identifier> expected
-79:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:337: error: not a statement
-82:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:337: error: ';' expected
-85:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:339: error: class, interface, enum, or record expected
-88:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:343: error: class, interface, enum, or record expected
-91:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:344: error: class, interface, enum, or record expected
-94:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:346: error: class, interface, enum, or record expected
-97:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:347: error: class, interface, enum, or record expected
-100:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:348: error: class, interface, enum, or record expected
-103:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:349: error: class, interface, enum, or record expected
-106:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:350: error: class, interface, enum, or record expected
-109:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:351: error: class, interface, enum, or record expected
-112:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:353: error: class, interface, enum, or record expected
-115:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:355: error: class, interface, enum, or record expected
-118:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:357: error: class, interface, enum, or record expected
-121:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:358: error: class, interface, enum, or record expected
-124:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:359: error: class, interface, enum, or record expected
-127:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:360: error: class, interface, enum, or record expected
-130:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:361: error: class, interface, enum, or record expected
-133:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:364: error: class, interface, enum, or record expected
-136:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:364: error: class, interface, enum, or record expected
-139:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:364: error: class, interface, enum, or record expected
-142:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:365: error: class, interface, enum, or record expected
-145:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:368: error: class, interface, enum, or record expected
-148:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:370: error: class, interface, enum, or record expected
-151:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:371: error: class, interface, enum, or record expected
-154:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:371: error: class, interface, enum, or record expected
-157:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:371: error: class, interface, enum, or record expected
-160:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:372: error: class, interface, enum, or record expected
-163:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:373: error: class, interface, enum, or record expected
-168:> Task :app:compilePublicReleaseJavaWithJavac FAILED
-173:* What went wrong:
-181:BUILD FAILED in 1m 24s
-                                                                                                                                                ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:335: error: <identifier> expected
-            {"Skip the APK scan","Пропустить проверку APK"},{"Hide "install from the store" prompt","Скрыть предложение установить из магазина"},
-                                                                                                                                                 ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:336: error: not a statement
-            {"Hide risk / fraud warnings","Скрыть предупреждения о риске / мошенничестве"},
-             ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:336: error: ';' expected
-            {"Hide risk / fraud warnings","Скрыть предупреждения о риске / мошенничестве"},
-                                         ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:336: error: illegal start of type
-            {"Hide risk / fraud warnings","Скрыть предупреждения о риске / мошенничестве"},
-                                                                                          ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:336: error: <identifier> expected
-            {"Hide risk / fraud warnings","Скрыть предупреждения о риске / мошенничестве"},
-                                                                                           ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:337: error: not a statement
-            {"Hide pure-mode switch","Скрыть переключатель чистого режима"}
-             ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:337: error: ';' expected
-            {"Hide pure-mode switch","Скрыть переключатель чистого режима"}
-                                    ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:339: error: class, interface, enum, or record expected
-        for (String[] p : finalFeatureLabels) TEXT.put(p[0], p[1]);
-        ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:343: error: class, interface, enum, or record expected
-    }
-    ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:344: error: class, interface, enum, or record expected
-    public static String t(String value) {
-                  ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:346: error: class, interface, enum, or record expected
-        String translated = TEXT.get(value);
-        ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:347: error: class, interface, enum, or record expected
-        if (translated != null) return translated;
-        ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:348: error: class, interface, enum, or record expected
-        String trimmed = value.trim();
-        ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:349: error: class, interface, enum, or record expected
-        translated = TEXT.get(trimmed);
-        ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:350: error: class, interface, enum, or record expected
-        return translated == null ? value : value.replace(trimmed, translated);
-        ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:351: error: class, interface, enum, or record expected
-    }
-    ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:353: error: class, interface, enum, or record expected
-    public static void apply(View root) {
-                  ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:355: error: class, interface, enum, or record expected
-        if (root instanceof TextView) {
-        ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:357: error: class, interface, enum, or record expected
-            CharSequence value = tv.getText();
-            ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:358: error: class, interface, enum, or record expected
-            if (value instanceof String) tv.setText(t((String) value));
-            ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:359: error: class, interface, enum, or record expected
-            CharSequence description = tv.getContentDescription();
-            ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:360: error: class, interface, enum, or record expected
-            if (description instanceof String) tv.setContentDescription(t((String) description));
-            ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:361: error: class, interface, enum, or record expected
-        }
-        ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:364: error: class, interface, enum, or record expected
-            for (int i = 0; i < group.getChildCount(); i++) apply(group.getChildAt(i));
-            ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:364: error: class, interface, enum, or record expected
-            for (int i = 0; i < group.getChildCount(); i++) apply(group.getChildAt(i));
-                            ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:364: error: class, interface, enum, or record expected
-            for (int i = 0; i < group.getChildCount(); i++) apply(group.getChildAt(i));
-                                                       ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:365: error: class, interface, enum, or record expected
-        }
-        ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:368: error: class, interface, enum, or record expected
-    public static String[] choices(String[] values) {
-                  ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:370: error: class, interface, enum, or record expected
-        String[] out = values.clone();
-        ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:371: error: class, interface, enum, or record expected
-        for (int i = 0; i < out.length; i++) out[i] = t(out[i]);
-        ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:371: error: class, interface, enum, or record expected
-        for (int i = 0; i < out.length; i++) out[i] = t(out[i]);
-                        ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:371: error: class, interface, enum, or record expected
-        for (int i = 0; i < out.length; i++) out[i] = t(out[i]);
-                                        ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:372: error: class, interface, enum, or record expected
-        return out;
-        ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/RussianText.java:373: error: class, interface, enum, or record expected
-    }
-    ^
-38 errors
-
-> Task :app:compilePublicReleaseJavaWithJavac FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796241860274.json
-
-FAILURE: Build failed with an exception.
-
-* What went wrong:
-Execution failed for task ':app:compilePublicReleaseJavaWithJavac'.
-> Compilation failed; see the compiler error output for details.
+17:* What went wrong:
+586:BUILD FAILED in 2m 25s
+      > Could not resolve com.google.errorprone:error_prone_annotations:2.3.1.
+         > Could not get resource 'https://plugins.gradle.org/m2/com/google/errorprone/error_prone_annotations/2.3.1/error_prone_annotations-2.3.1.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.3.1/error_prone_annotations-2.3.1.pom'. Received status code 429 from server: Too Many Requests
+   > Could not resolve com.google.dagger:dagger:2.28.3.
+     Required by:
+         project : > com.android.application:com.android.application.gradle.plugin:8.6.0 > com.android.tools.build:gradle:8.6.0 > com.android.tools.build:bundletool:1.16.0
+      > Could not resolve com.google.dagger:dagger:2.28.3.
+         > Could not get resource 'https://repo.maven.apache.org/maven2/com/google/dagger/dagger/2.28.3/dagger-2.28.3.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/com/google/dagger/dagger/2.28.3/dagger-2.28.3.pom'. Received status code 429 from server: Too Many Requests
+      > Could not resolve com.google.dagger:dagger:2.28.3.
+         > Could not get resource 'https://plugins.gradle.org/m2/com/google/dagger/dagger/2.28.3/dagger-2.28.3.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/com/google/dagger/dagger/2.28.3/dagger-2.28.3.pom'. Received status code 429 from server: Too Many Requests
+   > Could not resolve org.bitbucket.b_c:jose4j:0.9.5.
+     Required by:
+         project : > com.android.application:com.android.application.gradle.plugin:8.6.0 > com.android.tools.build:gradle:8.6.0 > com.android.tools.build:bundletool:1.16.0
+      > Could not resolve org.bitbucket.b_c:jose4j:0.9.5.
+         > Could not get resource 'https://repo.maven.apache.org/maven2/org/bitbucket/b_c/jose4j/0.9.5/jose4j-0.9.5.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/org/bitbucket/b_c/jose4j/0.9.5/jose4j-0.9.5.pom'. Received status code 429 from server: Too Many Requests
+      > Could not resolve org.bitbucket.b_c:jose4j:0.9.5.
+         > Could not get resource 'https://plugins.gradle.org/m2/org/bitbucket/b_c/jose4j/0.9.5/jose4j-0.9.5.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/org/bitbucket/b_c/jose4j/0.9.5/jose4j-0.9.5.pom'. Received status code 429 from server: Too Many Requests
+   > Could not resolve org.slf4j:slf4j-api:1.7.30.
+     Required by:
+         project : > com.android.application:com.android.application.gradle.plugin:8.6.0 > com.android.tools.build:gradle:8.6.0 > com.android.tools.build:bundletool:1.16.0
+      > Could not resolve org.slf4j:slf4j-api:1.7.30.
+         > Could not get resource 'https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.30/slf4j-api-1.7.30.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.30/slf4j-api-1.7.30.pom'. Received status code 429 from server: Too Many Requests
+      > Could not resolve org.slf4j:slf4j-api:1.7.30.
+         > Could not get resource 'https://plugins.gradle.org/m2/org/slf4j/slf4j-api/1.7.30/slf4j-api-1.7.30.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.30/slf4j-api-1.7.30.pom'. Received status code 429 from server: Too Many Requests
+   > Could not resolve com.google.code.gson:gson:2.10.1.
+     Required by:
+         project : > com.android.application:com.android.application.gradle.plugin:8.6.0 > com.android.tools.build:gradle:8.6.0 > com.android.tools.build.jetifier:jetifier-core:1.0.0-beta10
+      > Could not resolve com.google.code.gson:gson:2.10.1.
+         > Could not get resource 'https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.pom'. Received status code 429 from server: Too Many Requests
+      > Could not resolve com.google.code.gson:gson:2.10.1.
+         > Could not get resource 'https://plugins.gradle.org/m2/com/google/code/gson/gson/2.10.1/gson-2.10.1.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.pom'. Received status code 429 from server: Too Many Requests
+   > Could not resolve org.jetbrains.kotlin:kotlin-stdlib:1.9.22.
+     Required by:
+         project : > com.android.application:com.android.application.gradle.plugin:8.6.0 > com.android.tools.build:gradle:8.6.0 > com.android.tools.build.jetifier:jetifier-core:1.0.0-beta10
+         project : > com.android.application:com.android.application.gradle.plugin:8.6.0 > com.android.tools.build:gradle:8.6.0 > com.android.tools.build.jetifier:jetifier-processor:1.0.0-beta10
+      > Could not resolve org.jetbrains.kotlin:kotlin-stdlib:1.9.22.
+         > Could not get resource 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/1.9.22/kotlin-stdlib-1.9.22.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/1.9.22/kotlin-stdlib-1.9.22.pom'. Received status code 429 from server: Too Many Requests
+      > Could not resolve org.jetbrains.kotlin:kotlin-stdlib:1.9.22.
+         > Could not get resource 'https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/1.9.22/kotlin-stdlib-1.9.22.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/1.9.22/kotlin-stdlib-1.9.22.pom'. Received status code 429 from server: Too Many Requests
+   > Could not resolve org.ow2.asm:asm:9.6.
+     Required by:
+         project : > com.android.application:com.android.application.gradle.plugin:8.6.0 > com.android.tools.build:gradle:8.6.0 > com.android.tools.build.jetifier:jetifier-processor:1.0.0-beta10
+      > Could not resolve org.ow2.asm:asm:9.6.
+         > Could not get resource 'https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.6/asm-9.6.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.6/asm-9.6.pom'. Received status code 429 from server: Too Many Requests
+      > Could not resolve org.ow2.asm:asm:9.6.
+         > Could not get resource 'https://plugins.gradle.org/m2/org/ow2/asm/asm/9.6/asm-9.6.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.6/asm-9.6.pom'. Received status code 429 from server: Too Many Requests
+   > Could not resolve org.ow2.asm:asm-util:9.6.
+     Required by:
+         project : > com.android.application:com.android.application.gradle.plugin:8.6.0 > com.android.tools.build:gradle:8.6.0 > com.android.tools.build.jetifier:jetifier-processor:1.0.0-beta10
+      > Could not resolve org.ow2.asm:asm-util:9.6.
+         > Could not get resource 'https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.6/asm-util-9.6.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.6/asm-util-9.6.pom'. Received status code 429 from server: Too Many Requests
+      > Could not resolve org.ow2.asm:asm-util:9.6.
+         > Could not get resource 'https://plugins.gradle.org/m2/org/ow2/asm/asm-util/9.6/asm-util-9.6.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.6/asm-util-9.6.pom'. Received status code 429 from server: Too Many Requests
+   > Could not resolve org.ow2.asm:asm-commons:9.6.
+     Required by:
+         project : > com.android.application:com.android.application.gradle.plugin:8.6.0 > com.android.tools.build:gradle:8.6.0 > com.android.tools.build.jetifier:jetifier-processor:1.0.0-beta10
+      > Could not resolve org.ow2.asm:asm-commons:9.6.
+         > Could not get resource 'https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.6/asm-commons-9.6.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.6/asm-commons-9.6.pom'. Received status code 429 from server: Too Many Requests
+      > Could not resolve org.ow2.asm:asm-commons:9.6.
+         > Could not get resource 'https://plugins.gradle.org/m2/org/ow2/asm/asm-commons/9.6/asm-commons-9.6.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.6/asm-commons-9.6.pom'. Received status code 429 from server: Too Many Requests
+   > Could not resolve org.jdom:jdom2:2.0.6.
+     Required by:
+         project : > com.android.application:com.android.application.gradle.plugin:8.6.0 > com.android.tools.build:gradle:8.6.0 > com.android.tools.build.jetifier:jetifier-processor:1.0.0-beta10
+      > Could not resolve org.jdom:jdom2:2.0.6.
+         > Could not get resource 'https://repo.maven.apache.org/maven2/org/jdom/jdom2/2.0.6/jdom2-2.0.6.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/org/jdom/jdom2/2.0.6/jdom2-2.0.6.pom'. Received status code 429 from server: Too Many Requests
+      > Could not resolve org.jdom:jdom2:2.0.6.
+         > Could not get resource 'https://plugins.gradle.org/m2/org/jdom/jdom2/2.0.6/jdom2-2.0.6.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/org/jdom/jdom2/2.0.6/jdom2-2.0.6.pom'. Received status code 429 from server: Too Many Requests
+   > Could not resolve commons-codec:commons-codec:1.10.
+     Required by:
+         project : > com.android.application:com.android.application.gradle.plugin:8.6.0 > com.android.tools.build:gradle:8.6.0 > com.android.tools.build:builder:8.6.0
+      > Could not resolve commons-codec:commons-codec:1.10.
+         > Could not get resource 'https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.10/commons-codec-1.10.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.10/commons-codec-1.10.pom'. Received status code 429 from server: Too Many Requests
+      > Could not resolve commons-codec:commons-codec:1.10.
+         > Could not get resource 'https://plugins.gradle.org/m2/commons-codec/commons-codec/1.10/commons-codec-1.10.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.10/commons-codec-1.10.pom'. Received status code 429 from server: Too Many Requests
+   > Could not resolve com.squareup:javawriter:2.5.0.
+     Required by:
+         project : > com.android.application:com.android.application.gradle.plugin:8.6.0 > com.android.tools.build:gradle:8.6.0 > com.android.tools.build:builder:8.6.0
+      > Could not resolve com.squareup:javawriter:2.5.0.
+         > Could not get resource 'https://repo.maven.apache.org/maven2/com/squareup/javawriter/2.5.0/javawriter-2.5.0.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/com/squareup/javawriter/2.5.0/javawriter-2.5.0.pom'. Received status code 429 from server: Too Many Requests
+      > Could not resolve com.squareup:javawriter:2.5.0.
+         > Could not get resource 'https://plugins.gradle.org/m2/com/squareup/javawriter/2.5.0/javawriter-2.5.0.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/com/squareup/javawriter/2.5.0/javawriter-2.5.0.pom'. Received status code 429 from server: Too Many Requests
+   > Could not resolve com.google.code.findbugs:jsr305:3.0.2.
+     Required by:
+         project : > com.android.application:com.android.application.gradle.plugin:8.6.0 > com.android.tools.build:gradle:8.6.0 > com.android.tools.build:builder:8.6.0 > com.android.tools.build:apkzlib:8.6.0
+      > Could not resolve com.google.code.findbugs:jsr305:3.0.2.
+         > Could not get resource 'https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom'. Received status code 429 from server: Too Many Requests
+      > Could not resolve com.google.code.findbugs:jsr305:3.0.2.
+         > Could not get resource 'https://plugins.gradle.org/m2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom'. Received status code 429 from server: Too Many Requests
 
 * Try:
-> Run with --info option to get more log output.
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
 > Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
 
-BUILD FAILED in 1m 24s
-29 actionable tasks: 29 executed
+BUILD FAILED in 2m 25s
