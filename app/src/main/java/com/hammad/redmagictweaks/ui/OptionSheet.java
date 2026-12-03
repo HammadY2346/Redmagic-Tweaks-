@@ -25,6 +25,7 @@ import com.hammad.redmagictweaks.LookPreview;
 import com.hammad.redmagictweaks.Looks;
 import com.hammad.redmagictweaks.Previews;
 import com.hammad.redmagictweaks.R;
+import com.hammad.redmagictweaks.L;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -92,10 +93,10 @@ final class OptionSheet {
     void show() {
         final BottomSheetDialog d = new BottomSheetDialog(a);
         View v = LayoutInflater.from(a).inflate(R.layout.sheet_options, null);
-        ((TextView) v.findViewById(R.id.sheet_title)).setText(item.feature.title);
+        ((TextView) v.findViewById(R.id.sheet_title)).setText(L.t(a, item.feature.title));
         TextView sub = v.findViewById(R.id.sheet_sub);
         String hint = Previews.hint(item.key());
-        sub.setText(hint != null ? hint : screenCategory != null || provider != null ? "Tap an option to see it here. Nothing changes until you apply it." : "Nothing changes until you apply it.");
+        sub.setText(L.t(a, hint != null ? hint : screenCategory != null || provider != null ? "Tap an option to see it here. Nothing changes until you apply it." : "Nothing changes until you apply it."));
         preview = v.findViewById(R.id.sheet_preview);
         list = v.findViewById(R.id.sheet_list);
         boolean grid = provider != null;
