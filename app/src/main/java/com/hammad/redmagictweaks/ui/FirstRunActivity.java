@@ -26,6 +26,7 @@ import com.hammad.redmagictweaks.ModuleStatus;
 import com.hammad.redmagictweaks.Pending;
 import com.hammad.redmagictweaks.Presets;
 import com.hammad.redmagictweaks.R;
+import com.hammad.redmagictweaks.L;
 import com.hammad.redmagictweaks.Root;
 import com.hammad.redmagictweaks.UiPrefs;
 
@@ -39,7 +40,7 @@ public class FirstRunActivity extends BaseActivity {
     @Override protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_first_run);
-        ((CollapsingToolbarLayout) findViewById(R.id.collapsing)).setTitle(com.hammad.redmagictweaks.RussianText.t("Welcome"));
+        ((CollapsingToolbarLayout) findViewById(R.id.collapsing)).setTitle(L.t(this, "Welcome"));
         LinearLayout c = findViewById(R.id.content);
         final boolean oneUi = !com.hammad.redmagictweaks.FlavorBits.leftOut("preset_one_ui");   // the public build has no One UI look
         c.addView(text(oneUi ? BuildConfig.APP_NAME + " gives your REDMAGIC a One UI 8 look and " + Catalog.total(this) + " tweaks. Three steps and you're set."
@@ -54,7 +55,7 @@ public class FirstRunActivity extends BaseActivity {
         b1.addView(button("Copy scope", v -> {
             ClipboardManager cm = getSystemService(ClipboardManager.class);
             if (cm != null) cm.setPrimaryClip(ClipData.newPlainText("LSPosed scope", String.join("\n", scope)));
-            Toast.makeText(this, "Scope list copied", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, L.t(this, "Scope list copied"), Toast.LENGTH_SHORT).show();
         }, false));
         TextView state = text(ModuleStatus.isActive() ? "Module is active" : "Not active yet", 13, ModuleStatus.isActive() ? R.color.ok : R.color.text_dim, 600, 0);
         state.setGravity(Gravity.CENTER_VERTICAL);
@@ -167,7 +168,7 @@ public class FirstRunActivity extends BaseActivity {
 
     private MaterialButton button(String label, View.OnClickListener click, boolean filled) {
         MaterialButton b = new MaterialButton(this, null, filled ? com.google.android.material.R.attr.materialButtonStyle : com.google.android.material.R.attr.materialButtonOutlinedStyle);
-        b.setText(label);
+        b.setText(L.t(this, label));
         b.setCornerRadius(Ui.dp(this, 20));
         b.setOnClickListener(click);
         return b;
@@ -175,7 +176,7 @@ public class FirstRunActivity extends BaseActivity {
 
     private TextView text(String s, float sp, int color, int weight, int topDp) {
         TextView t = new TextView(this);
-        t.setText(com.hammad.redmagictweaks.RussianText.t(s));
+        t.setText(L.t(this, s));
         t.setTextSize(sp);
         t.setTextColor(getColor(color));
         t.setTypeface(Typeface.create(Typeface.DEFAULT, weight, false));
