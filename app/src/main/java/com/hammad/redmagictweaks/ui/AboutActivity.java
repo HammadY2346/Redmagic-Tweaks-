@@ -18,6 +18,7 @@ import com.google.android.material.appbar.MaterialToolbar;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.hammad.redmagictweaks.BuildConfig;
 import com.hammad.redmagictweaks.R;
+import com.hammad.redmagictweaks.L;
 
 import java.io.InputStream;
 
@@ -46,7 +47,7 @@ public class AboutActivity extends BaseActivity {
     @Override protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_about);
-        ((CollapsingToolbarLayout) findViewById(R.id.collapsing)).setTitle(com.hammad.redmagictweaks.RussianText.t("About"));
+        ((CollapsingToolbarLayout) findViewById(R.id.collapsing)).setTitle(L.t(this, "About"));
         MaterialToolbar tb = findViewById(R.id.toolbar);
         tb.setNavigationOnClickListener(v -> finish());
         LinearLayout c = findViewById(R.id.content);
@@ -55,7 +56,11 @@ public class AboutActivity extends BaseActivity {
         LinearLayout app = card();
         app.setGravity(Gravity.CENTER_HORIZONTAL);
         ImageView icon = new ImageView(this);
-        icon.setImageResource(R.mipmap.ic_launcher);
+        icon.setImageResource(com.hammad.redmagictweaks.FlavorBits.appIconRes(this));
+        icon.setClipToOutline(true);
+        icon.setOutlineProvider(new android.view.ViewOutlineProvider() {
+            @Override public void getOutline(android.view.View v, android.graphics.Outline o) { o.setRoundRect(0, 0, v.getWidth(), v.getHeight(), Ui.dp(v.getContext(), 18)); }
+        });
         app.addView(icon, new LinearLayout.LayoutParams(Ui.dp(this, 72), Ui.dp(this, 72)));
         app.addView(text(BuildConfig.APP_NAME, 22, R.color.text, 700, Gravity.CENTER, 8));
         app.addView(text("Version " + BuildConfig.VERSION_NAME + " (" + BuildConfig.VERSION_CODE + ") · " + BuildConfig.FLAVOR + " build", 13, R.color.text_dim, 400, Gravity.CENTER, 2));
@@ -115,7 +120,7 @@ public class AboutActivity extends BaseActivity {
 
     private TextView text(String s, float sp, int color, int weight, int gravity, int topDp) {
         TextView t = new TextView(this);
-        t.setText(com.hammad.redmagictweaks.RussianText.t(s));
+        t.setText(L.t(this, s));
         t.setTextSize(sp);
         t.setTextColor(getColor(color));
         t.setGravity(gravity);
@@ -157,7 +162,7 @@ public class AboutActivity extends BaseActivity {
         final String[] names = new String[(files == null ? 0 : files.length) + 1];
         names[0] = BuildConfig.APP_NAME + " · GNU General Public License v3.0";
         for (int i = 0; files != null && i < files.length; i++) names[i + 1] = files[i].replace(".txt", "").replace('-', ' ');
-        new MaterialAlertDialogBuilder(this).setTitle("Open-source licences").setItems(names, (d, which) -> {
+        new MaterialAlertDialogBuilder(this).setTitle(L.t(this, "Open-source licences")).setItems(names, (d, which) -> {
             if (which == 0) { show(names[0], "This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.\n\nThis program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details: https://www.gnu.org/licenses/gpl-3.0.html\n\nSource: " + repo()); return; }
             try (InputStream in = getAssets().open("licenses/" + files[which - 1])) {
                 java.io.ByteArrayOutputStream b = new java.io.ByteArrayOutputStream();
@@ -170,7 +175,7 @@ public class AboutActivity extends BaseActivity {
 
     private void show(String title, String body) {
         TextView t = new TextView(this);
-        t.setText(body);
+        t.setText(L.t(this, body));
         t.setTextSize(12.5f);
         t.setTextColor(getColor(R.color.text));
         t.setTextIsSelectable(true);
@@ -178,6 +183,6 @@ public class AboutActivity extends BaseActivity {
         t.setPadding(p, Ui.dp(this, 8), p, p);
         ScrollView sv = new ScrollView(this);
         sv.addView(t);
-        new MaterialAlertDialogBuilder(this).setTitle(title).setView(sv).setPositiveButton(android.R.string.ok, null).show();
+        new MaterialAlertDialogBuilder(this).setTitle(L.t(this, title)).setView(sv).setPositiveButton(android.R.string.ok, null).show();
     }
 }
