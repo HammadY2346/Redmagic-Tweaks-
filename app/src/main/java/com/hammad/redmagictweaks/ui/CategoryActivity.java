@@ -403,16 +403,16 @@ public class CategoryActivity extends BaseActivity {
                             : LookPreview.row(CategoryActivity.this, previewValues(), screens, previewWidthDp()));
                     final boolean oneUiLook = "looks".equals(cat.id) && !com.hammad.redmagictweaks.FlavorBits.leftOut("preset_one_ui");
                     img.setOnClickListener(x -> PreviewDialogs.showAll(CategoryActivity.this, oneUiLook ? "One UI 8 look" : cat.title, previewValues()));
-                    ((TextView) v.findViewById(R.id.preview_hint)).setText(oneUiLook
+                    ((TextView) v.findViewById(R.id.preview_hint)).setText(L.t(CategoryActivity.this, oneUiLook
                             ? "What the One UI 8 look gives with your settings. Tap for every screen."
-                            : "Your current settings, drawn the way the phone shows them. Tap for every screen.");
+                            : "Your current settings, drawn the way the phone shows them. Tap for every screen."));
                     break;
                 }
                 case NOTE:
                     ((TextView) v.findViewById(R.id.banner_text)).setText(L.t(CategoryActivity.this, row.text));
                     ((ImageView) v.findViewById(R.id.banner_icon)).setImageResource(R.drawable.ic_info_outline);
                     break;
-                case SUBHEAD: ((TextView) v.findViewById(R.id.subhead)).setText(row.text); break;
+                case SUBHEAD: ((TextView) v.findViewById(R.id.subhead)).setText(L.t(CategoryActivity.this, row.text)); break;
                 default: bindSetting(h, v, row); break;
             }
         }
