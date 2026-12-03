@@ -1657,6 +1657,8 @@ public final class L {
   IDS.put("System UI font", R.string.loc_1644);
   IDS.put("Lock screen clock font", R.string.loc_1645);
   IDS.put("Import a clock font file…", R.string.loc_1646);
+  IDS.put("Every plugin in every game", R.string.game_all_plugins_title);
+  IDS.put("Allows every plugin for every game and adds plugin IDs discovered in the firmware catalogue when the ROM hides them. Each plugin keeps its own on/off switch. Unsupported plugins may appear but may not function on this ROM or in every game. Restart Game Assist after changing.", R.string.game_all_plugins_desc);
   for(String key:IDS.keySet()){
    if(key.matches("(?s).*%(\\d+\\$)?[-#+ 0,(]*\\d*(\\.\\d+)?[sdf].*")){PATTERN_KEYS.add(key);PATTERNS.add(makePattern(key));}
    else if(key.length()>=14)PIECES.add(key);
