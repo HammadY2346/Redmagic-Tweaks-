@@ -332,7 +332,7 @@ public final class RussianText {
             {"GOLDEN SAGA edition","Стиль GOLDEN SAGA"},{"Charging animation","Анимация зарядки"},
             {"Import custom charging frames…","Импортировать пользовательские кадры зарядки…"},
             {"Play charging animation on every screen-on","Показывать анимацию зарядки при каждом включении экрана"},
-            {"Skip the APK scan","Пропустить проверку APK"},{"Hide "install from the store" prompt","Скрыть предложение установить из магазина"},
+            {"Skip the APK scan","Пропустить проверку APK"},{"Hide \"install from the store\" prompt","Скрыть предложение установить из магазина"},
             {"Hide risk / fraud warnings","Скрыть предупреждения о риске / мошенничестве"},
             {"Hide pure-mode switch","Скрыть переключатель чистого режима"}
         };
