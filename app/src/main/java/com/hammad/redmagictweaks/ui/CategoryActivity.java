@@ -36,6 +36,7 @@ import com.hammad.redmagictweaks.Prefs;
 import com.hammad.redmagictweaks.Presets;
 import com.hammad.redmagictweaks.Previews;
 import com.hammad.redmagictweaks.R;
+import com.hammad.redmagictweaks.L;
 import com.hammad.redmagictweaks.Root;
 import com.hammad.redmagictweaks.UiPrefs;
 
@@ -408,7 +409,7 @@ public class CategoryActivity extends BaseActivity {
                     break;
                 }
                 case NOTE:
-                    ((TextView) v.findViewById(R.id.banner_text)).setText(row.text);
+                    ((TextView) v.findViewById(R.id.banner_text)).setText(L.t(CategoryActivity.this, row.text));
                     ((ImageView) v.findViewById(R.id.banner_icon)).setImageResource(R.drawable.ic_info_outline);
                     break;
                 case SUBHEAD: ((TextView) v.findViewById(R.id.subhead)).setText(row.text); break;
@@ -424,14 +425,14 @@ public class CategoryActivity extends BaseActivity {
             lp.leftMargin = lp.rightMargin = Ui.dp(CategoryActivity.this, 4);
             lp.bottomMargin = row.last ? 0 : Ui.dp(CategoryActivity.this, 1);
             v.setLayoutParams(lp);
-            ((TextView) v.findViewById(R.id.title)).setText(titleOf(f));
+            ((TextView) v.findViewById(R.id.title)).setText(L.t(CategoryActivity.this, titleOf(f)));
             final Catalog.Item blocker = Catalog.blockedBy(CategoryActivity.this, it);
             TextView desc = v.findViewById(R.id.desc);
             String needLine = blocker == null ? null : "Needs “" + blocker.feature.title + "” on.";
             boolean detailed = UiPrefs.detailed(CategoryActivity.this) && f.desc != null && !f.desc.isEmpty();
             if (detailed || needLine != null) {
                 desc.setVisibility(View.VISIBLE);
-                desc.setText(needLine == null ? f.desc : detailed ? needLine + " " + f.desc : needLine);
+                desc.setText(L.t(CategoryActivity.this, needLine == null ? f.desc : detailed ? needLine + " " + f.desc : needLine));
             } else desc.setVisibility(View.GONE);
             v.setAlpha(blocker == null ? 1f : 0.55f);
             boolean changed = Catalog.changed(CategoryActivity.this, it);
