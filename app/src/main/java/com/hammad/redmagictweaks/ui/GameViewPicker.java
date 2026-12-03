@@ -33,6 +33,7 @@ import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.hammad.redmagictweaks.Features;
 import com.hammad.redmagictweaks.Prefs;
 import com.hammad.redmagictweaks.R;
+import com.hammad.redmagictweaks.L;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -191,18 +192,18 @@ public final class GameViewPicker {
         box.setPadding(pad, Ui.dp(a, 4), pad, 0);
 
         final EditText search = new EditText(a);
-        search.setHint("Search");
+        search.setHint(L.t(a, "Search"));
         search.setSingleLine(true);
         box.addView(search, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 
         final CheckBox all = new CheckBox(a);
-        all.setText("All apps (not only games)");
+        all.setText(L.t(a, "All apps (not only games)"));
         box.addView(all, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 
         final TextView empty = new TextView(a);
         empty.setPadding(0, Ui.dp(a, 12), 0, Ui.dp(a, 12));
         empty.setTextColor(a.getColor(R.color.text_dim));
-        empty.setText("Loading…");
+        empty.setText(L.t(a, "Loading…"));
         box.addView(empty, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 
         final ProgressBar spin = new ProgressBar(a);
@@ -218,7 +219,7 @@ public final class GameViewPicker {
         list.setAdapter(ad);
 
         final AlertDialog d = new MaterialAlertDialogBuilder(a)
-                .setTitle(boost ? "Boost only these games" : "Game view per game")
+                .setTitle(L.t(a, boost ? "Boost only these games" : "Game view per game"))
                 .setView(box)
                 .setPositiveButton("Done", null)
                 .create();
@@ -228,7 +229,7 @@ public final class GameViewPicker {
             boolean none = ad.getCount() == 0;
             list.setVisibility(none ? View.GONE : View.VISIBLE);
             empty.setVisibility(none ? View.VISIBLE : View.GONE);
-            if (none) empty.setText(all.isChecked() ? "No app matches." : "No game found. Add the game in Game Space, or tick \"All apps\".");
+            if (none) empty.setText(L.t(a, all.isChecked() ? "No app matches." : "No game found. Add the game in Game Space, or tick \"All apps\"."));
         };
         search.addTextChangedListener(new TextWatcher() {
             @Override public void beforeTextChanged(CharSequence s, int st, int c, int af) { }
@@ -284,7 +285,7 @@ public final class GameViewPicker {
         preview.setScaleType(android.widget.ImageView.ScaleType.FIT_CENTER);
         box.addView(preview, new android.widget.LinearLayout.LayoutParams(-1, -2));
         final android.widget.TextView hint = new android.widget.TextView(a);
-        hint.setText("Estimate for PUBG-style games · applies the next time the game opens, no reboot needed");
+        hint.setText(L.t(a, "Estimate for PUBG-style games · applies the next time the game opens, no reboot needed"));
         hint.setTextSize(12);
         hint.setAlpha(0.7f);
         hint.setPadding(0, Ui.dp(a, 6), 0, Ui.dp(a, 4));
@@ -357,14 +358,14 @@ public final class GameViewPicker {
                 Set<String> picked = boostGames(a);
                 boolean on = picked.contains(x.pkg);
                 String state = on ? "Boosted" : picked.isEmpty() && x.rank == 0 ? "Boosted (every Game Space game)" : "Not boosted";
-                r.sub.setText(where + " · " + state);
+                r.sub.setText(L.t(a, where + " · " + state));
                 r.sub.setTextColor(a.getColor(on ? R.color.accent : R.color.text_dim));
                 r.check.setVisibility(View.VISIBLE);
                 r.check.setChecked(on);
                 return v;
             }
             Integer cur = load(a).get(x.pkg);
-            r.sub.setText(where + " · " + (cur == null ? "Same as Game view" : shortView(cur)));
+            r.sub.setText(L.t(a, where + " · " + (cur == null ? "Same as Game view" : shortView(cur))));
             r.sub.setTextColor(a.getColor(cur == null ? R.color.text_dim : R.color.accent));
             r.check.setVisibility(View.GONE);
             return v;
