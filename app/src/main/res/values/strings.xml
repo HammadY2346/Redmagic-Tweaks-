@@ -542,7 +542,7 @@
     <string name="loc_0519" formatted="false">Every app in the module scope restarts by itself (framework tweaks need a reboot).</string>
     <string name="loc_0520" formatted="false">Every hook was also checked against the global / EEA firmware (RedMagic OS 11.0.4, Android 16); tweaks that </string>
     <string name="loc_0521" formatted="false">Every minute the AOD moves a few pixels so the OLED panel does not burn in. Off keeps it still (not recommended for long periods); Stronger moves further every 30 seconds.</string>
-    <string name="loc_0522" formatted="false">Every plugin in every game</string>
+    <string name="loc_0522" formatted="false">Show all Game Space plugins</string>
     <string name="loc_0523" formatted="false">Every setting goes back to stock. Your current setup is saved first as a layout (&quot;Before reset&quot; and the date), so you can restore it from Backup &amp; restore.</string>
     <string name="loc_0524" formatted="false">Every setting of this look goes back to stock. Your current setup is saved first, so you can go back from Saved layouts.</string>
     <string name="loc_0525" formatted="false">Every setting on this page goes back to stock (also the ones hidden in Simple mode).</string>
@@ -1668,5 +1668,5 @@
     <string name="loc_1645" formatted="false">Lock screen clock font</string>
     <string name="loc_1646" formatted="false">Import a clock font file…</string>
     <string name="game_all_plugins_title">Every plugin in every game</string>
-    <string name="game_all_plugins_desc">Allows every plugin for every game and adds plugin IDs discovered in the firmware catalogue when the ROM hides them. Each plugin keeps its own on/off switch. Unsupported plugins may appear but may not function on this ROM or in every game. Restart Game Assist after changing.</string>
+    <string name="game_all_plugins_desc">Shows every plugin entry in Game Assist, including IDs discovered from the firmware catalogue when the ROM hides them. It does not turn plugins on: each plugin keeps its own on/off switch. Unsupported plugins may appear but may not function on this ROM or in every game. Restart Game Assist after changing.</string>
 </resources>
