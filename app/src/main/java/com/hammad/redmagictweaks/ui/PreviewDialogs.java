@@ -17,6 +17,7 @@ import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.hammad.redmagictweaks.LookPreview;
 import com.hammad.redmagictweaks.Looks;
 import com.hammad.redmagictweaks.R;
+import com.hammad.redmagictweaks.L;
 
 /** Preview pictures inside dialogs: a title block with a picture, and the full gallery of every screen. */
 public final class PreviewDialogs {
@@ -33,14 +34,14 @@ public final class PreviewDialogs {
         box.setOrientation(LinearLayout.VERTICAL);
         box.setPadding(dp(c, 24), dp(c, 20), dp(c, 24), dp(c, 4));
         TextView t = new TextView(c);
-        t.setText(title);
+        t.setText(L.t(c, title));
         t.setTextColor(c.getColor(R.color.text));
         t.setTextSize(20);
         t.setTypeface(Typeface.create("sans-serif-medium", Typeface.NORMAL));
         box.addView(t);
         if (subtitle != null && !subtitle.isEmpty()) {
             TextView s = new TextView(c);
-            s.setText(subtitle);
+            s.setText(L.t(c, subtitle));
             s.setTextColor(c.getColor(R.color.text_dim));
             s.setTextSize(12.5f);
             s.setPadding(0, dp(c, 4), 0, 0);
@@ -88,12 +89,12 @@ public final class PreviewDialogs {
         col.addView(hs);
         ScrollView sv = new ScrollView(a);
         sv.addView(col);
-        new MaterialAlertDialogBuilder(a).setTitle(title).setView(sv).setPositiveButton(android.R.string.ok, null).show();
+        new MaterialAlertDialogBuilder(a).setTitle(L.t(a, title)).setView(sv).setPositiveButton(android.R.string.ok, null).show();
     }
 
     private static TextView caption(Context c, String s) {
         TextView t = new TextView(c);
-        t.setText(s);
+        t.setText(L.t(c, s));
         t.setTextColor(c.getColor(R.color.text_dim));
         t.setTextSize(13);
         t.setPadding(0, dp(c, 10), 0, dp(c, 6));
