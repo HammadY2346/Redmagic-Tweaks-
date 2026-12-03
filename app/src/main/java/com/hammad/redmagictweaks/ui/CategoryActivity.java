@@ -30,7 +30,6 @@ import com.hammad.redmagictweaks.FingerprintCustomFeatures;
 import com.hammad.redmagictweaks.FlavorBits;
 import com.hammad.redmagictweaks.Frames;
 import com.hammad.redmagictweaks.LookPreview;
-import com.hammad.redmagictweaks.L;
 import com.hammad.redmagictweaks.Looks;
 import com.hammad.redmagictweaks.Pending;
 import com.hammad.redmagictweaks.Prefs;
@@ -68,7 +67,7 @@ public class CategoryActivity extends BaseActivity {
 
     private static final class Row {
         final int type; final String text; final Catalog.Item item; final boolean first, last;
-        Row(int type, String text, Catalog.Item item, boolean first, boolean last) { this.type = type; this.text = text; this.item = item; this.first = first; this.last = last; }
+        Row(int type, String text, Catalog.Item item, boolean first, boolean last) { this.type = type; this.text = com.hammad.redmagictweaks.RussianText.t(text); this.item = item; this.first = first; this.last = last; }
     }
     private final List<Row> rows = new ArrayList<>();
     /** New settings shown on this visit: they keep their "NEW" badge until the page is left (WhatsNew). */
@@ -80,56 +79,23 @@ public class CategoryActivity extends BaseActivity {
         if (uri == null) return;
         boolean fp = FingerprintCustomFeatures.FP_IMPORT.equals(pendingAction);
         int n = fp ? Frames.fpImportFolder(this, uri) : Frames.importFolder(this, uri);
-        Toast.makeText(this, L.t(this, n == 0 ? "No image frames found in that folder" : n + " frames imported"), Toast.LENGTH_LONG).show();
+        Toast.makeText(this, n == 0 ? "No image frames found in that folder" : n + " frames imported", Toast.LENGTH_LONG).show();
         if (n > 0) Pending.add(this, Catalog.item(fp ? "fpc_anim_set" : "charge_set"));
         refresh();
     });
     private final ActivityResultLauncher<String[]> pickFont = registerForActivityResult(new ActivityResultContracts.OpenDocument(), uri -> {
         if (uri == null) return;
         boolean ok = Frames.fontImport(this, uri);
-        Toast.makeText(this, L.t(this, ok ? "Font imported" : "Could not read that file"), Toast.LENGTH_LONG).show();
+        Toast.makeText(this, ok ? "Font imported" : "Could not read that file", Toast.LENGTH_LONG).show();
         if (ok) Pending.add(this, Catalog.item(CosmeticsFeatures.COS_CLOCK_FONT));
         refresh();
     });
-    private final ActivityResultLauncher<String[]> pickIconZip = registerForActivityResult(new ActivityResultContracts.OpenDocument(), uri -> {
-        if (uri == null) return;
-        busy("Importing icons…", () -> {
-            String err = com.hammad.redmagictweaks.IconZip.importFrom(this, uri);
-            runOnUiThread(() -> {
-                if (err != null) { new MaterialAlertDialogBuilder(this).setTitle(L.t(this, "Import failed")).setMessage(err).setPositiveButton(android.R.string.ok, null).show(); return; }
-                refresh();
-                IconPackPicker.restartLauncher(this, com.hammad.redmagictweaks.IconZip.label(this));
-            });
-        });
-    });
-    private final ActivityResultLauncher<String[]> pickAodVideo = registerForActivityResult(new ActivityResultContracts.OpenDocument(), uri -> {
-        if (uri == null) return;
-        busy("Importing…", () -> {
-            String err = com.hammad.redmagictweaks.AodVideo.importFrom(this, uri);
-            runOnUiThread(() -> {
-                if (err != null) { new MaterialAlertDialogBuilder(this).setTitle(L.t(this, "Import failed")).setMessage(err).setPositiveButton(android.R.string.ok, null).show(); return; }
-                Toast.makeText(this, L.t(this, "AOD video set: it plays the next time the AOD shows"), Toast.LENGTH_LONG).show();
-                refresh();
-            });
-        });
-    });
-
-    /** AOD video row: pick one, or change / remove the one that is set. */
-    private void aodVideo() {
-        if (com.hammad.redmagictweaks.AodVideo.meta(this) == null) { pickAodVideo.launch(new String[]{"video/*"}); return; }
-        new MaterialAlertDialogBuilder(this).setTitle(L.t(this, "AOD video"))
-                .setItems(new String[]{"Pick another video", "Remove the video"}, (d, which) -> {
-                    if (which == 0) pickAodVideo.launch(new String[]{"video/*"});
-                    else { com.hammad.redmagictweaks.AodVideo.remove(this); refresh(); }
-                }).show();
-    }
-
     private final ActivityResultLauncher<String[]> pickBootZip = registerForActivityResult(new ActivityResultContracts.OpenDocument(), uri -> {
         if (uri == null) return;
         busy("Importing…", () -> {
             String err = BootAnim.importZip(this, uri);
             runOnUiThread(() -> {
-                if (err != null) { new MaterialAlertDialogBuilder(this).setTitle(L.t(this, "Import failed")).setMessage(err).setPositiveButton(android.R.string.ok, null).show(); return; }
+                if (err != null) { new MaterialAlertDialogBuilder(this).setTitle("Import failed").setMessage(err).setPositiveButton(android.R.string.ok, null).show(); return; }
                 Prefs.set(this, BootAnimFeatures.BOOTANIM, BootAnimFeatures.DEFS.length - 1);
                 thumbs.clear(); refresh();
                 applyBootAnim();
@@ -140,7 +106,7 @@ public class CategoryActivity extends BaseActivity {
     /** Long work off the UI thread behind a small progress dialog. */
     private void busy(String msg, Runnable work) {
         final android.app.ProgressDialog dlg = new android.app.ProgressDialog(this);
-        dlg.setMessage(L.t(this, msg)); dlg.setCancelable(false); dlg.show();
+        dlg.setMessage(msg); dlg.setCancelable(false); dlg.show();
         new Thread(() -> { try { work.run(); } finally { runOnUiThread(dlg::dismiss); } }).start();
     }
 
@@ -149,9 +115,9 @@ public class CategoryActivity extends BaseActivity {
         final String[] res = new String[1];
         busy("Preparing the boot animation…", () -> {
             res[0] = BootAnim.apply(getApplicationContext(), idx);
-            runOnUiThread(() -> new MaterialAlertDialogBuilder(this).setTitle(L.t(this, "Boot animation")).setMessage(res[0])
-                    .setPositiveButton(L.t(this, "Reboot now"), (d, w) -> new Thread(Root::reboot).start())
-                    .setNegativeButton(L.t(this, "Later"), null).show());
+            runOnUiThread(() -> new MaterialAlertDialogBuilder(this).setTitle("Boot animation").setMessage(res[0])
+                    .setPositiveButton("Reboot now", (d, w) -> new Thread(Root::reboot).start())
+                    .setNegativeButton("Later", null).show());
         });
     }
 
@@ -159,8 +125,8 @@ public class CategoryActivity extends BaseActivity {
         final String[] res = new String[1];
         busy("Checking…", () -> {
             res[0] = BootAnim.status();
-            runOnUiThread(() -> new MaterialAlertDialogBuilder(this).setTitle(L.t(this, "Boot animation status")).setMessage(res[0])
-                    .setPositiveButton(L.t(this, "Restore stock"), (d, w) -> { Prefs.set(this, BootAnimFeatures.BOOTANIM, 0); thumbs.clear(); refresh(); applyBootAnim(); })
+            runOnUiThread(() -> new MaterialAlertDialogBuilder(this).setTitle("Boot animation status").setMessage(res[0])
+                    .setPositiveButton("Restore stock", (d, w) -> { Prefs.set(this, BootAnimFeatures.BOOTANIM, 0); thumbs.clear(); refresh(); applyBootAnim(); })
                     .setNegativeButton(android.R.string.ok, null).show());
         });
     }
@@ -174,7 +140,7 @@ public class CategoryActivity extends BaseActivity {
         if (cat == null) { finish(); return; }
         setContentView(R.layout.activity_category);
         CollapsingToolbarLayout col = findViewById(R.id.collapsing);
-        col.setTitle(L.t(this, q != null ? "“" + q + "”" : cat.title));
+        col.setTitle(q != null ? "“" + q + "”" : cat.title);
         MaterialToolbar tb = findViewById(R.id.toolbar);
         tb.setNavigationOnClickListener(v -> finish());
         tb.getMenu().findItem(R.id.action_advanced).setChecked(UiPrefs.advanced(this));
@@ -206,11 +172,11 @@ public class CategoryActivity extends BaseActivity {
             Prefs.get(this).registerOnSharedPreferenceChangeListener(prefWatch);
         }
         if (cat.advanced && !UiPrefs.advancedWarned(this)) {
-            new MaterialAlertDialogBuilder(this).setTitle(L.t(this, "Advanced"))
-                    .setMessage(L.t(this, "These tweaks switch off protections (screenshots in banking apps, touches through overlays, the last warning before installing a risky APK) or let the phone run hotter than ZTE allows. Turn one on only when you know you need it."))
+            new MaterialAlertDialogBuilder(this).setTitle("Advanced")
+                    .setMessage("These tweaks switch off protections (screenshots in banking apps, touches through overlays, the last warning before installing a risky APK) or let the phone run hotter than ZTE allows. Turn one on only when you know you need it.")
                     .setCancelable(false)
-                    .setPositiveButton(L.t(this, "I understand"), (d, w) -> UiPrefs.setAdvancedWarned(this))
-                    .setNegativeButton(L.t(this, "Back"), (d, w) -> finish()).show();
+                    .setPositiveButton("I understand", (d, w) -> UiPrefs.setAdvancedWarned(this))
+                    .setNegativeButton("Back", (d, w) -> finish()).show();
         }
     }
 
@@ -270,9 +236,9 @@ public class CategoryActivity extends BaseActivity {
     }
 
     private void resetPage() {
-        new MaterialAlertDialogBuilder(this).setTitle(L.t(this, "Reset ") + cat.title + " to stock?")
-                .setMessage(L.t(this, "Every setting on this page goes back to stock (also the ones hidden in Simple mode)."))
-                .setPositiveButton(L.t(this, "Reset"), (d, w) -> {
+        new MaterialAlertDialogBuilder(this).setTitle("Reset " + cat.title + " to stock?")
+                .setMessage("Every setting on this page goes back to stock (also the ones hidden in Simple mode).")
+                .setPositiveButton("Reset", (d, w) -> {
                     for (Catalog.Item it : cat.items()) if (Catalog.changed(this, it)) { Catalog.reset(this, it); Pending.add(this, it); }
                     refresh();
                 })
@@ -318,13 +284,12 @@ public class CategoryActivity extends BaseActivity {
         if (BootAnimFeatures.BOOTANIM_IMPORT.equals(f.key)) return BootAnim.customFile(this).isFile() ? "Imported" : "Pick a .zip";
         if (BootAnimFeatures.BOOTANIM_STATUS.equals(f.key)) return "Check";
         if (com.hammad.redmagictweaks.LockFeatures.VIDEO.equals(f.key)) return com.hammad.redmagictweaks.LockVideo.label(this);
-        if (com.hammad.redmagictweaks.AodFeatures.VIDEO.equals(f.key)) return com.hammad.redmagictweaks.AodVideo.label(this);
         if (f.key.startsWith("preset_")) return f.key.startsWith("preset_one_ui") ? "Preview and apply" : "Preview and reset";
         if (Catalog.SAVED_LAYOUTS.equals(f.key)) { int n = com.hammad.redmagictweaks.LayoutStore.all(this).size(); return n == 0 ? "None yet" : n + " saved"; }
         if (Features.LAUNCHER_ICON_PACK.equals(f.key)) return IconPackPicker.label(this);
         if (Features.GAME_VIEW_GAMES.equals(f.key)) return GameViewPicker.label(this);
         if (Features.GAME_LAUNCH_BOOST_GAMES.equals(f.key)) return GameViewPicker.boostLabel(this);
-        return FlavorBits.actionLabel(this, f.key);
+        return FlavorBits.actionLabel(f.key);
     }
 
     private void act(Catalog.Item it) {
@@ -334,17 +299,15 @@ public class CategoryActivity extends BaseActivity {
         else if (BootAnimFeatures.BOOTANIM_IMPORT.equals(f.key)) pickBootZip.launch(new String[]{"application/zip", "application/x-zip-compressed", "application/octet-stream"});
         else if (BootAnimFeatures.BOOTANIM_STATUS.equals(f.key)) bootAnimStatus();
         else if (com.hammad.redmagictweaks.LockFeatures.VIDEO.equals(f.key)) startActivity(new Intent(this, LockVideoActivity.class));
-        else if (com.hammad.redmagictweaks.AodFeatures.VIDEO.equals(f.key)) aodVideo();
         else if (Catalog.SAVED_LAYOUTS.equals(f.key)) showLayouts();
         else if (f.key.startsWith("preset_")) {
             boolean apply = f.key.startsWith("preset_one_ui"), launcher = f.key.endsWith("_launcher");
             Object[][] set = launcher ? (apply ? Presets.ONE_UI_LAUNCHER : Presets.STOCK_LAUNCHER) : (apply ? Presets.ONE_UI : Presets.STOCK);
             showPreset(f.title, set, launcher);
-        } else if (Features.LAUNCHER_ICON_PACK.equals(f.key)) IconPackPicker.show(this, this::refresh,
-                () -> pickIconZip.launch(new String[]{"application/zip", "application/x-zip-compressed", "application/octet-stream", "*/*"}));
+        } else if (Features.LAUNCHER_ICON_PACK.equals(f.key)) IconPackPicker.show(this, this::refresh);
         else if (Features.GAME_VIEW_GAMES.equals(f.key)) GameViewPicker.show(this, this::refresh);
         else if (Features.GAME_LAUNCH_BOOST_GAMES.equals(f.key)) GameViewPicker.showBoost(this, this::refresh);
-        else FlavorBits.runAction(this, f.key, this::refresh);
+        else FlavorBits.runAction(this, f.key);
     }
 
     /** What it does, what it needs, and Reset to stock. */
@@ -356,24 +319,24 @@ public class CategoryActivity extends BaseActivity {
         String desc = it.feature.desc == null ? "" : it.feature.desc;
         String what = com.hammad.redmagictweaks.WhatsNew.since(it.feature) != null ? com.hammad.redmagictweaks.WhatsNew.what(it.key()) : null;
         if (what != null) desc = desc.isEmpty() ? what : desc + "\n\n" + what;
-        MaterialAlertDialogBuilder b = new MaterialAlertDialogBuilder(this).setTitle(L.t(this, it.feature.title))
-                .setMessage(L.t(this, desc + (need.isEmpty() ? "" : (desc.isEmpty() ? "" : "\n\n") + need)))
+        MaterialAlertDialogBuilder b = new MaterialAlertDialogBuilder(this).setTitle(it.feature.title)
+                .setMessage(desc + (need.isEmpty() ? "" : (desc.isEmpty() ? "" : "\n\n") + need))
                 .setPositiveButton(android.R.string.ok, null);
-        if (Catalog.changed(this, it)) b.setNeutralButton(L.t(this, "Reset to stock"), (d, w) -> { Catalog.reset(this, it); Pending.add(this, it); refresh(); });
+        if (Catalog.changed(this, it)) b.setNeutralButton("Reset to stock", (d, w) -> { Catalog.reset(this, it); Pending.add(this, it); refresh(); });
         b.show();
     }
 
     /** A setting that waits for a switch that is off: offer to turn the switch on, then carry on. */
     private void askParent(Catalog.Item parent, Runnable then) {
-        new MaterialAlertDialogBuilder(this).setTitle(L.t(this, "Turn on “") + parent.feature.title + "”?")
-                .setMessage(L.t(this, "This option changes ") + parent.feature.title + ", which is off, so it would do nothing yet.")
-                .setPositiveButton(L.t(this, "Turn it on"), (d, w) -> {
+        new MaterialAlertDialogBuilder(this).setTitle("Turn on “" + parent.feature.title + "”?")
+                .setMessage("This option changes " + parent.feature.title + ", which is off, so it would do nothing yet.")
+                .setPositiveButton("Turn it on", (d, w) -> {
                     Prefs.set(this, parent.key(), true);
                     Pending.add(this, parent);
                     refresh();
                     then.run();
                 })
-                .setNeutralButton(L.t(this, "Just set it"), (d, w) -> then.run())
+                .setNeutralButton("Just set it", (d, w) -> then.run())
                 .setNegativeButton(android.R.string.cancel, null).show();
     }
 
@@ -381,9 +344,9 @@ public class CategoryActivity extends BaseActivity {
         new OptionSheet(this, it, screens != null && LookPreview.uses(it.key()) ? cat.id : null, (value, changed) -> {
             if (!changed) return;
             if ("fw_volume_boost".equals(it.key()) && value > 0) {
-                new MaterialAlertDialogBuilder(this).setTitle(L.t(this, "Volume boost"))
-                        .setMessage(L.t(this, "Above the stock maximum the speakers can distort or wear out faster, and loud headphones can damage your hearing. Raise the volume slowly and turn the boost off if it crackles."))
-                        .setPositiveButton(L.t(this, "Turn it on"), (d, w) -> applyChoice(it, value))
+                new MaterialAlertDialogBuilder(this).setTitle("Volume boost")
+                        .setMessage("Above the stock maximum the speakers can distort or wear out faster, and loud headphones can damage your hearing. Raise the volume slowly and turn the boost off if it crackles.")
+                        .setPositiveButton("Turn it on", (d, w) -> applyChoice(it, value))
                         .setNegativeButton(android.R.string.cancel, null).show();
                 return;
             }
@@ -439,16 +402,16 @@ public class CategoryActivity extends BaseActivity {
                             : LookPreview.row(CategoryActivity.this, previewValues(), screens, previewWidthDp()));
                     final boolean oneUiLook = "looks".equals(cat.id) && !com.hammad.redmagictweaks.FlavorBits.leftOut("preset_one_ui");
                     img.setOnClickListener(x -> PreviewDialogs.showAll(CategoryActivity.this, oneUiLook ? "One UI 8 look" : cat.title, previewValues()));
-                    ((TextView) v.findViewById(R.id.preview_hint)).setText(L.t(CategoryActivity.this, oneUiLook
+                    ((TextView) v.findViewById(R.id.preview_hint)).setText(oneUiLook
                             ? "What the One UI 8 look gives with your settings. Tap for every screen."
-                            : "Your current settings, drawn the way the phone shows them. Tap for every screen."));
+                            : "Your current settings, drawn the way the phone shows them. Tap for every screen.");
                     break;
                 }
                 case NOTE:
-                    ((TextView) v.findViewById(R.id.banner_text)).setText(L.t(CategoryActivity.this, row.text));
+                    ((TextView) v.findViewById(R.id.banner_text)).setText(row.text);
                     ((ImageView) v.findViewById(R.id.banner_icon)).setImageResource(R.drawable.ic_info_outline);
                     break;
-                case SUBHEAD: ((TextView) v.findViewById(R.id.subhead)).setText(L.t(CategoryActivity.this, row.text)); break;
+                case SUBHEAD: ((TextView) v.findViewById(R.id.subhead)).setText(row.text); break;
                 default: bindSetting(h, v, row); break;
             }
         }
@@ -461,27 +424,27 @@ public class CategoryActivity extends BaseActivity {
             lp.leftMargin = lp.rightMargin = Ui.dp(CategoryActivity.this, 4);
             lp.bottomMargin = row.last ? 0 : Ui.dp(CategoryActivity.this, 1);
             v.setLayoutParams(lp);
-            ((TextView) v.findViewById(R.id.title)).setText(L.t(CategoryActivity.this, titleOf(f)));
+            ((TextView) v.findViewById(R.id.title)).setText(titleOf(f));
             final Catalog.Item blocker = Catalog.blockedBy(CategoryActivity.this, it);
             TextView desc = v.findViewById(R.id.desc);
             String needLine = blocker == null ? null : "Needs “" + blocker.feature.title + "” on.";
             boolean detailed = UiPrefs.detailed(CategoryActivity.this) && f.desc != null && !f.desc.isEmpty();
             if (detailed || needLine != null) {
                 desc.setVisibility(View.VISIBLE);
-                desc.setText(L.t(CategoryActivity.this, needLine == null ? f.desc : detailed ? needLine + " " + f.desc : needLine));
+                desc.setText(needLine == null ? f.desc : detailed ? needLine + " " + f.desc : needLine);
             } else desc.setVisibility(View.GONE);
             v.setAlpha(blocker == null ? 1f : 0.55f);
             boolean changed = Catalog.changed(CategoryActivity.this, it);
             TextView value = v.findViewById(R.id.value);
             String val = valueText(it);
             value.setVisibility(val == null ? View.GONE : View.VISIBLE);
-            if (val != null) value.setText(L.t(CategoryActivity.this, val));
+            if (val != null) value.setText(val);
             value.setTextColor(getColor(f.type == Features.Type.ACTION || changed ? R.color.accent : R.color.text_dim));
             v.findViewById(R.id.changed).setVisibility(changed && f.type != Features.Type.SWITCH ? View.VISIBLE : View.GONE);
             TextView badge = v.findViewById(R.id.badge);
             String b = Catalog.badge(it);
             badge.setVisibility(b == null ? View.GONE : View.VISIBLE);
-            if (b != null) badge.setText(L.t(CategoryActivity.this, b));
+            if (b != null) badge.setText(b);
             View info = v.findViewById(R.id.info);
             boolean hasDesc = f.desc != null && !f.desc.isEmpty();
             info.setVisibility(hasDesc ? View.VISIBLE : View.GONE);
