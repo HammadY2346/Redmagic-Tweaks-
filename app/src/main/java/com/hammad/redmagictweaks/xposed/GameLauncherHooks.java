@@ -16,7 +16,16 @@ final class GameLauncherHooks {
     static void install(ClassLoader cl) {
         Class<?> tgk = H.cls(cl, "cn.nubia.tgk.TgkHelper");
         if (tgk != null) {
-            H.constant(tgk, "disableTgkFunction", boolean.class, H.types(String.class), false, () -> Cfg.on(Features.GAME_TGK_ALL));
+            // Do not use H.constant() here: its signature fallback is ambiguous on current
+            // firmware (isDefaultTgkEnableGame and setShoulderConfig share boolean(String)).
+            // Hook only the real method name when present; the TGK disable-option and blacklist
+            // hooks below remain active without risking either unrelated candidate.
+            java.lang.reflect.Method disable = H.find(tgk, "disableTgkFunction", String.class);
+            if (disable != null) H.hook(disable, new XC_MethodHook() {
+                @Override protected void beforeHookedMethod(MethodHookParam p) {
+                    if (Cfg.on(Features.GAME_TGK_ALL)) p.setResult(false);
+                }
+            });
             H.constant(tgk, "getTgkDisableOpt", int.class, H.types(ContentResolver.class, String.class), 0, () -> Cfg.on(Features.GAME_TGK_ALL));
         }
         Class<?> pc = H.cls(cl, "cn.nubia.gamelauncher.gamecontrolpanel.config.PluginConfig");

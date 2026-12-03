@@ -17,7 +17,7 @@
         android:textColor="@color/text_dim" android:textSize="13sp" />
     <ImageView android:id="@+id/sheet_preview" android:layout_width="wrap_content" android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal" android:layout_marginTop="12dp" android:adjustViewBounds="true"
-        android:maxHeight="300dp" android:contentDescription="Preview" />
+        android:maxHeight="300dp" android:contentDescription="@string/loc_1092" />
     <androidx.recyclerview.widget.RecyclerView android:id="@+id/sheet_list"
         android:layout_width="match_parent" android:layout_height="wrap_content"
         android:layout_marginTop="8dp" android:clipToPadding="false" android:paddingStart="8dp" android:paddingEnd="8dp"
@@ -34,6 +34,6 @@
             android:layout_height="wrap_content" android:text="@android:string/cancel" />
         <com.google.android.material.button.MaterialButton android:id="@+id/sheet_apply"
             android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp"
-            android:text="Apply" />
+            android:text="@string/loc_0237" />
     </LinearLayout>
 </LinearLayout>

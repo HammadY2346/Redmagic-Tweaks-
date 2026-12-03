@@ -248,7 +248,7 @@ public final class Features {
         R.drawable.ic_game,
         new String[]{"cn.nubia.gameassist", "cn.nubia.gamelauncher", "cn.nubia.gamehelpmodule", "cn.nubia.gamelab", "cn.nubia.gamehighlights"},
         new Feature(GAME_UNFREEZE, "Game Assist in every app", "Shoulder keys, plugins and the in-game panel work in any app, not just whitelisted games. Restart Game Assist after changing."),
-        new Feature(GAME_ALL_PLUGINS, "Every plugin in every game", "Game Assist keeps a list of which plugins each game gets. This answers yes for every plugin in every game; each plugin keeps its own on/off switch. Some are made for particular games (combat power, predictions, AI detection) and may show but do nothing elsewhere. Also part of \"Game Assist in every app\". Restart Game Assist after changing."),
+        new Feature(GAME_ALL_PLUGINS, "Show all Game Space plugins", "Shows every plugin entry in Game Assist, including IDs discovered from the firmware catalogue when the ROM hides them. It does not turn plugins on: each plugin keeps its own on/off switch. Unsupported plugins may appear but may not function on this ROM or in every game. Restart Game Assist after changing."),
         new Feature(GAME_MACRO_ANY, "Macros and combos in any game", "Removes the macro / one-key combo blacklist."),
         new Feature(GAME_COMBO_SPEED, "Combo playback speed control", "Enables the hidden playback-speed option for recorded combos."),
         new Feature(GAME_TGK_ALL, "Trigger-key linkage everywhere", "Shoulder-trigger key mapping is never disabled per game."),

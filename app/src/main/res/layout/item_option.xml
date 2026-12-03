@@ -8,5 +8,5 @@
         android:layout_height="wrap_content" android:paddingTop="10dp" android:paddingBottom="10dp"
         android:textColor="@color/text" android:textSize="16sp" />
     <ImageView android:id="@+id/opt_check" android:layout_width="22dp" android:layout_height="22dp"
-        android:src="@drawable/ic_check" android:visibility="invisible" android:contentDescription="Selected" />
+        android:src="@drawable/ic_check" android:visibility="invisible" android:contentDescription="@string/loc_1263" />
 </LinearLayout>

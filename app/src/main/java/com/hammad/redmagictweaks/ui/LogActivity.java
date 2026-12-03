@@ -25,6 +25,7 @@ import com.google.android.material.chip.ChipGroup;
 import com.google.android.material.materialswitch.MaterialSwitch;
 import com.hammad.redmagictweaks.LogStore;
 import com.hammad.redmagictweaks.R;
+import com.hammad.redmagictweaks.L;
 
 import java.io.File;
 import java.io.OutputStream;
@@ -51,7 +52,7 @@ public class LogActivity extends AppCompatActivity {
             if (id == R.id.action_copy) {
                 ClipboardManager cm = getSystemService(ClipboardManager.class);
                 cm.setPrimaryClip(ClipData.newPlainText((com.hammad.redmagictweaks.BuildConfig.APP_NAME + " log"), String.join("\n", shown)));
-                Toast.makeText(this, "Copied", Toast.LENGTH_SHORT).show();
+                Toast.makeText(this, L.t(this, "Copied"), Toast.LENGTH_SHORT).show();
                 return true;
             }
             if (id == R.id.action_share) { shareTxt(); return true; }
@@ -64,7 +65,7 @@ public class LogActivity extends AppCompatActivity {
         logSwitch.setOnCheckedChangeListener((b, on) -> {
             if (on == LogStore.enabled(this)) return;
             LogStore.setEnabled(this, on);
-            Toast.makeText(this, on ? "Logging on" : "Logging off", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, L.t(this, on ? "Logging on" : "Logging off"), Toast.LENGTH_SHORT).show();
             reload();
         });
         ChipGroup filters = findViewById(R.id.filters);
@@ -85,7 +86,7 @@ public class LogActivity extends AppCompatActivity {
 
     /** The lines shown (current filter) as a .txt file through the share sheet. */
     private void shareTxt() {
-        if (shown.isEmpty()) { Toast.makeText(this, "Nothing to share", Toast.LENGTH_SHORT).show(); return; }
+        if (shown.isEmpty()) { Toast.makeText(this, L.t(this, "Nothing to share"), Toast.LENGTH_SHORT).show(); return; }
         try {
             File f = LogStore.exportTxt(this, shown, filterName());
             Uri u = FileProvider.getUriForFile(this, getPackageName() + ".files", f);
@@ -102,7 +103,7 @@ public class LogActivity extends AppCompatActivity {
 
     /** The lines shown as Download/<app>-log-<time>.txt (no storage permission needed). */
     private void saveTxt() {
-        if (shown.isEmpty()) { Toast.makeText(this, "Nothing to save", Toast.LENGTH_SHORT).show(); return; }
+        if (shown.isEmpty()) { Toast.makeText(this, L.t(this, "Nothing to save"), Toast.LENGTH_SHORT).show(); return; }
         String name = LogStore.txtName();
         try {
             ContentValues cv = new ContentValues();

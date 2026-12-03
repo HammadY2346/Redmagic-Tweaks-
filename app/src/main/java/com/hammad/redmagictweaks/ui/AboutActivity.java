@@ -17,6 +17,7 @@ import com.google.android.material.appbar.CollapsingToolbarLayout;
 import com.google.android.material.appbar.MaterialToolbar;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.hammad.redmagictweaks.BuildConfig;
+import com.hammad.redmagictweaks.L;
 import com.hammad.redmagictweaks.R;
 
 import java.io.InputStream;
@@ -46,7 +47,7 @@ public class AboutActivity extends BaseActivity {
     @Override protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_about);
-        ((CollapsingToolbarLayout) findViewById(R.id.collapsing)).setTitle("About");
+        ((CollapsingToolbarLayout) findViewById(R.id.collapsing)).setTitle(L.t(this, "About"));
         MaterialToolbar tb = findViewById(R.id.toolbar);
         tb.setNavigationOnClickListener(v -> finish());
         LinearLayout c = findViewById(R.id.content);
@@ -119,7 +120,7 @@ public class AboutActivity extends BaseActivity {
 
     private TextView text(String s, float sp, int color, int weight, int gravity, int topDp) {
         TextView t = new TextView(this);
-        t.setText(s);
+        t.setText(L.t(this, s));
         t.setTextSize(sp);
         t.setTextColor(getColor(color));
         t.setGravity(gravity);
@@ -161,7 +162,7 @@ public class AboutActivity extends BaseActivity {
         final String[] names = new String[(files == null ? 0 : files.length) + 1];
         names[0] = BuildConfig.APP_NAME + " · GNU General Public License v3.0";
         for (int i = 0; files != null && i < files.length; i++) names[i + 1] = files[i].replace(".txt", "").replace('-', ' ');
-        new MaterialAlertDialogBuilder(this).setTitle("Open-source licences").setItems(names, (d, which) -> {
+        new MaterialAlertDialogBuilder(this).setTitle(L.t(this, "Open-source licences")).setItems(names, (d, which) -> {
             if (which == 0) { show(names[0], "This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.\n\nThis program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details: https://www.gnu.org/licenses/gpl-3.0.html\n\nSource: " + repo()); return; }
             try (InputStream in = getAssets().open("licenses/" + files[which - 1])) {
                 java.io.ByteArrayOutputStream b = new java.io.ByteArrayOutputStream();

@@ -27,6 +27,7 @@ import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.google.android.material.slider.RangeSlider;
 import com.hammad.redmagictweaks.LockVideo;
 import com.hammad.redmagictweaks.R;
+import com.hammad.redmagictweaks.L;
 
 import java.util.List;
 import java.util.Locale;
@@ -67,7 +68,7 @@ public class LockVideoActivity extends BaseActivity {
     @Override protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_about);
-        ((CollapsingToolbarLayout) findViewById(R.id.collapsing)).setTitle("Lock screen video");
+        ((CollapsingToolbarLayout) findViewById(R.id.collapsing)).setTitle(L.t(this, "Lock screen video"));
         MaterialToolbar tb = findViewById(R.id.toolbar);
         tb.setNavigationOnClickListener(v -> finish());
         content = findViewById(R.id.content);
@@ -153,7 +154,7 @@ public class LockVideoActivity extends BaseActivity {
         content.removeAllViews();
         int total = Math.max(0, durationMs / 100);
         if (total < TENTHS_MIN) {
-            Toast.makeText(this, "This video is shorter than a second.", Toast.LENGTH_LONG).show();
+            Toast.makeText(this, L.t(this, "This video is shorter than a second."), Toast.LENGTH_LONG).show();
             showCurrent();
             return;
         }
@@ -201,7 +202,7 @@ public class LockVideoActivity extends BaseActivity {
     }
 
     private void updateRange() {
-        if (range != null) range.setText(String.format(Locale.US, "%s – %s · %.1f s", time(startMs), time(endMs), (endMs - startMs) / 1000f));
+        if (range != null) range.setText(L.t(this, String.format(Locale.US, "%s – %s · %.1f s", time(startMs), time(endMs), (endMs - startMs) / 1000f)));
     }
 
     private void save() {
@@ -223,13 +224,13 @@ public class LockVideoActivity extends BaseActivity {
                 LockVideo.Meta m = LockVideo.importClip(this, uri, s, e);
                 runOnUiThread(() -> {
                     d.dismiss();
-                    Toast.makeText(this, String.format(Locale.US, "Lock screen video set (%.1f s). Lock the phone to see it.", (m.endMs - m.startMs) / 1000f), Toast.LENGTH_LONG).show();
+                    Toast.makeText(this, L.t(this, String.format(Locale.US, "Lock screen video set (%.1f s). Lock the phone to see it.", (m.endMs - m.startMs) / 1000f)), Toast.LENGTH_LONG).show();
                     showCurrent();
                 });
             } catch (Exception ex) {
                 runOnUiThread(() -> {
                     d.dismiss();
-                    new MaterialAlertDialogBuilder(this).setTitle("Couldn't use this video")
+                    new MaterialAlertDialogBuilder(this).setTitle(L.t(this, "Couldn't use this video"))
                             .setMessage(ex.getMessage() == null ? ex.toString() : ex.getMessage())
                             .setPositiveButton(android.R.string.ok, null).show();
                 });
@@ -238,9 +239,9 @@ public class LockVideoActivity extends BaseActivity {
     }
 
     private void confirmRemove() {
-        new MaterialAlertDialogBuilder(this).setTitle("Remove the lock screen video?")
-                .setMessage("The lock screen shows its wallpaper again.")
-                .setPositiveButton("Remove", (d, w) -> { LockVideo.remove(this); showCurrent(); })
+        new MaterialAlertDialogBuilder(this).setTitle(L.t(this, "Remove the lock screen video?"))
+                .setMessage(L.t(this, "The lock screen shows its wallpaper again."))
+                .setPositiveButton(L.t(this, "Remove"), (d, w) -> { LockVideo.remove(this); showCurrent(); })
                 .setNegativeButton(android.R.string.cancel, null).show();
     }
 
@@ -261,7 +262,7 @@ public class LockVideoActivity extends BaseActivity {
             video.start();
         });
         video.setOnCompletionListener(mp -> { video.seekTo(startMs); video.start(); });
-        video.setOnErrorListener((mp, what, extra) -> { Toast.makeText(this, "The preview can't play this video (" + what + ")", Toast.LENGTH_SHORT).show(); return true; });
+        video.setOnErrorListener((mp, what, extra) -> { Toast.makeText(this, L.t(this, "The preview can't play this video (" + what + ")"), Toast.LENGTH_SHORT).show(); return true; });
         video.setVideoURI(uri);
         int height = Ui.dp(this, h > w ? 420 : 240);
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, height);
@@ -284,7 +285,7 @@ public class LockVideoActivity extends BaseActivity {
 
     private MaterialButton button(String label, boolean primary, View.OnClickListener click) {
         MaterialButton b = primary ? new MaterialButton(this) : new MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle);
-        b.setText(label);
+        b.setText(L.t(this, label));
         b.setOnClickListener(click);
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f);
         lp.setMarginEnd(Ui.dp(this, 8));
@@ -294,7 +295,7 @@ public class LockVideoActivity extends BaseActivity {
 
     private TextView text(String s, float sp, int color, int weight, int topDp) {
         TextView t = new TextView(this);
-        t.setText(s);
+        t.setText(L.t(this, s));
         t.setTextSize(sp);
         t.setTextColor(getColor(color));
         t.setTypeface(Typeface.create(Typeface.DEFAULT, weight, false));

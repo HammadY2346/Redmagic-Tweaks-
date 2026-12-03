@@ -406,92 +406,42 @@ final class GameAssistHooks {
         Lx.i("GameAssist: active-mode hooks " + n);
     }
 
-    // ------------------------------------------------------------ every plugin in every game (GAME_ALL_PLUGINS)
+    // ------------------------------------------------------------ plugin catalogue visibility (GAME_ALL_PLUGINS)
 
-    private static final String QS_TILE = "cn.nubia.gameassist.common.QSTile";
-    /** Plugins that need hardware this phone lacks: left to their own check. */
-    private static final java.util.Set<String> KEEP_OWN_CHECK = new java.util.HashSet<>(java.util.Arrays.asList(
-            "cn.nubia.gameassist.plugin.tiles.LiquidCoolingTile"));
+    /** GAME_UNFREEZE is separate; GAME_ALL_PLUGINS must never override a user's per-plugin on/off choice. */
+    private static boolean allPluginsOn() { return Cfg.on(Features.GAME_UNFREEZE); }
 
     /**
-     * Each plugin tile (QSTile subclass) answers isAppEnable() for the game in front: A15 keeps that name, A16 (R8) calls it
-     * f0(). When the name is gone it is found by shape: of QSTile's no-argument boolean methods, the one tiles override
-     * most is handleClick() (every tile), the next is isAppEnable() (every tile but the always-on ones). The tile classes are
-     * listed from the app's own dex files.
+     * PluginConfig has a second gate besides isPluginEnable(): its catalogue/list method.
+     * Firmware builds commonly obfuscate this to g(Context). Discover IDs from catalogue-related
+     * static fields rather than relying on a hard-coded list of plugin names.
      */
-    private static void allPlugins(ClassLoader cl) {
-        Class<?> base = H.cls(cl, QS_TILE);
-        if (base == null) { Lx.w("GameAssist: QSTile not found, every-plugin option unavailable"); return; }
-        java.util.List<Class<?>> tiles = new java.util.ArrayList<>();
-        for (String name : dexClasses(cl)) {
-            if (!(name.startsWith("cn.nubia.gameassist.plugin.tiles.") || name.startsWith("cn.nubia.gameassist.dessert.tiles."))) continue;
-            Class<?> c = H.cls(cl, name);
-            if (c != null && c != base && base.isAssignableFrom(c)) tiles.add(c);
-        }
-        String method = null;
-        // isAppEnable (A15) or its R8 name on Global 11.0.4MR1 (f0): taken when QSTile declares it as a no-arg boolean
-        for (String known : new String[]{"isAppEnable", "f0"}) {
-            try {
-                java.lang.reflect.Method km = base.getDeclaredMethod(known);
-                if (km.getReturnType() == boolean.class && !java.lang.reflect.Modifier.isStatic(km.getModifiers())) { method = known; break; }
-            } catch (NoSuchMethodException ignored) { }
-        }
+    private static void pluginCatalogue(Class<?> pc) {
+        java.lang.reflect.Method method = H.resolveAny(pc, java.util.List.class, H.types(Context.class),
+                "getPluginList", "getPlugins", "g");
         if (method == null) {
-            java.util.Map<String, Integer> overrides = new java.util.HashMap<>();
-            for (java.lang.reflect.Method m : base.getDeclaredMethods()) {
-                if (m.getParameterCount() != 0 || m.getReturnType() != boolean.class || java.lang.reflect.Modifier.isStatic(m.getModifiers())) continue;
-                int n = 0;
-                for (Class<?> t : tiles) { try { t.getDeclaredMethod(m.getName()); n++; } catch (NoSuchMethodException ignored) { } }
-                overrides.put(m.getName(), n);
-            }
-            java.util.List<java.util.Map.Entry<String, Integer>> ranked = new java.util.ArrayList<>(overrides.entrySet());
-            ranked.sort((a, b) -> b.getValue() - a.getValue());
-            // the always-on tiles don't override the check, and the tile packages also hold helper classes: a third of the
-            // classes is enough when it clearly leads the next candidate
-            int second = ranked.size() >= 2 ? ranked.get(1).getValue() : 0, third = ranked.size() >= 3 ? ranked.get(2).getValue() : 0;
-            if (second >= Math.max(3, tiles.size() / 3) && second > third) method = ranked.get(1).getKey();
-            Lx.i("GameAssist: plugin checks by override count " + ranked + " -> per-game check " + method);
+            Lx.w("GameAssist: plugin catalogue method not found; hidden plugin IDs cannot be added on this firmware");
+            return;
         }
-        if (method == null) { Lx.w("GameAssist: per-game plugin check not found (" + tiles.size() + " tiles), every-plugin option unavailable"); return; }
-        XC_MethodHook yes = new XC_MethodHook() {
+        H.hook(method, new XC_MethodHook() {
+            private boolean logged;
             @Override protected void afterHookedMethod(MethodHookParam p) {
-                if (!Cfg.on(Features.GAME_ALL_PLUGINS) || KEEP_OWN_CHECK.contains(p.thisObject.getClass().getName())) return;
-                if (Boolean.FALSE.equals(p.getResult())) p.setResult(true);
+                if (!Cfg.on(Features.GAME_ALL_PLUGINS)) return;
+                Object result = p.getResult();
+                if (!(result instanceof java.util.List)) return;
+                java.util.List<?> current = (java.util.List<?>) result;
+                java.util.List<String> expanded = Eq.withAllPlugins(current, pc);
+                if (expanded == null) return;
+                p.setResult(expanded);
+                if (!logged) {
+                    logged = true;
+                    Lx.i("GameAssist: plugin catalogue expanded " + current.size() + " -> " + expanded.size()
+                            + " (added " + (expanded.size() - current.size()) + " firmware IDs)");
+                }
             }
-        };
-        int n = 0;
-        java.util.List<Class<?>> all = new java.util.ArrayList<>(tiles);
-        all.add(base);
-        for (Class<?> c : all) {
-            if (KEEP_OWN_CHECK.contains(c.getName())) continue;
-            try {
-                java.lang.reflect.Method m = c.getDeclaredMethod(method);
-                if (m.getReturnType() != boolean.class) continue;
-                if (H.hook(m, yes)) n++;
-            } catch (NoSuchMethodException ignored) { }
-        }
-        Lx.i("GameAssist: every plugin in every game: " + method + "() hooked in " + n + " of " + tiles.size() + " plugins");
+        });
+        Lx.i("GameAssist: plugin catalogue hook installed: " + method.getName());
     }
-
-    /** Class names in this app's dex files (BaseDexClassLoader.pathList.dexElements[].dexFile). */
-    @SuppressWarnings("deprecation")
-    private static java.util.List<String> dexClasses(ClassLoader cl) {
-        java.util.List<String> out = new java.util.ArrayList<>();
-        try {
-            Object pathList = XposedHelpers.getObjectField(cl, "pathList");
-            Object[] elements = (Object[]) XposedHelpers.getObjectField(pathList, "dexElements");
-            for (Object el : elements) {
-                Object df = XposedHelpers.getObjectField(el, "dexFile");
-                if (!(df instanceof dalvik.system.DexFile)) continue;
-                java.util.Enumeration<String> en = ((dalvik.system.DexFile) df).entries();
-                while (en.hasMoreElements()) out.add(en.nextElement());
-            }
-        } catch (Throwable t) { Lx.e("GameAssist: listing classes", t); }
-        return out;
-    }
-
-    /** "Every plugin in every game": the per-game plugin list check alone (PluginConfig.isPluginEnable). */
-    private static boolean allPluginsOn() { return Cfg.on(Features.GAME_UNFREEZE) || Cfg.on(Features.GAME_ALL_PLUGINS); }
 
     /** Every plugin / overlay feature enabled for every package. */
     private static void unfreeze(ClassLoader cl) {
@@ -512,12 +462,17 @@ final class GameAssistHooks {
                 H.constant(pc, "isPluginEnable", boolean.class, H.types(Context.class, String.class, String.class), true, GameAssistHooks::allPluginsOn);
             }
         }
+        // PluginConfig has a separate catalogue gate; expand it only for the all-plugins option.
+        if (pc != null) pluginCatalogue(pc);
         // Bundle flags exchanged between Game Assist and its plugins.
         XC_MethodHook bundleHook = new XC_MethodHook() {
             @Override protected void afterHookedMethod(MethodHookParam p) {
-                if (!Cfg.on(Features.GAME_UNFREEZE)) return;
                 Object k = p.args[0];
-                if ("is_need_show_linkview".equals(k) || "isMacroEnable".equals(k) || "isPackageEnable".equals(k)) p.setResult(true);
+                if (Cfg.on(Features.GAME_UNFREEZE)
+                        && ("is_need_show_linkview".equals(k) || "isMacroEnable".equals(k) || "isPackageEnable".equals(k))) {
+                    p.setResult(true);
+                    return;
+                }
             }
         };
         H.hook(H.find(BaseBundle.class, "getBoolean", String.class), bundleHook);

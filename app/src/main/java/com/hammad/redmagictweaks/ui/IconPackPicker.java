@@ -9,6 +9,7 @@ import android.widget.Toast;
 
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.hammad.redmagictweaks.Features;
+import com.hammad.redmagictweaks.L;
 import com.hammad.redmagictweaks.Prefs;
 
 import java.util.ArrayList;
@@ -74,7 +75,7 @@ public final class IconPackPicker {
         final Map<String, String> packs = installed(a);
         final List<String> pkgs = new ArrayList<>();
         List<String> names = new ArrayList<>();
-        pkgs.add(null); names.add("Stock icons");
+        pkgs.add(null); names.add(L.t(a, "Stock icons"));
         com.hammad.redmagictweaks.IconZip.Meta zm = pickZip == null ? null : com.hammad.redmagictweaks.IconZip.meta(a);
         String fromPreset = zm == null ? null : com.hammad.redmagictweaks.IconZip.presetOf(a);
         String cur0 = Prefs.str(a, Features.LAUNCHER_ICON_PACK);
@@ -82,20 +83,20 @@ public final class IconPackPicker {
         // built-in presets (private build): one row each; the row of the preset in use is the checked one
         if (pickZip != null) for (Map.Entry<String, String> e : com.hammad.redmagictweaks.IconZip.presets(a).entrySet()) {
             pkgs.add(ZIP_PRESET + e.getKey());
-            names.add("Built-in: " + e.getValue());
+            names.add(L.t(a, "Built-in: " + e.getValue()));
         }
-        if (zm != null && fromPreset == null) { pkgs.add(com.hammad.redmagictweaks.IconZip.PREFIX + zm.version); names.add(com.hammad.redmagictweaks.IconZip.label(a)); }
+        if (zm != null && fromPreset == null) { pkgs.add(com.hammad.redmagictweaks.IconZip.PREFIX + zm.version); names.add(L.t(a, com.hammad.redmagictweaks.IconZip.label(a))); }
         for (Map.Entry<String, String> e : packs.entrySet()) { pkgs.add(e.getKey()); names.add(e.getValue()); }
         final int zipRow = pickZip == null ? -1 : pkgs.size();
-        if (pickZip != null) { pkgs.add(ZIP_PICK); names.add(zm == null ? "From a zip file…" : "Another zip file…"); }
-        if (zm != null) { pkgs.add(ZIP_REMOVE); names.add("Remove the icon zip"); }
+        if (pickZip != null) { pkgs.add(ZIP_PICK); names.add(L.t(a, zm == null ? "From a zip file…" : "Another zip file…")); }
+        if (zm != null) { pkgs.add(ZIP_REMOVE); names.add(L.t(a, "Remove the icon zip")); }
         String cur = zipOn && fromPreset != null ? ZIP_PRESET + fromPreset : cur0;
         int checked = 0;
         for (int i = 1; i < pkgs.size(); i++) if (pkgs.get(i).equals(cur)) checked = i;
-        MaterialAlertDialogBuilder b = new MaterialAlertDialogBuilder(a).setTitle("Icon pack");
-        if (packs.isEmpty() && zm == null && (pickZip == null || com.hammad.redmagictweaks.IconZip.presets(a).isEmpty())) b.setMessage(pickZip == null
+        MaterialAlertDialogBuilder b = new MaterialAlertDialogBuilder(a).setTitle(L.t(a, "Icon pack"));
+        if (packs.isEmpty() && zm == null && (pickZip == null || com.hammad.redmagictweaks.IconZip.presets(a).isEmpty())) b.setMessage(L.t(a, pickZip == null
                 ? "No icon pack is installed. Install one from the Play Store (any pack that supports Nova, ADW or Apex), then come back here."
-                : "No icon pack app is installed. Pick an icon zip (an icon pack's appfilter.xml with its images, images named after apps such as com.whatsapp.png, or a Xiaomi .mtz theme), or install a pack from the Play Store.");
+                : "No icon pack app is installed. Pick an icon zip (an icon pack's appfilter.xml with its images, images named after apps such as com.whatsapp.png, or a Xiaomi .mtz theme), or install a pack from the Play Store."));
         final int was = checked;
         b.setSingleChoiceItems(names.toArray(new CharSequence[0]), checked, (d, which) -> {
             d.dismiss();
@@ -104,13 +105,13 @@ public final class IconPackPicker {
             if (pick != null && pick.startsWith(ZIP_PRESET)) {
                 if (which == was) return;
                 final String id = pick.substring(ZIP_PRESET.length()), label = names.get(which);
-                Toast.makeText(a, "Loading the icons…", Toast.LENGTH_SHORT).show();
+                Toast.makeText(a, L.t(a, "Loading the icons…"), Toast.LENGTH_SHORT).show();
                 new Thread(() -> {
                     String err = com.hammad.redmagictweaks.IconZip.applyPreset(a, id);
                     a.runOnUiThread(() -> {
-                        if (err != null) { Toast.makeText(a, err, Toast.LENGTH_LONG).show(); return; }
+                        if (err != null) { Toast.makeText(a, L.t(a, err), Toast.LENGTH_LONG).show(); return; }
                         if (done != null) done.run();
-                        restartLauncher(a, label.replace("Built-in: ", ""));
+                        restartLauncher(a, label.replace(L.t(a, "Built-in: "), "").replace("Built-in: ", ""));
                     });
                 }, "icon-preset").start();
                 return;
@@ -134,7 +135,7 @@ public final class IconPackPicker {
 
     /** Restarts every home app so stock and third-party launchers reload icons (each clears its own cache on start). */
     public static void restartLauncher(final Activity a, String what) {
-        Toast.makeText(a, "Restarting the launcher with " + what + "…", Toast.LENGTH_SHORT).show();
+        Toast.makeText(a, L.t(a, "Restarting the launcher with " + what + "…"), Toast.LENGTH_SHORT).show();
         com.hammad.redmagictweaks.IconMask.refreshHomes(a);
     }
 }

@@ -32,5 +32,5 @@
     <com.google.android.material.button.MaterialButton
         android:id="@+id/done"
         android:layout_width="match_parent" android:layout_height="56dp" android:layout_gravity="bottom"
-        android:layout_margin="16dp" android:text="Start" app:cornerRadius="28dp" />
+        android:layout_margin="16dp" android:text="@string/loc_1353" app:cornerRadius="28dp" />
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

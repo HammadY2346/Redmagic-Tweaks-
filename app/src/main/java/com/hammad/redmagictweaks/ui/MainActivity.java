@@ -67,7 +67,7 @@ public class MainActivity extends BaseActivity {
         if (!supportedPhone()) rows.add(new Row(BANNER, BuildConfig.APP_NAME + " is made and tested on the REDMAGIC 10S Pro (NX789J). On " + Build.MODEL
                 + " some tweaks may do nothing; Logs show which ones found their target.", null, R.drawable.ic_cat_advanced, null));
         if (com.hammad.redmagictweaks.IconMask.oneUiInstalled(this)) rows.add(new Row(BANNER,
-                "One UI Home: LSPosed → RM Tweaks → tick com.sec.android.app.launcher, then reboot. Icon packs need that. Icon shape is also written into the system mask. App language is in this ⋮ menu.",
+                "One UI Home: LSPosed → " + BuildConfig.APP_NAME + " → tick com.sec.android.app.launcher, then reboot. Icon packs need that. Icon shape is also written into the system mask. App language is in this ⋮ menu.",
                 null, R.drawable.ic_cat_home, null));
         rows.add(new Row(STATUS, null, null, 0, null));
         rows.add(new Row(SEARCH, null, null, 0, null));
@@ -163,8 +163,7 @@ public class MainActivity extends BaseActivity {
                     String next = which == 1 ? "ru" : "en";
                     dialog.dismiss();
                     if (!next.equals(current)) {
-                        L.setLanguage(this, next);
-                        recreate();
+                        UiPrefs.setLanguage(this, next);
                     }
                 })
                 .setNegativeButton(android.R.string.cancel, null)
@@ -172,14 +171,14 @@ public class MainActivity extends BaseActivity {
     }
 
     private void resetAll() {
-        new MaterialAlertDialogBuilder(this).setTitle("Reset all settings?")
-                .setMessage("Every setting goes back to stock. Your current setup is saved first as a layout (\"Before reset\" and the date), so you can restore it from Backup & restore.")
-                .setPositiveButton("Reset", (d, w) -> {
+        new MaterialAlertDialogBuilder(this).setTitle(L.t(this, "Reset all settings?"))
+                .setMessage(L.t(this, "Every setting goes back to stock. Your current setup is saved first as a layout (\"Before reset\" and the date), so you can restore it from Backup & restore."))
+                .setPositiveButton(L.t(this, "Reset"), (d, w) -> {
                     try {
                         String name = Safety.resetAll(this);
                         onSettingsChanged();
-                        Toast.makeText(this, "Reset · saved \"" + name + "\" first", Toast.LENGTH_LONG).show();
-                    } catch (Throwable t) { Toast.makeText(this, "Reset failed: " + t.getMessage(), Toast.LENGTH_LONG).show(); }
+                        Toast.makeText(this, L.t(this, "Reset · saved \"" + name + "\" first"), Toast.LENGTH_LONG).show();
+                    } catch (Throwable t) { Toast.makeText(this, L.t(this, "Reset failed: " + t.getMessage()), Toast.LENGTH_LONG).show(); }
                 })
                 .setNegativeButton(android.R.string.cancel, null).show();
     }
@@ -187,14 +186,14 @@ public class MainActivity extends BaseActivity {
     private void setSafe(boolean on) {
         if (safeBusy) return;
         safeBusy = true;
-        Toast.makeText(this, on ? "Safe mode on: restarting the tweaked apps…" : "Safe mode off: restarting the tweaked apps…", Toast.LENGTH_SHORT).show();
+        Toast.makeText(this, L.t(this, on ? "Safe mode on: restarting the tweaked apps…" : "Safe mode off: restarting the tweaked apps…"), Toast.LENGTH_SHORT).show();
         new Thread(() -> {
             Root.Result r = Safety.setSafeMode(this, on);
             runOnUiThread(() -> {
                 safeBusy = false;
-                if (!r.ok()) Toast.makeText(this, "Root command failed: " + r.out + "\nThe hooked apps pick it up after a reboot.", Toast.LENGTH_LONG).show();
-                if (on) new MaterialAlertDialogBuilder(this).setTitle("Safe mode is on")
-                        .setMessage("Apps that restarted run stock now. Framework tweaks (refresh rate, small windows, volume boost…) stop after the next reboot.")
+                if (!r.ok()) Toast.makeText(this, L.t(this, "Root command failed: " + r.out + "\nThe hooked apps pick it up after a reboot."), Toast.LENGTH_LONG).show();
+                if (on) new MaterialAlertDialogBuilder(this).setTitle(L.t(this, "Safe mode is on"))
+                        .setMessage(L.t(this, "Apps that restarted run stock now. Framework tweaks (refresh rate, small windows, volume boost…) stop after the next reboot."))
                         .setPositiveButton(android.R.string.ok, null).show();
                 onSettingsChanged();
             });
@@ -217,19 +216,19 @@ public class MainActivity extends BaseActivity {
                 if (isFinishing() || guardDialogShown) return;
                 guardDialogShown = true;
                 StringBuilder names = new StringBuilder();
-                for (String p : paused) names.append("\n• ").append("android".equals(p) ? "Android framework (two boots in a row did not finish)" : p);
+                for (String p : paused) names.append("\n• ").append("android".equals(p) ? L.t(this, "Android framework (two boots in a row did not finish)") : p);
                 new MaterialAlertDialogBuilder(this)
-                        .setTitle("Tweaks paused by the fail-safe")
-                        .setMessage("These apps crashed again and again with the tweaks loaded, so they run stock now:" + names
-                                + "\n\nTurn a tweak off first if you know which one did it, then turn them back on.")
-                        .setPositiveButton("Turn back on", (d, w) -> new Thread(() -> {
+                        .setTitle(L.t(this, "Tweaks paused by the fail-safe"))
+                        .setMessage(L.t(this, "These apps crashed again and again with the tweaks loaded, so they run stock now:") + names
+                                + L.t(this, "\n\nTurn a tweak off first if you know which one did it, then turn them back on."))
+                        .setPositiveButton(L.t(this, "Turn back on"), (d, w) -> new Thread(() -> {
                             Root.Result r = Root.resumeGuards();
                             List<String> apps = new ArrayList<>(paused);
                             apps.remove("android");
                             if (!apps.isEmpty()) Root.restartApps(apps.toArray(new String[0]));
                             rootAction(r);
                         }).start())
-                        .setNegativeButton("Later", null)
+                        .setNegativeButton(L.t(this, "Later"), null)
                         .show();
             });
         }).start();
@@ -275,7 +274,7 @@ public class MainActivity extends BaseActivity {
             Row row = rows.get(pos);
             switch (row.type) {
                 case BANNER:
-                    ((TextView) v.findViewById(R.id.banner_text)).setText(row.text);
+                    ((TextView) v.findViewById(R.id.banner_text)).setText(L.t(MainActivity.this, row.text));
                     ((ImageView) v.findViewById(R.id.banner_icon)).setImageResource(row.icon);
                     break;
                 case STATUS: bindStatus(v); break;
@@ -287,30 +286,30 @@ public class MainActivity extends BaseActivity {
                     });
                     break;
                 }
-                case SUBHEAD: ((TextView) v.findViewById(R.id.subhead)).setText(row.text); break;
+                case SUBHEAD: ((TextView) v.findViewById(R.id.subhead)).setText(L.t(MainActivity.this, row.text)); break;
                 case LOOKS: ((RecyclerView) v).setAdapter(new LooksAdapter()); break;
                 case CATEGORY: {
                     final Catalog.Category c = row.cat;
                     ((ImageView) v.findViewById(R.id.cat_icon)).setImageResource(c.icon);
                     ((ImageView) v.findViewById(R.id.cat_icon)).setColorFilter(getColor(R.color.accent));
-                    ((TextView) v.findViewById(R.id.cat_title)).setText(c.title);
+                    ((TextView) v.findViewById(R.id.cat_title)).setText(L.t(MainActivity.this, c.title));
                     int on = Catalog.changedCount(MainActivity.this, c), total = Catalog.total(MainActivity.this, c);
                     TextView count = v.findViewById(R.id.cat_count);
-                    CharSequence ct = total == 0 ? c.subtitle : on == 0 ? total + " tweaks" : on + " on of " + total;
+                    CharSequence ct = L.t(MainActivity.this, total == 0 ? c.subtitle : on == 0 ? total + " tweaks" : on + " on of " + total);
                     int fresh = newCount(c);
                     count.setText(fresh > 0 ? com.hammad.redmagictweaks.WhatsNew.withPill(MainActivity.this, ct, fresh + " NEW") : ct);
                     count.setTextColor(getColor(on == 0 ? R.color.text_dim : R.color.accent));
-                    ((TextView) v.findViewById(R.id.cat_contents)).setText(Catalog.contents(c));
+                    ((TextView) v.findViewById(R.id.cat_contents)).setText(L.t(MainActivity.this, Catalog.contents(c)));
                     v.setOnClickListener(x -> startActivity(new Intent(MainActivity.this, CategoryActivity.class).putExtra(CategoryActivity.EXTRA_CATEGORY, c.id)));
                     break;
                 }
                 default: {
                     ((ImageView) v.findViewById(R.id.row_icon)).setImageResource(row.icon);
-                    ((TextView) v.findViewById(R.id.row_title)).setText(row.text);
+                    ((TextView) v.findViewById(R.id.row_title)).setText(L.t(MainActivity.this, row.text));
                     TextView sub = v.findViewById(R.id.row_sub);
-                    if (row.icon == R.drawable.ic_log) sub.setText(LogStore.read(MainActivity.this).size() + " entries · what every hook did, per app");
-                    else if (row.icon == R.drawable.ic_layouts) { int n = LayoutStore.all(MainActivity.this).size(); sub.setText(n == 0 ? "Save your setup as a layout, export or import it" : n + " saved layouts"); }
-                    else sub.setText("Version " + BuildConfig.VERSION_NAME + " · everyone whose work this uses");
+                    if (row.icon == R.drawable.ic_log) sub.setText(L.t(MainActivity.this, LogStore.read(MainActivity.this).size() + " entries · what every hook did, per app"));
+                    else if (row.icon == R.drawable.ic_layouts) { int n = LayoutStore.all(MainActivity.this).size(); sub.setText(L.t(MainActivity.this, n == 0 ? "Save your setup as a layout, export or import it" : n + " saved layouts")); }
+                    else sub.setText(L.t(MainActivity.this, "Version " + BuildConfig.VERSION_NAME + " · everyone whose work this uses"));
                     boolean first = pos == 0 || rows.get(pos - 1).type != FOOTER, last = pos == rows.size() - 1 || rows.get(pos + 1).type != FOOTER;
                     v.setBackground(Ui.groupRow(MainActivity.this, first, last));
                     ViewGroup.MarginLayoutParams lp = (ViewGroup.MarginLayoutParams) v.getLayoutParams();
@@ -329,16 +328,16 @@ public class MainActivity extends BaseActivity {
             TextView state = v.findViewById(R.id.state);
             View dot = v.findViewById(R.id.state_dot);
             int color = getColor(safe ? R.color.warn : active ? R.color.ok : R.color.err);
-            state.setText(safe ? "Safe mode" : active ? "Active" : "Not active");
+            state.setText(L.t(MainActivity.this, safe ? "Safe mode" : active ? "Active" : "Not active"));
             dot.getBackground().mutate().setTint(color);
             StringBuilder d = new StringBuilder();
             d.append(Build.MODEL).append(" · ").append(Build.DISPLAY).append(" · Android ").append(Build.VERSION.RELEASE);
             d.append("\nRoot ").append(rootState == null ? "…" : rootState);
             if (!active) d.append("\nEnable ").append(BuildConfig.APP_NAME).append(" in LSPosed, tick every app in its scope, then reboot.");
             else if (!readable) d.append("\nThe settings file is not shared with the hooked apps yet: reboot once.");
-            ((TextView) v.findViewById(R.id.state_detail)).setText(d);
+            ((TextView) v.findViewById(R.id.state_detail)).setText(L.t(MainActivity.this, d.toString()));
             int on = settingsOn();
-            ((TextView) v.findViewById(R.id.on_count)).setText(on + " on of " + Catalog.total(MainActivity.this));
+            ((TextView) v.findViewById(R.id.on_count)).setText(L.t(MainActivity.this, on + " on of " + Catalog.total(MainActivity.this)));
             MaterialSwitch sw = v.findViewById(R.id.safe_switch);
             sw.setOnCheckedChangeListener(null);
             sw.setChecked(safe);
@@ -376,7 +375,7 @@ public class MainActivity extends BaseActivity {
         @Override public void onBindViewHolder(@NonNull RecyclerView.ViewHolder h, int pos) {
             LookItem it = items.get(pos);
             View v = h.itemView;
-            ((TextView) v.findViewById(R.id.look_name)).setText(it.name);
+            ((TextView) v.findViewById(R.id.look_name)).setText(L.t(MainActivity.this, it.name));
             ImageView img = v.findViewById(R.id.look_img);
             v.findViewById(R.id.look_add).setVisibility(it.values == null ? View.VISIBLE : View.GONE);
             img.setImageDrawable(it.values == null ? null : LookPreview.phone(MainActivity.this, it.values, LookPreview.CC, 76));
