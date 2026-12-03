@@ -1,12 +1,11 @@
 43:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/GameAssistHooks.java:292: error: cannot find symbol
-48:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/AboutActivity.java:59: error: cannot find symbol
-53:Note: Some input files use or override a deprecated API.
-54:Note: Recompile with -Xlint:deprecation for details.
-55:Note: /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/ThemeStoreHooks.java uses unchecked or unsafe operations.
-56:Note: Recompile with -Xlint:unchecked for details.
-59:> Task :app:compilePublicReleaseJavaWithJavac FAILED
-64:* What went wrong:
-72:BUILD FAILED in 1m 31s
+48:Note: Some input files use or override a deprecated API.
+49:Note: Recompile with -Xlint:deprecation for details.
+50:Note: /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/ThemeStoreHooks.java uses unchecked or unsafe operations.
+51:Note: Recompile with -Xlint:unchecked for details.
+54:> Task :app:compilePublicReleaseJavaWithJavac FAILED
+59:* What went wrong:
+67:BUILD FAILED in 1m 27s
 
 Welcome to Gradle 8.7!
 
@@ -36,8 +35,8 @@ Daemon will be stopped at the end of the build
 > Task :app:processPublicReleaseManifest
 > Task :app:extractProguardFiles
 > Task :app:mergePublicReleaseJniLibFolders
-> Task :app:mergePublicReleaseNativeLibs NO-SOURCE
 > Task :app:processPublicReleaseManifestForPackage
+> Task :app:mergePublicReleaseNativeLibs NO-SOURCE
 > Task :app:stripPublicReleaseDebugSymbols NO-SOURCE
 > Task :app:extractPublicReleaseNativeSymbolTables NO-SOURCE
 > Task :app:mergePublicReleaseNativeDebugMetadata NO-SOURCE
@@ -54,19 +53,14 @@ Daemon will be stopped at the end of the build
                                     ^
   symbol:   variable GAME_ALL_PLUGINS
   location: class Features
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/AboutActivity.java:59: error: cannot find symbol
-        icon.setImageResource(com.hammad.redmagictweaks.FlavorBits.appIconRes(this));
-                                                                  ^
-  symbol:   method appIconRes(AboutActivity)
-  location: class FlavorBits
 Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/ThemeStoreHooks.java uses unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-2 errors
+1 error
 
 > Task :app:compilePublicReleaseJavaWithJavac FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796287772777.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796287781794.json
 
 FAILURE: Build failed with an exception.
 
@@ -78,5 +72,5 @@ Execution failed for task ':app:compilePublicReleaseJavaWithJavac'.
 > Run with --info option to get more log output.
 > Run with --scan to get full insights.
 
-BUILD FAILED in 1m 31s
+BUILD FAILED in 1m 27s
 23 actionable tasks: 23 executed
