@@ -1,7 +1,7 @@
 name: Build
 on:
   push:
-    branches: [main, 'test/game-plugins-russian']
+    branches: [main, 'test/game-plugins-russian', 'port/private-native-language-equalizer']
     tags: ['v*']
   workflow_dispatch:
     inputs:
