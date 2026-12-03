@@ -20,4 +20,1651 @@
     <string name="all">All</string>
     <string name="errors">Errors</string>
     <string name="hooks">Hooks</string>
+    <string name="loc_0000" formatted="false">\n\nTurn a tweak off first if you know which one did it, then turn them back on.</string>
+    <string name="loc_0001" formatted="false">\nEnable </string>
+    <string name="loc_0002" formatted="false">\nThe hooked apps pick it up after a reboot.</string>
+    <string name="loc_0003" formatted="false">\nThe settings file is not shared with the hooked apps yet: reboot once.</string>
+    <string name="loc_0004" formatted="false"> % top-to-bottom</string>
+    <string name="loc_0005" formatted="false"> % top-to-bottom vs Full screen</string>
+    <string name="loc_0006" formatted="false"> % wider (the HUD too)</string>
+    <string name="loc_0007" formatted="false"> (Restart only reloads </string>
+    <string name="loc_0008" formatted="false"> (Wi-Fi fan and signal bars with dimmed empty levels, also covers Wi-Fi without internet, no mobile data and roaming). Icons without a counterpart in the pack keep the stock artwork. Applies on the next redraw; pull the shade once, or restart System UI.</string>
+    <string name="loc_0009" formatted="false"> (not installed)</string>
+    <string name="loc_0010" formatted="false"> (the screen\'s own shape), no bars</string>
+    <string name="loc_0011" formatted="false"> / imported sets)</string>
+    <string name="loc_0012" formatted="false"> Applies the next time the AOD shows.</string>
+    <string name="loc_0013" formatted="false"> NEW</string>
+    <string name="loc_0014" formatted="false"> Same setting as in &quot;Look &amp; feel&quot;.</string>
+    <string name="loc_0015" formatted="false"> Samsung One UI is design inspiration only: no Samsung files are shipped.</string>
+    <string name="loc_0016" formatted="false"> [app] logging turned off</string>
+    <string name="loc_0017" formatted="false"> [app] logging turned on</string>
+    <string name="loc_0018" formatted="false"> [app] still running the previous build: </string>
+    <string name="loc_0019" formatted="false"> [app] the system (system_server) still runs the previous build: reboot the phone to load the new game, refresh-rate and system tweaks</string>
+    <string name="loc_0020" formatted="false"> a reboot</string>
+    <string name="loc_0021" formatted="false"> a restart to load it</string>
+    <string name="loc_0022" formatted="false"> adds </string>
+    <string name="loc_0023" formatted="false"> and </string>
+    <string name="loc_0024" formatted="false"> and served to System UI.</string>
+    <string name="loc_0025" formatted="false"> app icons to Download/RMTweaks-app-icons.zip</string>
+    <string name="loc_0026" formatted="false"> applied</string>
+    <string name="loc_0027" formatted="false"> apps, starting with System Framework). LSPosed may warn about system apps; that is expected.</string>
+    <string name="loc_0028" formatted="false"> build</string>
+    <string name="loc_0029" formatted="false"> changes a reboot</string>
+    <string name="loc_0030" formatted="false"> changes need </string>
+    <string name="loc_0031" formatted="false"> changes need a reboot</string>
+    <string name="loc_0032" formatted="false"> entries · what every hook did, per app</string>
+    <string name="loc_0033" formatted="false"> fine-tuning setting is</string>
+    <string name="loc_0034" formatted="false"> fine-tuning settings are</string>
+    <string name="loc_0035" formatted="false"> frames</string>
+    <string name="loc_0036" formatted="false"> frames imported</string>
+    <string name="loc_0037" formatted="false"> games</string>
+    <string name="loc_0038" formatted="false"> gives your REDMAGIC a One UI 8 look and </string>
+    <string name="loc_0039" formatted="false"> hidden. Menu › Show advanced settings shows them.</string>
+    <string name="loc_0040" formatted="false"> in LSPosed, tick every app in its scope, then reboot.</string>
+    <string name="loc_0041" formatted="false"> is made and tested on the REDMAGIC 10S Pro (NX789J). On </string>
+    <string name="loc_0042" formatted="false"> lines\n</string>
+    <string name="loc_0043" formatted="false"> log</string>
+    <string name="loc_0044" formatted="false"> log, </string>
+    <string name="loc_0045" formatted="false"> need</string>
+    <string name="loc_0046" formatted="false"> needs</string>
+    <string name="loc_0047" formatted="false"> on of </string>
+    <string name="loc_0048" formatted="false"> saved</string>
+    <string name="loc_0049" formatted="false"> saved layouts</string>
+    <string name="loc_0050" formatted="false"> sets, or the folder you import below. &quot;None&quot; plays nothing while the stock effect would.</string>
+    <string name="loc_0051" formatted="false"> settings · </string>
+    <string name="loc_0052" formatted="false"> settings · tap the picture for every screen</string>
+    <string name="loc_0053" formatted="false"> settings)</string>
+    <string name="loc_0054" formatted="false"> some tweaks may do nothing; Logs show which ones found their target.</string>
+    <string name="loc_0055" formatted="false"> to </string>
+    <string name="loc_0056" formatted="false"> to restart</string>
+    <string name="loc_0057" formatted="false"> to restart to apply.</string>
+    <string name="loc_0058" formatted="false"> to stock?</string>
+    <string name="loc_0059" formatted="false"> tweaks</string>
+    <string name="loc_0060" formatted="false"> tweaks to your REDMAGIC. Two steps and you\'re set.</string>
+    <string name="loc_0061" formatted="false"> tweaks. Three steps and you\'re set.</string>
+    <string name="loc_0062" formatted="false"> vs Full screen, same side-to-side</string>
+    <string name="loc_0063" formatted="false"> · Pulse Ring</string>
+    <string name="loc_0064" formatted="false"> · Scan Lines</string>
+    <string name="loc_0065" formatted="false"> · boot animation) </string>
+    <string name="loc_0066" formatted="false"> · everyone whose work this uses</string>
+    <string name="loc_0067" formatted="false">&quot; applied</string>
+    <string name="loc_0068" formatted="false">&quot; first</string>
+    <string name="loc_0069" formatted="false">&quot;, so you can go back.</string>
+    <string name="loc_0070" formatted="false">&quot;One UI 8&quot; rebuilds the Control Center page like Samsung\'s quick panel: small clock with Edit / Power / Settings buttons, Wi-Fi and Bluetooth as two pills (the other big tiles join the round tiles), the round tiles in a frosted card, brightness and volume as One UI 8 bars with a Dark mode and a sound-mode button, a media card (Play music + Media output) and four shortcut pills (Device Center, Screen cast, Modes, Share). Portrait only; landscape keeps the stock page. Pair it with the &quot;One UI 8 (white on)&quot; tile finish and the One UI 8 slider styles, or use the One UI preset. Restart System UI.</string>
+    <string name="loc_0071" formatted="false">%.1f s clip</string>
+    <string name="loc_0072" formatted="false">%.1f s video</string>
+    <string name="loc_0073" formatted="false">%1$d of %2$d enabled</string>
+    <string name="loc_0074" formatted="false">%s (%d icons)</string>
+    <string name="loc_0075" formatted="false">, 1 a reboot</string>
+    <string name="loc_0076" formatted="false">, 1 change a reboot</string>
+    <string name="loc_0077" formatted="false">, black bars at the sides</string>
+    <string name="loc_0078" formatted="false">, same side-to-side, nothing stretched</string>
+    <string name="loc_0079" formatted="false">, stretched to </string>
+    <string name="loc_0080" formatted="false">, switch it on and tick every app in its scope (</string>
+    <string name="loc_0081" formatted="false">, which is off, so it would do nothing yet.</string>
+    <string name="loc_0082" formatted="false">1 change needs </string>
+    <string name="loc_0083" formatted="false">1 change needs a reboot</string>
+    <string name="loc_0084" formatted="false">1 dp down</string>
+    <string name="loc_0085" formatted="false">1 dp up</string>
+    <string name="loc_0086" formatted="false">1 game</string>
+    <string name="loc_0087" formatted="false">1 line</string>
+    <string name="loc_0088" formatted="false">1 minute</string>
+    <string name="loc_0089" formatted="false">1 row</string>
+    <string name="loc_0090" formatted="false">1 second</string>
+    <string name="loc_0091" formatted="false">10 seconds</string>
+    <string name="loc_0092" formatted="false">10° left</string>
+    <string name="loc_0093" formatted="false">10° right</string>
+    <string name="loc_0094" formatted="false">10× faster</string>
+    <string name="loc_0095" formatted="false">12 dp more</string>
+    <string name="loc_0096" formatted="false">12 seconds</string>
+    <string name="loc_0097" formatted="false">15 seconds</string>
+    <string name="loc_0098" formatted="false">15° left</string>
+    <string name="loc_0099" formatted="false">15° right</string>
+    <string name="loc_0100" formatted="false">16 dp more</string>
+    <string name="loc_0101" formatted="false">16 ms per frame (60 fps)</string>
+    <string name="loc_0102" formatted="false">16:10, stretched to full screen</string>
+    <string name="loc_0103" formatted="false">16:9, stretched to full screen</string>
+    <string name="loc_0104" formatted="false">2 columns</string>
+    <string name="loc_0105" formatted="false">2 dp closer to the edges</string>
+    <string name="loc_0106" formatted="false">2 dp down</string>
+    <string name="loc_0107" formatted="false">2 dp left</string>
+    <string name="loc_0108" formatted="false">2 dp right</string>
+    <string name="loc_0109" formatted="false">2 dp up</string>
+    <string name="loc_0110" formatted="false">2 large tiles in one row</string>
+    <string name="loc_0111" formatted="false">2 lines</string>
+    <string name="loc_0112" formatted="false">2 rows</string>
+    <string name="loc_0113" formatted="false">2 seconds</string>
+    <string name="loc_0114" formatted="false">2 × 2 or 3 × 3 app icons on the tile, or one big icon of the first app with an app-count badge.</string>
+    <string name="loc_0115" formatted="false">20 s</string>
+    <string name="loc_0116" formatted="false">20 seconds</string>
+    <string name="loc_0117" formatted="false">20° left</string>
+    <string name="loc_0118" formatted="false">20° right</string>
+    <string name="loc_0119" formatted="false">2:1, stretched to full screen</string>
+    <string name="loc_0120" formatted="false">2× faster</string>
+    <string name="loc_0121" formatted="false">3 columns</string>
+    <string name="loc_0122" formatted="false">3 lines</string>
+    <string name="loc_0123" formatted="false">3 new messages</string>
+    <string name="loc_0124" formatted="false">3 rows</string>
+    <string name="loc_0125" formatted="false">3 seconds</string>
+    <string name="loc_0126" formatted="false">30 s</string>
+    <string name="loc_0127" formatted="false">33 ms per frame (30 fps)</string>
+    <string name="loc_0128" formatted="false">3:2, stretched to full screen</string>
+    <string name="loc_0129" formatted="false">3× faster</string>
+    <string name="loc_0130" formatted="false">4 columns</string>
+    <string name="loc_0131" formatted="false">4 dp closer to the edges</string>
+    <string name="loc_0132" formatted="false">4 dp down</string>
+    <string name="loc_0133" formatted="false">4 dp left</string>
+    <string name="loc_0134" formatted="false">4 dp more</string>
+    <string name="loc_0135" formatted="false">4 dp right</string>
+    <string name="loc_0136" formatted="false">4 dp up</string>
+    <string name="loc_0137" formatted="false">4 large tiles in a column</string>
+    <string name="loc_0138" formatted="false">4 rows</string>
+    <string name="loc_0139" formatted="false">5 columns</string>
+    <string name="loc_0140" formatted="false">5 rows</string>
+    <string name="loc_0141" formatted="false">5 s</string>
+    <string name="loc_0142" formatted="false">5 seconds</string>
+    <string name="loc_0143" formatted="false">50 ms per frame (20 fps)</string>
+    <string name="loc_0144" formatted="false">5° left</string>
+    <string name="loc_0145" formatted="false">5° right</string>
+    <string name="loc_0146" formatted="false">5× faster</string>
+    <string name="loc_0147" formatted="false">6 columns</string>
+    <string name="loc_0148" formatted="false">6 dp down</string>
+    <string name="loc_0149" formatted="false">6 dp left</string>
+    <string name="loc_0150" formatted="false">6 dp right</string>
+    <string name="loc_0151" formatted="false">6 dp up</string>
+    <string name="loc_0152" formatted="false">6 large tiles in three rows</string>
+    <string name="loc_0153" formatted="false">6 rows</string>
+    <string name="loc_0154" formatted="false">8 dp down</string>
+    <string name="loc_0155" formatted="false">8 dp left</string>
+    <string name="loc_0156" formatted="false">8 dp more</string>
+    <string name="loc_0157" formatted="false">8 dp right</string>
+    <string name="loc_0158" formatted="false">8 dp up</string>
+    <string name="loc_0159" formatted="false">8 seconds</string>
+    <string name="loc_0160" formatted="false">; game and system tweaks need the reboot)</string>
+    <string name="loc_0161" formatted="false">A fixed colour for the network speed readout instead of the automatic light / dark tint, or the same colour as the clock. Applies the next time the speed updates.</string>
+    <string name="loc_0162" formatted="false">A large and two small tiles that are on</string>
+    <string name="loc_0163" formatted="false">A small number (0 to 100) at the top of the bar. Works on the One UI 8 panel and on RedMagic\'s own bar. Applies the next time the pop-up opens.</string>
+    <string name="loc_0164" formatted="false">AI trigger reaction speed</string>
+    <string name="loc_0165" formatted="false">AOD brightness</string>
+    <string name="loc_0166" formatted="false">AOD clock and lines</string>
+    <string name="loc_0167" formatted="false">AOD clock colour</string>
+    <string name="loc_0168" formatted="false">AOD clock position</string>
+    <string name="loc_0169" formatted="false">AOD clock size</string>
+    <string name="loc_0170" formatted="false">AOD notifications</string>
+    <string name="loc_0171" formatted="false">AOD styles that normally hide the date / time line show it anyway. Restart System UI after changing.</string>
+    <string name="loc_0172" formatted="false">AOD video</string>
+    <string name="loc_0173" formatted="false">AOD video fit</string>
+    <string name="loc_0174" formatted="false">AOD video set: it plays the next time the AOD shows</string>
+    <string name="loc_0175" formatted="false">AOD video…</string>
+    <string name="loc_0176" formatted="false">About</string>
+    <string name="loc_0177" formatted="false">About &amp; credits</string>
+    <string name="loc_0178" formatted="false">Above all tiles</string>
+    <string name="loc_0179" formatted="false">Above the stock maximum the speakers can distort or wear out faster, and loud headphones can damage your hearing. Raise the volume slowly and turn the boost off if it crackles.</string>
+    <string name="loc_0180" formatted="false">Acherus, Aurora, Circular, Filled, Gradicon, Kai, Lorn, Nostalgic, OxygenOS, Outline, Plumpy, Pavlova UI, Rounded, Sam, Victor, Xperia (via nubia-ly)</string>
+    <string name="loc_0181" formatted="false">Active</string>
+    <string name="loc_0182" formatted="false">Adds a &quot;Custom&quot; choice with this ratio to Game Space\'s Free display, next to 4:3, 16:10 and the others. Pick one here or type your own as width ÷ height × 100: 170 is 17:10, 125 is 5:4, 160 is 16:10. The lower the number, the more the game shows above and below and the more it is stretched sideways. Restart Game Space (or reboot) after changing it, then pick Custom in Free display.</string>
+    <string name="loc_0183" formatted="false">Adds every animation shipped in the firmware to the picker (Chisa, Luo Tianyi, Fighting Buddha, Wuthering Waves, Force Matrix…).</string>
+    <string name="loc_0184" formatted="false">Adds the Battery health page that the global firmware has to Settings → Battery: battery health %, charge cycles, production and first-use date, and the 80 % charge limit (ZTE_FEATURE_POWER_BATTERY_HEALTH). If the firmware gives no cycle count or health, the numbers are read from the battery driver instead. Restart the Battery app.</string>
+    <string name="loc_0185" formatted="false">Adds the date to the status bar clock. Ignored while a custom &quot;Status bar clock format&quot; is selected in Status bar &amp; notifications.</string>
+    <string name="loc_0186" formatted="false">Adds the theme and lock-screen lists of every collaboration edition (Mora Pink, CAMELLYA, Black Myth: Wukong, GOLDEN SAGA…) to the local lists, next to the edition chosen under Theme. Only packs whose files exist on this phone (/system/etc/custom_config/themes) or that ZTE\'s server offers for download are added; a pack that is neither is skipped and listed in Logs. Force-stop the Theme Store after changing.</string>
+    <string name="loc_0187" formatted="false">Adjust volume under Do Not Disturb</string>
+    <string name="loc_0188" formatted="false">Advanced</string>
+    <string name="loc_0189" formatted="false">Advanced: fine-tuning and the Advanced category are shown</string>
+    <string name="loc_0190" formatted="false">After applying · tap the picture for every screen</string>
+    <string name="loc_0191" formatted="false">After the time</string>
+    <string name="loc_0192" formatted="false">Airplane mode</string>
+    <string name="loc_0193" formatted="false">Airplane mode keeps Bluetooth on</string>
+    <string name="loc_0194" formatted="false">Airplane mode keeps Wi-Fi on</string>
+    <string name="loc_0195" formatted="false">All</string>
+    <string name="loc_0196" formatted="false">All apps (incl. system)</string>
+    <string name="loc_0197" formatted="false">All apps (not only games)</string>
+    <string name="loc_0198" formatted="false">All settings are replaced by this layout. Your current settings are saved first as &quot;</string>
+    <string name="loc_0199" formatted="false">All tweaks: China-only tweaks are shown (marked CN)</string>
+    <string name="loc_0200" formatted="false">All user apps</string>
+    <string name="loc_0201" formatted="false">Allow any launcher as default home</string>
+    <string name="loc_0202" formatted="false">Allow home screen rotation</string>
+    <string name="loc_0203" formatted="false">Allow touches through overlays</string>
+    <string name="loc_0204" formatted="false">Allows screenshots and screen recording in apps that set FLAG_SECURE (banking, streaming). Apps are not told a capture happened. Reboot.</string>
+    <string name="loc_0205" formatted="false">Almost black (90 %)</string>
+    <string name="loc_0206" formatted="false">Alternative artwork for the Wi-Fi strength icon in the status bar (overrides the icon pack for Wi-Fi).</string>
+    <string name="loc_0207" formatted="false">Alternative artwork for the cellular signal bars in the status bar (overrides the icon pack for signal).</string>
+    <string name="loc_0208" formatted="false">Always hide</string>
+    <string name="loc_0209" formatted="false">Always show</string>
+    <string name="loc_0210" formatted="false">Always show date &amp; time on AOD</string>
+    <string name="loc_0211" formatted="false">Always show network speed</string>
+    <string name="loc_0212" formatted="false">Always shows the estimated remaining battery time on the Battery page. Restart the Battery app.</string>
+    <string name="loc_0213" formatted="false">Always the maximum: Super and Ultra at the panel\'s top rate</string>
+    <string name="loc_0214" formatted="false">Always-on display</string>
+    <string name="loc_0215" formatted="false">Amber</string>
+    <string name="loc_0216" formatted="false">Analog · minimal</string>
+    <string name="loc_0217" formatted="false">Analog · numbers</string>
+    <string name="loc_0218" formatted="false">Analog · roman</string>
+    <string name="loc_0219" formatted="false">Android can\'t read this video (</string>
+    <string name="loc_0220" formatted="false">Android framework</string>
+    <string name="loc_0221" formatted="false">Android framework (two boots in a row did not finish)</string>
+    <string name="loc_0222" formatted="false">Animation set</string>
+    <string name="loc_0223" formatted="false">Animation size</string>
+    <string name="loc_0224" formatted="false">Another zip file…</string>
+    <string name="loc_0225" formatted="false">Any value from </string>
+    <string name="loc_0226" formatted="false">App cloning: clone any app</string>
+    <string name="loc_0227" formatted="false">App cloning: no clone-count limit</string>
+    <string name="loc_0228" formatted="false">App drawer</string>
+    <string name="loc_0229" formatted="false">App icon shape</string>
+    <string name="loc_0230" formatted="false">App icon size</string>
+    <string name="loc_0231" formatted="false">App icons</string>
+    <string name="loc_0232" formatted="false">App icons of notifications on the left (same setting as in &quot;Status bar icons&quot;). Applies within a minute.</string>
+    <string name="loc_0233" formatted="false">App label size</string>
+    <string name="loc_0234" formatted="false">App restart</string>
+    <string name="loc_0235" formatted="false">Applied</string>
+    <string name="loc_0236" formatted="false">Applies without a restart.</string>
+    <string name="loc_0237" formatted="false">Apply</string>
+    <string name="loc_0238" formatted="false">Apply &quot;</string>
+    <string name="loc_0239" formatted="false">Apply failed: </string>
+    <string name="loc_0240" formatted="false">Apply this layout</string>
+    <string name="loc_0241" formatted="false">Apps</string>
+    <string name="loc_0242" formatted="false">Apps per row in the opened folders of the home screen. Restart the launcher.</string>
+    <string name="loc_0243" formatted="false">Apps that lock themselves to portrait follow the phone rotation instead (user apps only; same path Android 16 uses for large screens). Reboot.</string>
+    <string name="loc_0244" formatted="false">Apps that restarted run stock now. Framework tweaks (refresh rate, small windows, volume boost…) stop after the next reboot.</string>
+    <string name="loc_0245" formatted="false">Arrange the app drawer yourself instead of A–Z. Tap the page-dots strip (or long-press empty drawer space) for Edit mode; hold an icon and drag it anywhere (also to other pages; hold at the screen edge to flip), drop it on the centre of another app to make a folder, or onto the bottom button to hide it. Tap a folder to open or rename it. Only works with the horizontal paged drawer. Restart the launcher after changing.</string>
+    <string name="loc_0246" formatted="false">Arranges the power-menu buttons in one row, 2 or 3 columns, or a vertical list. Works with RedMagic\'s buttons and the One UI 8 buttons. Applies the next time the menu opens.</string>
+    <string name="loc_0247" formatted="false">As many as fit</string>
+    <string name="loc_0248" formatted="false">As much as 16:10 (small side bars)</string>
+    <string name="loc_0249" formatted="false">As much as 16:9 (small side bars)</string>
+    <string name="loc_0250" formatted="false">At the end of the AOD video</string>
+    <string name="loc_0251" formatted="false">At the end of the clip</string>
+    <string name="loc_0252" formatted="false">Attach the Logs (Logs › Share)</string>
+    <string name="loc_0253" formatted="false">Aurora gradient</string>
+    <string name="loc_0254" formatted="false">Author: NX789J research, the module and this app, the One UI 8 work</string>
+    <string name="loc_0255" formatted="false">Auto</string>
+    <string name="loc_0256" formatted="false">Auto follows the style (One UI 8 = icon in the middle, the others stock). Without the stock row the mini-window, split and ⋮ buttons are gone: tap the app icon for the same menu. Restart the launcher.</string>
+    <string name="loc_0257" formatted="false">Auto refresh rate goes up to 165 Hz</string>
+    <string name="loc_0258" formatted="false">Auto-allow USB debugging</string>
+    <string name="loc_0259" formatted="false">Auto-backup (before the last apply)</string>
+    <string name="loc_0260" formatted="false">Auto-rotate</string>
+    <string name="loc_0261" formatted="false">Automatic (stock)</string>
+    <string name="loc_0262" formatted="false">Back</string>
+    <string name="loc_0263" formatted="false">Back to the stock drawer</string>
+    <string name="loc_0264" formatted="false">Back to the stock look</string>
+    <string name="loc_0265" formatted="false">Background colour of the folder tiles. &quot;Auto&quot; is the translucent white tile; &quot;Transparent&quot; shows only the mini icons. A single folder can override this: hold the folder &gt; Folder colour…</string>
+    <string name="loc_0266" formatted="false">Backup &amp; restore</string>
+    <string name="loc_0267" formatted="false">Bar  |</string>
+    <string name="loc_0268" formatted="false">Bar background</string>
+    <string name="loc_0269" formatted="false">Bar colour</string>
+    <string name="loc_0270" formatted="false">Bar shape</string>
+    <string name="loc_0271" formatted="false">Battery</string>
+    <string name="loc_0272" formatted="false">Battery app</string>
+    <string name="loc_0273" formatted="false">Battery icon style</string>
+    <string name="loc_0274" formatted="false">Battery on AOD</string>
+    <string name="loc_0275" formatted="false">Battery readout in the status bar</string>
+    <string name="loc_0276" formatted="false">Battery readout position</string>
+    <string name="loc_0277" formatted="false">Battery readout refresh</string>
+    <string name="loc_0278" formatted="false">Battery shape</string>
+    <string name="loc_0279" formatted="false">Battery shapes, Wi-Fi and signal artwork, fingerprint icons and animations, boot animations (Apache 2.0)</string>
+    <string name="loc_0280" formatted="false">Battery size</string>
+    <string name="loc_0281" formatted="false">Battery temperature</string>
+    <string name="loc_0282" formatted="false">Battery: 5G power saving menu</string>
+    <string name="loc_0283" formatted="false">Battery: battery health page</string>
+    <string name="loc_0284" formatted="false">Battery: charge separation switch</string>
+    <string name="loc_0285" formatted="false">Battery: charge separation up to 100 %</string>
+    <string name="loc_0286" formatted="false">Battery: long-charging reminder switch</string>
+    <string name="loc_0287" formatted="false">Battery: refresh-rate options in power saving</string>
+    <string name="loc_0288" formatted="false">Battery: remaining-time estimate</string>
+    <string name="loc_0289" formatted="false">Battery: ultra power saving mode</string>
+    <string name="loc_0290" formatted="false">Before reset </string>
+    <string name="loc_0291" formatted="false">Before the battery icon (right)</string>
+    <string name="loc_0292" formatted="false">Before the time</string>
+    <string name="loc_0293" formatted="false">Behaviour</string>
+    <string name="loc_0294" formatted="false">Below the small tiles</string>
+    <string name="loc_0295" formatted="false">Between large and small tiles (stock, One UI order)</string>
+    <string name="loc_0296" formatted="false">Big</string>
+    <string name="loc_0297" formatted="false">Big (108 dp)</string>
+    <string name="loc_0298" formatted="false">Big hour</string>
+    <string name="loc_0299" formatted="false">Bigger</string>
+    <string name="loc_0300" formatted="false">Bigger (124 dp)</string>
+    <string name="loc_0301" formatted="false">Biggest</string>
+    <string name="loc_0302" formatted="false">Black Myth: Wukong collab (3-stage)</string>
+    <string name="loc_0303" formatted="false">Black Myth: Wukong · golden staff (90 to 100 %)</string>
+    <string name="loc_0304" formatted="false">Black Myth: Wukong · golden staff (to 89 %)</string>
+    <string name="loc_0305" formatted="false">Black Myth: Wukong · golden staff fast charge (90 to 100 %)</string>
+    <string name="loc_0306" formatted="false">Black Myth: Wukong · golden staff fast charge (to 89 %)</string>
+    <string name="loc_0307" formatted="false">Black Myth: Wukong · golden staff fast charge turning into the rod (at 90 %)</string>
+    <string name="loc_0308" formatted="false">Black Myth: Wukong · golden staff turning into the rod (at 90 %)</string>
+    <string name="loc_0309" formatted="false">Block ZTE telemetry</string>
+    <string name="loc_0310" formatted="false">Bloom</string>
+    <string name="loc_0311" formatted="false">Blue</string>
+    <string name="loc_0312" formatted="false">Bold clock</string>
+    <string name="loc_0313" formatted="false">Boost only these games</string>
+    <string name="loc_0314" formatted="false">Boost only these games…</string>
+    <string name="loc_0315" formatted="false">Boosted</string>
+    <string name="loc_0316" formatted="false">Boosted (every Game Space game)</string>
+    <string name="loc_0317" formatted="false">Boot animation</string>
+    <string name="loc_0318" formatted="false">Boot animation status</string>
+    <string name="loc_0319" formatted="false">Brightness</string>
+    <string name="loc_0320" formatted="false">Brightness &amp; volume bar colour</string>
+    <string name="loc_0321" formatted="false">Brightness slider placement</string>
+    <string name="loc_0322" formatted="false">Brightness slider style</string>
+    <string name="loc_0323" formatted="false">Brightness, timing, burn-in shift, what each style shows, notification icons and the clock</string>
+    <string name="loc_0324" formatted="false">Bubble</string>
+    <string name="loc_0325" formatted="false">Bubbles</string>
+    <string name="loc_0326" formatted="false">Built-in: </string>
+    <string name="loc_0327" formatted="false">Burn-in shift</string>
+    <string name="loc_0328" formatted="false">Button colours</string>
+    <string name="loc_0329" formatted="false">Button names</string>
+    <string name="loc_0330" formatted="false">Button shape</string>
+    <string name="loc_0331" formatted="false">Button size</string>
+    <string name="loc_0332" formatted="false">Calendar</string>
+    <string name="loc_0333" formatted="false">Can\'t open this video.</string>
+    <string name="loc_0334" formatted="false">Can\'t read this video (</string>
+    <string name="loc_0335" formatted="false">Can\'t save the clip.</string>
+    <string name="loc_0336" formatted="false">Can\'t save the log: </string>
+    <string name="loc_0337" formatted="false">Can\'t share the log: </string>
+    <string name="loc_0338" formatted="false">Cancel</string>
+    <string name="loc_0339" formatted="false">Card = small popup card. One UI = full screen like Samsung: blurred background, big folder name (tap to rename), + to add apps and a colour button, rounded 4-column panel; opens out of the folder icon. Only with the custom drawer layout. Restart the launcher.</string>
+    <string name="loc_0340" formatted="false">Card colour of the opened drawer folder: dark, light, or translucent dark. Text colour follows.</string>
+    <string name="loc_0341" formatted="false">Card corners</string>
+    <string name="loc_0342" formatted="false">Card look, heads-up and what stays after unlock</string>
+    <string name="loc_0343" formatted="false">Card size</string>
+    <string name="loc_0344" formatted="false">Card styles for the stock launcher\'s recent apps: One UI 8, carousel, stack, cover flow, grid</string>
+    <string name="loc_0345" formatted="false">Cards</string>
+    <string name="loc_0346" formatted="false">Carousel = the card in the middle is full size and the others shrink towards the sides. Stack = iOS-style deck, every card lies over the one on its left. </string>
+    <string name="loc_0347" formatted="false">Carrier</string>
+    <string name="loc_0348" formatted="false">Carrier name in Quick Settings</string>
+    <string name="loc_0349" formatted="false">Changes apply after the app is restarted (force-stop it or reboot).</string>
+    <string name="loc_0350" formatted="false">Changes the settings this look uses; everything else stays. Your current setup is saved first, so you can go back from Saved layouts.</string>
+    <string name="loc_0351" formatted="false">Character between the time and the date.</string>
+    <string name="loc_0352" formatted="false">Charge SEP</string>
+    <string name="loc_0353" formatted="false">Charge only</string>
+    <string name="loc_0354" formatted="false">Charge separation\'s &quot;Auto turn on&quot; slider goes up to 100 % instead of stopping at 90 %: the phone charges to full, then runs on the charger alone and stops topping up the battery. The Battery app and ZTE\'s charge-separation service (tick ChargeSeparation in LSPosed\'s scope for RM Tweaks) no longer move a value above 90 % back to 90 %. Restart the Battery app.</string>
+    <string name="loc_0355" formatted="false">Charging &amp; battery</string>
+    <string name="loc_0356" formatted="false">Charging animation</string>
+    <string name="loc_0357" formatted="false">Charging animation and lock screen</string>
+    <string name="loc_0358" formatted="false">Charging animation, readouts and battery options</string>
+    <string name="loc_0359" formatted="false">Charging readout on lock screen</string>
+    <string name="loc_0360" formatted="false">Charging readout refresh</string>
+    <string name="loc_0361" formatted="false">Check</string>
+    <string name="loc_0362" formatted="false">Checking…</string>
+    <string name="loc_0363" formatted="false">China firmware tells apps it is a China phone (the cn.google.services feature). Google Play services then switches off what it doesn\'t offer in China, such as Quick Share / Nearby Share. This hides that flag from Google\'s own apps only; every other app still sees it. Reboot, then force-stop Google Play services (or wait a few minutes) and open Quick Share.</string>
+    <string name="loc_0364" formatted="false">Chisa edition</string>
+    <string name="loc_0365" formatted="false">Choose at least one second.</string>
+    <string name="loc_0366" formatted="false">Choose up to 20 seconds</string>
+    <string name="loc_0367" formatted="false">Circle like One UI, a squircle like One UI app icons, or rounder or sharper squares. Applies the next time the menu opens.</string>
+    <string name="loc_0368" formatted="false">Classic</string>
+    <string name="loc_0369" formatted="false">Classic Mifavor</string>
+    <string name="loc_0370" formatted="false">Classic Mifavor wireless</string>
+    <string name="loc_0371" formatted="false">Classic panel</string>
+    <string name="loc_0372" formatted="false">Clear</string>
+    <string name="loc_0373" formatted="false">Clock</string>
+    <string name="loc_0374" formatted="false">Clock and date colours</string>
+    <string name="loc_0375" formatted="false">Clock colour</string>
+    <string name="loc_0376" formatted="false">Clock font</string>
+    <string name="loc_0377" formatted="false">Clock horizontal nudge</string>
+    <string name="loc_0378" formatted="false">Clock rotation</string>
+    <string name="loc_0379" formatted="false">Clock size</string>
+    <string name="loc_0380" formatted="false">Clock vertical nudge</string>
+    <string name="loc_0381" formatted="false">Clock, battery, icons and network speed</string>
+    <string name="loc_0382" formatted="false">Clock, battery, network speed, status icons, Quick Settings and System UI dialogs</string>
+    <string name="loc_0383" formatted="false">Close</string>
+    <string name="loc_0384" formatted="false">Close all button</string>
+    <string name="loc_0385" formatted="false">Closer (4 dp less)</string>
+    <string name="loc_0386" formatted="false">Code-drawn shapes follow the colour below; the RisingOS artwork keeps its own colours; two styles take the picture from the selected animation set.</string>
+    <string name="loc_0387" formatted="false">Collaboration packs to merge</string>
+    <string name="loc_0388" formatted="false">Collaboration packs, paid content and download gates of the Theme Store</string>
+    <string name="loc_0389" formatted="false">Collaboration styles</string>
+    <string name="loc_0390" formatted="false">Collaboration theme pack</string>
+    <string name="loc_0391" formatted="false">Collaboration themes and fingerprint animations</string>
+    <string name="loc_0392" formatted="false">Colour 1</string>
+    <string name="loc_0393" formatted="false">Colour 2</string>
+    <string name="loc_0394" formatted="false">Colour app icons on AOD</string>
+    <string name="loc_0395" formatted="false">Colour of the fill: One UI\'s light fill, your wallpaper colour, plain colours or a gradient from the bottom to the top. The icon turns dark or light to stay readable. Works on the One UI 8 panel and on RedMagic\'s own bar. Applies the next time the pop-up opens.</string>
+    <string name="loc_0396" formatted="false">Colour of the filled part of the brightness bar in the pull-down panel and of the brightness and volume bars in the Control Center: your wallpaper colour, plain colours or a gradient. Works with every slider style. Applies live.</string>
+    <string name="loc_0397" formatted="false">Colour of tiles that are on</string>
+    <string name="loc_0398" formatted="false">Colours every tile that is switched on, in the pull-down panel and the Control Center: your wallpaper colour, plain colours or a gradient. The icon (and the name inside large tiles) turns dark or light to stay readable. Works with every tile finish, also One UI and One UI 8. Applies live.</string>
+    <string name="loc_0399" formatted="false">Colours the AOD clock digits: white, your wallpaper colour, plain colours or a gradient. Works on the styles that colour their digits (most digital and text styles).</string>
+    <string name="loc_0400" formatted="false">Colours the date line under the lock screen clock, with the same colours and gradients. Applies the next time the lock screen appears.</string>
+    <string name="loc_0401" formatted="false">Colours the lock screen time: white, your wallpaper colour, plain colours or a gradient (top to bottom). Works on the stock clock styles, the poster lock screen and the One UI clock (which uses the first colour of a gradient). Digit images take the first colour. Applies the next time the lock screen appears.</string>
+    <string name="loc_0402" formatted="false">Columns of the small (round) tiles in the pull-down panel. 5 or 6 columns only apply when the tiles still fit at their native size. Applies the next time the panel opens.</string>
+    <string name="loc_0403" formatted="false">Columns of the small round tiles in the Control Center page (stock 4). 5 or 6 only apply when the tiles still fit. Applies the next time the panel opens.</string>
+    <string name="loc_0404" formatted="false">Columns used when the phone is held sideways, independent of the portrait setting.</string>
+    <string name="loc_0405" formatted="false">Combo playback speed control</string>
+    <string name="loc_0406" formatted="false">Compact mode: tap (i) for what a setting does</string>
+    <string name="loc_0407" formatted="false">Connections</string>
+    <string name="loc_0408" formatted="false">Control Center</string>
+    <string name="loc_0409" formatted="false">Control Center layout</string>
+    <string name="loc_0410" formatted="false">Control Center tiles per row</string>
+    <string name="loc_0411" formatted="false">Control Center volume slider style</string>
+    <string name="loc_0412" formatted="false">Control Center, tiles and sliders</string>
+    <string name="loc_0413" formatted="false">Control Center: big clock and date, Wi-Fi / Sound mode / Bluetooth / Auto-rotate as blue One UI pills in two rows with the brightness and volume bars standing next to them (One UI 8 rounded fill), round blue / grey tiles with their names, four per row. Plus opaque rounded notification cards, One UI 8 status icons and battery (number inside), a regular clock without seconds, the One UI 8 volume panel and power menu, and the One UI 8 lock screen (stacked clock, lock icon, widget tiles, round phone / camera buttons). The preview above shows the result before you apply it. You can fine-tune every piece afterwards in its own section. Restart System UI.</string>
+    <string name="loc_0414" formatted="false">Control Center: brightness &amp; volume position</string>
+    <string name="loc_0415" formatted="false">Control Center: hide the date</string>
+    <string name="loc_0416" formatted="false">Control Center: hide the edit button</string>
+    <string name="loc_0417" formatted="false">Control Center: hide the power button</string>
+    <string name="loc_0418" formatted="false">Control Center: hide the search button</string>
+    <string name="loc_0419" formatted="false">Control Center: hide the settings button</string>
+    <string name="loc_0420" formatted="false">Control Center: hide the user avatar</string>
+    <string name="loc_0421" formatted="false">Control Center: horizontal bar thickness</string>
+    <string name="loc_0422" formatted="false">Control Center: space between round tiles</string>
+    <string name="loc_0423" formatted="false">Controls and lights</string>
+    <string name="loc_0424" formatted="false">Cooling fan</string>
+    <string name="loc_0425" formatted="false">Copied</string>
+    <string name="loc_0426" formatted="false">Copy</string>
+    <string name="loc_0427" formatted="false">Copy scope</string>
+    <string name="loc_0428" formatted="false">Copying the video failed: </string>
+    <string name="loc_0429" formatted="false">Corner roundness of the app screenshots; the swipe-up animation morphs into the same corners. Auto: One UI 8 26 dp, carousel and cover flow 24 dp, stack 22 dp, else stock 16 dp. Restart the launcher.</string>
+    <string name="loc_0430" formatted="false">Corner roundness of the opened folder card.</string>
+    <string name="loc_0431" formatted="false">Corner shape of the small (round) tiles. Stock colours stay.</string>
+    <string name="loc_0432" formatted="false">Corner shape of the wide tiles (Wi-Fi, data…). &quot;One UI pill&quot; is the fully rounded Samsung pill; combine it with the One UI tile finish for the filled blue look.</string>
+    <string name="loc_0433" formatted="false">Could not read that file</string>
+    <string name="loc_0434" formatted="false">Couldn\'t open that file.</string>
+    <string name="loc_0435" formatted="false">Couldn\'t read the preset: </string>
+    <string name="loc_0436" formatted="false">Couldn\'t restart the launcher (root?). Restart it yourself to see the new icons.</string>
+    <string name="loc_0437" formatted="false">Couldn\'t save the icons.</string>
+    <string name="loc_0438" formatted="false">Couldn\'t save the icons: </string>
+    <string name="loc_0439" formatted="false">Couldn\'t use this video</string>
+    <string name="loc_0440" formatted="false">Cover flow = the side cards turn towards the middle in 3D. Grid / List = the launcher\'s own two layouts. Stock = whatever the launcher\'s own setting says. </string>
+    <string name="loc_0441" formatted="false">Credits</string>
+    <string name="loc_0442" formatted="false">Current</string>
+    <string name="loc_0443" formatted="false">Current clip · %.1f s</string>
+    <string name="loc_0444" formatted="false">Current · voltage · power</string>
+    <string name="loc_0445" formatted="false">Custom Free display ratio</string>
+    <string name="loc_0446" formatted="false">Custom colour · </string>
+    <string name="loc_0447" formatted="false">Custom colour…</string>
+    <string name="loc_0448" formatted="false">Custom drawer layout (One UI style)</string>
+    <string name="loc_0449" formatted="false">Custom fingerprint animation</string>
+    <string name="loc_0450" formatted="false">Custom frames (imported below)</string>
+    <string name="loc_0451" formatted="false">Custom idle fingerprint icon</string>
+    <string name="loc_0452" formatted="false">Custom value…</string>
+    <string name="loc_0453" formatted="false">Custom · </string>
+    <string name="loc_0454" formatted="false">Cutting the clip…</string>
+    <string name="loc_0455" formatted="false">Cyan</string>
+    <string name="loc_0456" formatted="false">Cyber</string>
+    <string name="loc_0457" formatted="false">Dark mode</string>
+    <string name="loc_0458" formatted="false">Dash  —</string>
+    <string name="loc_0459" formatted="false">Data</string>
+    <string name="loc_0460" formatted="false">Date horizontal nudge</string>
+    <string name="loc_0461" formatted="false">Date letter case</string>
+    <string name="loc_0462" formatted="false">Date next to the clock</string>
+    <string name="loc_0463" formatted="false">Date position</string>
+    <string name="loc_0464" formatted="false">Date rotation</string>
+    <string name="loc_0465" formatted="false">Date separator</string>
+    <string name="loc_0466" formatted="false">Date vertical nudge</string>
+    <string name="loc_0467" formatted="false">Day &amp; date</string>
+    <string name="loc_0468" formatted="false">Day &amp; month</string>
+    <string name="loc_0469" formatted="false">Day of week</string>
+    <string name="loc_0470" formatted="false">Day/month</string>
+    <string name="loc_0471" formatted="false">Day/month/year</string>
+    <string name="loc_0472" formatted="false">Decorative finish drawn over each notification card background; the card colours and blur stay stock, except &quot;One UI&quot;, which makes the card an opaque Samsung-style dark (or light) surface with a hairline edge. Applies immediately.</string>
+    <string name="loc_0473" formatted="false">Decorative finish drawn over the tile background: outline, bevel, gradients… Stock colours stay, except &quot;One UI&quot;, which recolours the tiles like Samsung One UI 7/8: blue filled when on, dark grey when off, white / light-grey icons and labels (follows light and dark mode); and &quot;One UI 8 (white on)&quot;, the frosted One UI 8 panel: round tiles white with a dark icon when on, translucent when off, large pills translucent with the icon in a circle. Applies live.</string>
+    <string name="loc_0474" formatted="false">Decorative finish on the round Power and Restart buttons of the power menu. Applies the next time the menu opens.</string>
+    <string name="loc_0475" formatted="false">Default (56 dp)</string>
+    <string name="loc_0476" formatted="false">Default USB mode</string>
+    <string name="loc_0477" formatted="false">Delete</string>
+    <string name="loc_0478" formatted="false">Delete &quot;</string>
+    <string name="loc_0479" formatted="false">Detailed mode (show descriptions)</string>
+    <string name="loc_0480" formatted="false">Detailed mode: every setting shows what it does</string>
+    <string name="loc_0481" formatted="false">Diagonal</string>
+    <string name="loc_0482" formatted="false">Diamond</string>
+    <string name="loc_0483" formatted="false">Disables both built-in usage trackers in the system server. Reboot.</string>
+    <string name="loc_0484" formatted="false">Disables the untrusted-touch block so apps still get taps while another app draws an overlay. Reboot.</string>
+    <string name="loc_0485" formatted="false">Display &amp; performance</string>
+    <string name="loc_0486" formatted="false">Distance from the edge</string>
+    <string name="loc_0487" formatted="false">Dock icons</string>
+    <string name="loc_0488" formatted="false">Don\'t show NEW badges</string>
+    <string name="loc_0489" formatted="false">Done</string>
+    <string name="loc_0490" formatted="false">Dot</string>
+    <string name="loc_0491" formatted="false">Dot  ·</string>
+    <string name="loc_0492" formatted="false">Dot matrix</string>
+    <string name="loc_0493" formatted="false">Double-tap an empty part of the lock screen to turn the screen off. Taps on notifications, buttons and the PIN pad are ignored.</string>
+    <string name="loc_0494" formatted="false">Double-tap lock screen to sleep</string>
+    <string name="loc_0495" formatted="false">Double-tap status bar to sleep</string>
+    <string name="loc_0496" formatted="false">Double-tap the status bar (clock / icons row) anywhere to turn the screen off.</string>
+    <string name="loc_0497" formatted="false">Down 2 dp</string>
+    <string name="loc_0498" formatted="false">Down 4 dp</string>
+    <string name="loc_0499" formatted="false">Download is not available</string>
+    <string name="loc_0500" formatted="false">Download without ZTE / nubia account</string>
+    <string name="loc_0501" formatted="false">Drawer folder colour</string>
+    <string name="loc_0502" formatted="false">Drawer folder name</string>
+    <string name="loc_0503" formatted="false">Drawer folder opacity</string>
+    <string name="loc_0504" formatted="false">Drawer folder shape</string>
+    <string name="loc_0505" formatted="false">Drawer folders</string>
+    <string name="loc_0506" formatted="false">Drawer label size</string>
+    <string name="loc_0507" formatted="false">Drawer search bar position</string>
+    <string name="loc_0508" formatted="false">Draws the clock in bold on top of the chosen font.</string>
+    <string name="loc_0509" formatted="false">Electronic</string>
+    <string name="loc_0510" formatted="false">Enable ADB install without account check</string>
+    <string name="loc_0511" formatted="false">Enables Android\'s copy preview bubble in the bottom corner after copying text or screenshots (hidden on the Chinese firmware).</string>
+    <string name="loc_0512" formatted="false">Enables the hidden playback-speed option for recorded combos.</string>
+    <string name="loc_0513" formatted="false">Errors</string>
+    <string name="loc_0514" formatted="false">Estimate for PUBG-style games · applies the next time the game opens, no reboot needed</string>
+    <string name="loc_0515" formatted="false">Even when a ratio is picked in Game Space</string>
+    <string name="loc_0516" formatted="false">Every Game Space game</string>
+    <string name="loc_0517" formatted="false">Every NEW badge is cleared</string>
+    <string name="loc_0518" formatted="false">Every RedMagic pack in the firmware (11 Pro, 9S Pro, 8S Pro too)</string>
+    <string name="loc_0519" formatted="false">Every app in the module scope restarts by itself (framework tweaks need a reboot).</string>
+    <string name="loc_0520" formatted="false">Every hook was also checked against the global / EEA firmware (RedMagic OS 11.0.4, Android 16); tweaks that </string>
+    <string name="loc_0521" formatted="false">Every minute the AOD moves a few pixels so the OLED panel does not burn in. Off keeps it still (not recommended for long periods); Stronger moves further every 30 seconds.</string>
+    <string name="loc_0522" formatted="false">Every plugin in every game</string>
+    <string name="loc_0523" formatted="false">Every setting goes back to stock. Your current setup is saved first as a layout (&quot;Before reset&quot; and the date), so you can restore it from Backup &amp; restore.</string>
+    <string name="loc_0524" formatted="false">Every setting of this look goes back to stock. Your current setup is saved first, so you can go back from Saved layouts.</string>
+    <string name="loc_0525" formatted="false">Every setting on this page goes back to stock (also the ones hidden in Simple mode).</string>
+    <string name="loc_0526" formatted="false">Every time the screen turns on</string>
+    <string name="loc_0527" formatted="false">Every time the screen turns on on the lock screen, or only the first time after you unlock (later wakes show the last frame). Applies the next time the screen turns on.</string>
+    <string name="loc_0528" formatted="false">Everything looks </string>
+    <string name="loc_0529" formatted="false">Experimental, measure it before and after: Game Assist starts about 30 helpers the moment a game launches. This starts the heavy ones (AI detection, combat power, game prediction, card assist, counter, screen extraction and the performance monitor) 8 seconds later so they don\'t compete with loading; Super Resolution, the game ratio, the performance mode and the refresh rate still start at once. Those tiles may show their state a few seconds late. Restart Game Assist.</string>
+    <string name="loc_0530" formatted="false">Experimental, measure it before and after: keeps the CPU launch boost on for up to 20 seconds when a game starts, which can shorten loading. Uses more power and runs warmer while it loads. Applies to every Game Space game, or only to the games you pick below. Applies the next time a game starts; installing an RM Tweaks update needs a reboot.</string>
+    <string name="loc_0531" formatted="false">Export app icons (for a theme)</string>
+    <string name="loc_0532" formatted="false">Export failed: </string>
+    <string name="loc_0533" formatted="false">Export to a file</string>
+    <string name="loc_0534" formatted="false">Exported &quot;</string>
+    <string name="loc_0535" formatted="false">Exporting app icons…</string>
+    <string name="loc_0536" formatted="false">Extra boost while a game loads (experimental)</string>
+    <string name="loc_0537" formatted="false">Extra large (115 %, edges cropped)</string>
+    <string name="loc_0538" formatted="false">Eye comfort</string>
+    <string name="loc_0539" formatted="false">Fade in and out</string>
+    <string name="loc_0540" formatted="false">Family</string>
+    <string name="loc_0541" formatted="false">Faster, quieter APK installs</string>
+    <string name="loc_0542" formatted="false">Fetch other models\' pack files from the server</string>
+    <string name="loc_0543" formatted="false">Fighting Buddha edition</string>
+    <string name="loc_0544" formatted="false">File transfer (MTP)</string>
+    <string name="loc_0545" formatted="false">Fill the screen (edges cropped)</string>
+    <string name="loc_0546" formatted="false">Fill the screen and crop what doesn\'t fit, or show the whole video with black bars. Applies the next time the screen turns on.</string>
+    <string name="loc_0547" formatted="false">Fingerprint</string>
+    <string name="loc_0548" formatted="false">Fingerprint icon</string>
+    <string name="loc_0549" formatted="false">Fingerprint icon &amp; animation</string>
+    <string name="loc_0550" formatted="false">Finish over a light and a dark tile</string>
+    <string name="loc_0551" formatted="false">Finish over two sample cards</string>
+    <string name="loc_0552" formatted="false">Fireworks</string>
+    <string name="loc_0553" formatted="false">First frame of the animation set</string>
+    <string name="loc_0554" formatted="false">Fixed colour for the clock instead of the automatic light / dark tint. Applies on the next clock tick.</string>
+    <string name="loc_0555" formatted="false">Fixed colour for the system status icons (Wi-Fi, signal, Bluetooth, alarm…) instead of the automatic light / dark tint. The clock has its own colour setting. Applies on the next tint change or within a minute.</string>
+    <string name="loc_0556" formatted="false">Fixed drawer slots (One UI)</string>
+    <string name="loc_0557" formatted="false">Fixes how bright the always-on display is instead of following the light sensor. Low saves the most power; High reads best in daylight. A custom value from 1 to 100 % picks the panel\'s nearest AOD level and dims the content to match.</string>
+    <string name="loc_0558" formatted="false">Flashlight</string>
+    <string name="loc_0559" formatted="false">Follow lock screen (stock)</string>
+    <string name="loc_0560" formatted="false">Follow the theme (CAMELLYA Chun → pink lotus, Black Myth Victorious Fighting Buddha → golden staff)</string>
+    <string name="loc_0561" formatted="false">Font imported</string>
+    <string name="loc_0562" formatted="false">Font, colour, size, spacing, date and position of the clock in the top status bar</string>
+    <string name="loc_0563" formatted="false">Fonts</string>
+    <string name="loc_0564" formatted="false">Fonts, themes &amp; boot</string>
+    <string name="loc_0565" formatted="false">For &quot;Stretch only the game&quot; and &quot;Game Space ratio fills the screen&quot;: how far the game\'s picture is widened. Full fills the screen. &quot;As much as 16:10&quot; keeps everything a narrower ratio such as 4:3 shows (the view above and below) but widens it only as much as 16:10 would, so things look less stretched; thin black bars stay at the left and right. A typed value is the share of the full stretch (0 = none, 100 = full). Applies the next time the game opens.</string>
+    <string name="loc_0566" formatted="false">For 3 days after I first see them</string>
+    <string name="loc_0567" formatted="false">For 30 days after I first see them</string>
+    <string name="loc_0568" formatted="false">For 7 days after I first see them</string>
+    <string name="loc_0569" formatted="false">For the stretched views (iPad view and the others): instead of giving the whole screen the narrower shape, only the game gets it. The game draws its narrower picture in a window of that shape, and only that picture is widened to the full screen; Game Space\'s sidebar and panels, notifications, the keyboard and pop-ups stay at the normal shape. Touches and shoulder triggers follow the picture. Replaces Game Space\'s own ratio for that game while on. Experimental: if touches land in the wrong place or the game shows bars, turn it off. Applies the next time the game opens (swipe it away from recents first).</string>
+    <string name="loc_0570" formatted="false">Force refresh rate in every app</string>
+    <string name="loc_0571" formatted="false">Forces COLORFULLIGHT_SUPPORT_DAZZLING, ZTE_FEATURE_GAME_FAN and ZTE_FEATURE_FAN_COLORFUL_LIGHT on so the Lights app shows the fan-light scene and colour options. Only does something if the fan has an RGB LED. Restart the Lights app.</string>
+    <string name="loc_0572" formatted="false">Forces MOTIONANSWER, MOTIONALARM and SWITCHSPEAKER on — raise to answer, flip to mute alarms, raise to ear to switch off speaker. Restart the Gestures app.</string>
+    <string name="loc_0573" formatted="false">Forces ZTE_FEATURE_BLACKCHAR on — draw letters on the sleeping screen to launch apps. Restart the Gestures app.</string>
+    <string name="loc_0574" formatted="false">Forces ZTE_FEATURE_COLORFUL_USE_NEW_PROTOCOL on (newer light-strip config format). Experimental — turn off if lighting stops reacting. Restart the Lights app.</string>
+    <string name="loc_0575" formatted="false">Forces ZTE_FEATURE_KEYMAP_CONTINUOUS_CLICK on in the key-mapping centre so a trigger can repeat taps while held. Restart Game Space.</string>
+    <string name="loc_0576" formatted="false">Forces ZTE_FEATURE_POCKETMODE on — ignores touches while the proximity sensor is covered. Restart the Gestures app.</string>
+    <string name="loc_0577" formatted="false">Forces ZTE_FEATURE_RAISEWAKE on — pick up the phone to wake the screen. Restart the Gestures app.</string>
+    <string name="loc_0578" formatted="false">Forces ZTE_FEATURE_SHAKE_FLASH_LIGHT on. Restart the Gestures app.</string>
+    <string name="loc_0579" formatted="false">Forces ZTE_FEATURE_SWIPE_TO_SPLIT_SCREEN on — three-finger swipe up enters split screen. Restart the Gestures app.</string>
+    <string name="loc_0580" formatted="false">Forces ZTE_FEATURE_THREE_FINGER_RANGE_SHOT and FINGERSSHOT on — long-press with three fingers and drag to screenshot a region. Restart the Gestures app.</string>
+    <string name="loc_0581" formatted="false">Forces the ZTE_FEATURE_DOUBLE_TAP_TO_SLEEP / DOUBLETAP flags on so the Gestures app offers double-tap on the home screen / lock screen to turn the screen off. Restart the Gestures app (Settings reopens it).</string>
+    <string name="loc_0582" formatted="false">Forces the firmware\'s two-page shade: notifications on one page, the Control Center (brightness, volume, media and tiles) on the other, like One UI 8. Same as the system setting &quot;use_control_panel&quot;; switching takes effect at once (the panel window is rebuilt).</string>
+    <string name="loc_0583" formatted="false">Forces the operation-devices plugin flag on so the key-mapping centre shows the X-Gravity / gamepad options even when the accessory is not detected. Restart Game Space.</string>
+    <string name="loc_0584" formatted="false">Forces the touping support checks on: wired HDMI/DP projection, audio split, main-machine mode, expand (desktop) projection, IM, multi-channel and cloud multicast. Restart Screen cast.</string>
+    <string name="loc_0585" formatted="false">Frame interpolation for every game</string>
+    <string name="loc_0586" formatted="false">Frame timing (</string>
+    <string name="loc_0587" formatted="false">Framework tweaks load when Android starts. A soft reboot restarts Android without restarting the phone (about 15 seconds); a full reboot takes longer.</string>
+    <string name="loc_0588" formatted="false">From a zip file…</string>
+    <string name="loc_0589" formatted="false">Full day &amp; date</string>
+    <string name="loc_0590" formatted="false">Full month &amp; day</string>
+    <string name="loc_0591" formatted="false">Full screen for every game</string>
+    <string name="loc_0592" formatted="false">Full screen, no bars</string>
+    <string name="loc_0593" formatted="false">Full weekday</string>
+    <string name="loc_0594" formatted="false">Full: fills the screen</string>
+    <string name="loc_0595" formatted="false">GOLDEN SAGA collab (if shipped)</string>
+    <string name="loc_0596" formatted="false">GOLDEN SAGA edition</string>
+    <string name="loc_0597" formatted="false">GOLDEN SAGA wireless (if shipped)</string>
+    <string name="loc_0598" formatted="false">Game</string>
+    <string name="loc_0599" formatted="false">Game Assist in every app</string>
+    <string name="loc_0600" formatted="false">Game Assist keeps a list of which plugins each game gets. This answers yes for every plugin in every game; each plugin keeps its own on/off switch. Some are made for particular games (combat power, predictions, AI detection) and may show but do nothing elsewhere. Also part of &quot;Game Assist in every app&quot;. Restart Game Assist after changing.</string>
+    <string name="loc_0601" formatted="false">Game Assist turns Active Mode (background-active / freeform) off every time a game is launched for the first time after boot. With this on, only your own tap on the tile changes it and the state is kept per game. Restart Game Assist.</string>
+    <string name="loc_0602" formatted="false">Game Space hook targets: Game Assist everywhere, macros, Super Resolution with Diablo, combo and AI trigger speed (re-implemented here)</string>
+    <string name="loc_0603" formatted="false">Game Space never turns RedMagic Time off by itself, its controls stay usable in Diablo mode (stock greys them out), and your per-game choice is remembered when the panel reopens. Restart Game Space.</string>
+    <string name="loc_0604" formatted="false">Game Space ratio (16:9 here): </string>
+    <string name="loc_0605" formatted="false">Game Space ratio fills the screen</string>
+    <string name="loc_0606" formatted="false">Game Space\'s Super Resolution panel offers frame interpolation (the Super and Ultra frame rates) and upscaling only for the games on Qualcomm\'s list; for any other game both stay at Original. This unlocks them for every game you added to Game Space. Games outside the list may show ghosting or small artifacts and run warmer. Applies the next time a game starts.</string>
+    <string name="loc_0607" formatted="false">Game Space, key mapping, fan light</string>
+    <string name="loc_0608" formatted="false">Game view</string>
+    <string name="loc_0609" formatted="false">Game view per game</string>
+    <string name="loc_0610" formatted="false">Game view per game…</string>
+    <string name="loc_0611" formatted="false">Game-mode bottom glow</string>
+    <string name="loc_0612" formatted="false">Games made for 16:9 leave black bars at the sides. This asks the game to draw at the phone\'s own shape instead: no bars, and most games show a wider view. Games you picked a ratio for in Game Space keep that ratio (Game view below overrides it, and can also stretch a 4:3 or 16:9 picture to the full screen). Applies the next time the game starts (force-stop it first). Some older games draw their own bars or put buttons under the camera hole.</string>
+    <string name="loc_0613" formatted="false">Gaming</string>
+    <string name="loc_0614" formatted="false">Gap between drawer pages</string>
+    <string name="loc_0615" formatted="false">Geek formats with weekday, date or seconds (examples shown for Monday 21 March, 12:34:56).</string>
+    <string name="loc_0616" formatted="false">Gentle (smaller steps)</string>
+    <string name="loc_0617" formatted="false">Gestures</string>
+    <string name="loc_0618" formatted="false">Gestures, battery, key mapping, lights, Phone Manager, Magic Voice, screen cast, NFC, app cloning</string>
+    <string name="loc_0619" formatted="false">Gestures: double-tap to sleep</string>
+    <string name="loc_0620" formatted="false">Gestures: motion for calls and alarms</string>
+    <string name="loc_0621" formatted="false">Gestures: off-screen letter gestures</string>
+    <string name="loc_0622" formatted="false">Gestures: pocket mode</string>
+    <string name="loc_0623" formatted="false">Gestures: raise to wake</string>
+    <string name="loc_0624" formatted="false">Gestures: shake for flashlight</string>
+    <string name="loc_0625" formatted="false">Gestures: swipe up for split screen</string>
+    <string name="loc_0626" formatted="false">Gestures: three-finger area screenshot</string>
+    <string name="loc_0627" formatted="false">GitHub · the original repository</string>
+    <string name="loc_0628" formatted="false">Give the layout a name</string>
+    <string name="loc_0629" formatted="false">Global tweaks only (hide China-only)</string>
+    <string name="loc_0630" formatted="false">Global tweaks only: China-only tweaks are hidden and switched off</string>
+    <string name="loc_0631" formatted="false">Go</string>
+    <string name="loc_0632" formatted="false">Gold</string>
+    <string name="loc_0633" formatted="false">Google apps: international mode (Quick Share)</string>
+    <string name="loc_0634" formatted="false">Green</string>
+    <string name="loc_0635" formatted="false">Green crystal cube (firmware files, if shipped)</string>
+    <string name="loc_0636" formatted="false">Green crystal cube · fast charge (power-off charger art)</string>
+    <string name="loc_0637" formatted="false">Half way</string>
+    <string name="loc_0638" formatted="false">Hardly stretched</string>
+    <string name="loc_0639" formatted="false">Header</string>
+    <string name="loc_0640" formatted="false">Headphone volume is never clamped and the hearing-safety dialog never appears. Reboot.</string>
+    <string name="loc_0641" formatted="false">Height and margins</string>
+    <string name="loc_0642" formatted="false">Height of the brightness and volume bars when a horizontal position is chosen above. Applies the next time the panel opens; if it does not, Restart System UI.</string>
+    <string name="loc_0643" formatted="false">Hexagon</string>
+    <string name="loc_0644" formatted="false">Hidden developer options, screen timeout, USB behaviour, ADB install, default launcher</string>
+    <string name="loc_0645" formatted="false">Hide &quot;install from the store&quot; prompt</string>
+    <string name="loc_0646" formatted="false">Hide \'displaying over other apps\' notification</string>
+    <string name="loc_0647" formatted="false">Hide A–Z fast scroller</string>
+    <string name="loc_0648" formatted="false">Hide Bluetooth icon</string>
+    <string name="loc_0649" formatted="false">Hide Ethernet icon</string>
+    <string name="loc_0650" formatted="false">Hide HD / VoLTE / VoWiFi icon</string>
+    <string name="loc_0651" formatted="false">Hide NFC icon</string>
+    <string name="loc_0652" formatted="false">Hide VPN icon</string>
+    <string name="loc_0653" formatted="false">Hide Wi-Fi icon</string>
+    <string name="loc_0654" formatted="false">Hide after</string>
+    <string name="loc_0655" formatted="false">Hide alarm icon</string>
+    <string name="loc_0656" formatted="false">Hide all system status icons</string>
+    <string name="loc_0657" formatted="false">Hide app labels</string>
+    <string name="loc_0658" formatted="false">Hide app names in opened folders</string>
+    <string name="loc_0659" formatted="false">Hide battery completely</string>
+    <string name="loc_0660" formatted="false">Hide camera / microphone / sensors-off icons</string>
+    <string name="loc_0661" formatted="false">Hide cast / screen-mirroring icon</string>
+    <string name="loc_0662" formatted="false">Hide cellular signal icon</string>
+    <string name="loc_0663" formatted="false">Hide cooling-fan icon</string>
+    <string name="loc_0664" formatted="false">Hide data-saver icon</string>
+    <string name="loc_0665" formatted="false">Hide fingerprint icon</string>
+    <string name="loc_0666" formatted="false">Hide headset icon</string>
+    <string name="loc_0667" formatted="false">Hide hotspot icon</string>
+    <string name="loc_0668" formatted="false">Hide icons</string>
+    <string name="loc_0669" formatted="false">Hide it in Control Center</string>
+    <string name="loc_0670" formatted="false">Hide keyboard / input-method icon</string>
+    <string name="loc_0671" formatted="false">Hide liquid-cooling icon</string>
+    <string name="loc_0672" formatted="false">Hide location icon</string>
+    <string name="loc_0673" formatted="false">Hide notification icons</string>
+    <string name="loc_0674" formatted="false">Hide one-handed mode hint</string>
+    <string name="loc_0675" formatted="false">Hide pure-mode switch</string>
+    <string name="loc_0676" formatted="false">Hide refresh-rate icon</string>
+    <string name="loc_0677" formatted="false">Hide risk / fraud warnings</string>
+    <string name="loc_0678" formatted="false">Hide rotation-lock icon</string>
+    <string name="loc_0679" formatted="false">Hide status bar on lock screen</string>
+    <string name="loc_0680" formatted="false">Hide the USB mode pop-up</string>
+    <string name="loc_0681" formatted="false">Hide the alarm widget</string>
+    <string name="loc_0682" formatted="false">Hide the battery widget</string>
+    <string name="loc_0683" formatted="false">Hide the drawer search bar</string>
+    <string name="loc_0684" formatted="false">Hide the drawer ⋮ button</string>
+    <string name="loc_0685" formatted="false">Hide the lock screen clock</string>
+    <string name="loc_0686" formatted="false">Hide the lock screen date</string>
+    <string name="loc_0687" formatted="false">Hide the status bar clock</string>
+    <string name="loc_0688" formatted="false">Hide the sun icons next to the brightness slider</string>
+    <string name="loc_0689" formatted="false">Hide the unlock hint text</string>
+    <string name="loc_0690" formatted="false">Hide the weather widget</string>
+    <string name="loc_0691" formatted="false">Hide vibrate / Do-not-disturb icons</string>
+    <string name="loc_0692" formatted="false">Hide work-profile icon</string>
+    <string name="loc_0693" formatted="false">Hides only the menu (⋮) button next to the drawer search bar. Restart the launcher.</string>
+    <string name="loc_0694" formatted="false">Hides the 60 / 120 / 144 Hz indicator next to the clock.</string>
+    <string name="loc_0695" formatted="false">Hides the RedMagic fan indicator shown while the fan runs.</string>
+    <string name="loc_0696" formatted="false">Hides the alphabet scroller in the drawer (recommended with the paged drawer).</string>
+    <string name="loc_0697" formatted="false">Hides the key / VPN status icon.</string>
+    <string name="loc_0698" formatted="false">Hides the liquid-cooling indicator.</string>
+    <string name="loc_0699" formatted="false">Hides the mobile signal bars and network type (4G / 5G).</string>
+    <string name="loc_0700" formatted="false">Hides the notification icons in the status bar (notifications still arrive in the shade). Applies within a minute.</string>
+    <string name="loc_0701" formatted="false">Hides the privacy indicators in the status bar icon row (the green dot overlay is unaffected).</string>
+    <string name="loc_0702" formatted="false">Hides the pure-mode toggle on the install screen.</string>
+    <string name="loc_0703" formatted="false">Hides the ringer (vibrate / mute) and Do-not-disturb icons.</string>
+    <string name="loc_0704" formatted="false">Hides the whole right-hand icon group (Wi-Fi, signal, Bluetooth, alarm…); battery and clock stay. Applies within a minute.</string>
+    <string name="loc_0705" formatted="false">High</string>
+    <string name="loc_0706" formatted="false">Higher</string>
+    <string name="loc_0707" formatted="false">Higher (60 dp)</string>
+    <string name="loc_0708" formatted="false">Higher (80 dp)</string>
+    <string name="loc_0709" formatted="false">Highest the panel offers (165 Hz with the DTBO mod)</string>
+    <string name="loc_0710" formatted="false">Holding the power button launches the default assistant instead of the power menu (power menu stays on the long-press of volume-down + power). Reboot.</string>
+    <string name="loc_0711" formatted="false">Home folder columns</string>
+    <string name="loc_0712" formatted="false">Home folder rows</string>
+    <string name="loc_0713" formatted="false">Home grid columns</string>
+    <string name="loc_0714" formatted="false">Home grid rows</string>
+    <string name="loc_0715" formatted="false">Home screen</string>
+    <string name="loc_0716" formatted="false">Home screen and drawer follow the phone orientation.</string>
+    <string name="loc_0717" formatted="false">Home, drawer &amp; recents</string>
+    <string name="loc_0718" formatted="false">Hooks</string>
+    <string name="loc_0719" formatted="false">Horizontal bars above the big tiles</string>
+    <string name="loc_0720" formatted="false">Horizontal bars at the bottom of the panel</string>
+    <string name="loc_0721" formatted="false">Horizontal bars under the big tiles (One UI)</string>
+    <string name="loc_0722" formatted="false">Horizontal paged app drawer</string>
+    <string name="loc_0723" formatted="false">Horizontal paged drawer with fixed slots and page dots (stock page gap), search bar with ⋮ at the bottom under the dots (⋮ opens Sort / Edit / Hidden apps), custom layout with folders (One UI folder shape, full-screen One UI folder view), small labels. Restart the launcher afterwards.</string>
+    <string name="loc_0724" formatted="false">Hotspot</string>
+    <string name="loc_0725" formatted="false">Hour ring</string>
+    <string name="loc_0726" formatted="false">How Game Space games fill the screen. Full screen: the game draws at the phone\'s own shape, no bars, even when you picked a ratio in Game Space. iPad view and the other stretched views: the game draws a narrower picture (4:3 shows the most around you in games like PUBG) and the screen stretches it to the full width, so nothing is cut off and there are no bars, but everything looks wider. While a stretched game is in front the whole screen uses that shape (the Game Space sidebar and notifications too); it goes back the moment you leave the game, turn the screen off or the game closes, and never stays after a restart. Per-game choices below win over this one. Applies the next time the game opens (swipe it away from recents first); no reboot needed, only installing an RM Tweaks update needs one.</string>
+    <string name="loc_0727" formatted="false">How big the One UI clock is drawn on the AOD: the lock screen\'s size, or its own.</string>
+    <string name="loc_0728" formatted="false">How big the clock is drawn. Restart System UI.</string>
+    <string name="loc_0729" formatted="false">How dark the screen behind the power menu gets, from none to almost black. RedMagic\'s blur stays. Applies the next time the menu opens.</string>
+    <string name="loc_0730" formatted="false">How fast imported frames play; the RisingOS sets always stretch over the stock scan. &quot;Match the stock animation length&quot; does the same for your own frames.</string>
+    <string name="loc_0731" formatted="false">How fast the screen runs while frame interpolation is on. Stock runs Super at 120 Hz, so a Super game never shows more than 120 fps, and Ultra at the panel\'s top rate. Qualcomm\'s interpolation (gppservice) adds one generated frame after every game frame, so the screen shows twice the game\'s own frame rate, up to the rate picked here: a game at 60 fps shows 120, a game at 82 fps or more fills 165 Hz. &quot;Always the maximum&quot; keeps the screen at its top rate for Super and Ultra. &quot;Match the interpolation&quot; runs the screen only as fast as the frames: 120 Hz for Super (60 fps doubled) and 144 Hz for Ultra (60 fps made into 144 with the Enable 144 via Frame Interpolation module), and nothing raises it to 165 while interpolation is on. While interpolation is on, nothing else can drop the screen below the picked rate. The log shows an &quot;interpolation check&quot; line a few seconds after it turns on. If the screen runs faster than the frames the game and interpolation produce, motion can judder, so try it per game. Applies the next time interpolation turns on.</string>
+    <string name="loc_0732" formatted="false">How long the AOD takes to fade in when the screen goes off and out when it hides.</string>
+    <string name="loc_0733" formatted="false">How long the volume pop-up stays after the last key press or touch before it hides (stock: about 3 seconds). Works on the One UI 8 panel and on RedMagic\'s own bar. Applies the next time the pop-up opens.</string>
+    <string name="loc_0734" formatted="false">How many app icons the AOD shows before the &quot;more&quot; icon. Restart System UI.</string>
+    <string name="loc_0735" formatted="false">How many notification icons</string>
+    <string name="loc_0736" formatted="false">How many notification icons are shown before the overflow dot / count. &quot;As many as fit&quot; fills the free space.</string>
+    <string name="loc_0737" formatted="false">How many wide tiles sit above the brightness slider and how they are arranged. The remaining tiles move to the small grid; nothing is removed. Portrait only. Applies live; the compact shade height follows.</string>
+    <string name="loc_0738" formatted="false">How much taller than RedMagic\'s the panel is (default: 80 dp on the One UI panel, stock on RedMagic\'s). It never grows past the screen (in landscape it stays shorter). Works on the One UI 8 panel and on RedMagic\'s own bar. Applies the next time the pop-up opens.</string>
+    <string name="loc_0739" formatted="false">How often the lock screen readout is refreshed.</string>
+    <string name="loc_0740" formatted="false">How often the status bar readout is refreshed.</string>
+    <string name="loc_0741" formatted="false">How solid the folder tile colour is.</string>
+    <string name="loc_0742" formatted="false">How thick the bar is. Default: 40 dp on the One UI panel (the blurred panel around it is 4 dp wider and the ringer button follows), RedMagic\'s 20 dp on its own bar. Works on the One UI 8 panel and on RedMagic\'s own bar. Applies the next time the pop-up opens.</string>
+    <string name="loc_0743" formatted="false">Hue</string>
+    <string name="loc_0744" formatted="false">I use One UI Home (hide stock launcher &amp; recents)</string>
+    <string name="loc_0745" formatted="false">ISO date</string>
+    <string name="loc_0746" formatted="false">Icon and name above the cards</string>
+    <string name="loc_0747" formatted="false">Icon colour</string>
+    <string name="loc_0748" formatted="false">Icon export failed: </string>
+    <string name="loc_0749" formatted="false">Icon nudge left / right</string>
+    <string name="loc_0750" formatted="false">Icon nudge up / down</string>
+    <string name="loc_0751" formatted="false">Icon only</string>
+    <string name="loc_0752" formatted="false">Icon opacity</string>
+    <string name="loc_0753" formatted="false">Icon pack</string>
+    <string name="loc_0754" formatted="false">Icon pack authors</string>
+    <string name="loc_0755" formatted="false">Icon packs, Wi-Fi / signal artwork, colour, size, opacity and placement of the status bar icons</string>
+    <string name="loc_0756" formatted="false">Icon shipped with the animation set (icon.webp)</string>
+    <string name="loc_0757" formatted="false">Icon size</string>
+    <string name="loc_0758" formatted="false">Icon style</string>
+    <string name="loc_0759" formatted="false">Icon zip</string>
+    <string name="loc_0760" formatted="false">Iconify by Mahmud0808</string>
+    <string name="loc_0761" formatted="false">Icons</string>
+    <string name="loc_0762" formatted="false">Icons only (no labels)</string>
+    <string name="loc_0763" formatted="false">Icons per row in the opened folder.</string>
+    <string name="loc_0764" formatted="false">Idle symbol on the lock screen · &quot;Rising&quot; artwork is RisingOS UDFPS art (Apache 2.0) via nubia-ly</string>
+    <string name="loc_0765" formatted="false">Ignore apps\' fixed orientation</string>
+    <string name="loc_0766" formatted="false">Import custom charging frames…</string>
+    <string name="loc_0767" formatted="false">Import custom fingerprint frames…</string>
+    <string name="loc_0768" formatted="false">Import failed</string>
+    <string name="loc_0769" formatted="false">Import failed: </string>
+    <string name="loc_0770" formatted="false">Import your own boot animation…</string>
+    <string name="loc_0771" formatted="false">Imported</string>
+    <string name="loc_0772" formatted="false">Imported &quot;</string>
+    <string name="loc_0773" formatted="false">Imported (folder picked below)</string>
+    <string name="loc_0774" formatted="false">Imported layout</string>
+    <string name="loc_0775" formatted="false">Importing icons…</string>
+    <string name="loc_0776" formatted="false">Importing…</string>
+    <string name="loc_0777" formatted="false">Import…</string>
+    <string name="loc_0778" formatted="false">In Game Space</string>
+    <string name="loc_0779" formatted="false">In the Auto (smart) refresh-rate mode ZTE caps the high step at 120 Hz. With this on, Auto ramps between 60 Hz and the highest rate the panel offers (165 Hz with the DTBO mod) exactly like stock does between 60 and 120 — apps, scrolling and games get 165, idle still drops. Settings keeps working. Takes effect after a reboot or after changing the refresh-rate setting once.</string>
+    <string name="loc_0780" formatted="false">In the custom drawer layout icons keep their grid slot: moving an icon leaves a gap behind, empty slots are allowed anywhere, a page can hold a single app, and holding an icon at the right edge of the last page adds a new page. Off = icons are packed together (gaps close up). Reopen the drawer.</string>
+    <string name="loc_0781" formatted="false">Infinite home screen scrolling</string>
+    <string name="loc_0782" formatted="false">Insets every page of the paged drawer on both sides so neighbouring pages are not cut off at the screen edges while swiping (One UI style). Only with the horizontal paged drawer. Restart the launcher after changing.</string>
+    <string name="loc_0783" formatted="false">Inside the bottom of the bar (One UI\'s default), or under the bar (RedMagic\'s default). Inside needs a bar at least 24 dp thick. Either way, tapping it mutes. Works on the One UI 8 panel and on RedMagic\'s own bar. Applies the next time the pop-up opens.</string>
+    <string name="loc_0784" formatted="false">Inspiration for an organised customisation app</string>
+    <string name="loc_0785" formatted="false">Instant</string>
+    <string name="loc_0786" formatted="false">Inter (Rasmus Andersson) and Poppins (Indian Type Foundry)</string>
+    <string name="loc_0787" formatted="false">It arrives tomorrow</string>
+    <string name="loc_0788" formatted="false">Italic clock</string>
+    <string name="loc_0789" formatted="false">Its process kept running, so the changes are not showing yet. A soft reboot restarts it for sure (about 15 seconds).</string>
+    <string name="loc_0790" formatted="false">Just set it</string>
+    <string name="loc_0791" formatted="false">Keep notifications after unlocking</string>
+    <string name="loc_0792" formatted="false">Keep the AOD in super power saving</string>
+    <string name="loc_0793" formatted="false">Keeps RedMagic\'s large clock and the date at the top of the Control Center. Off = a small clock in the status-icon row, like One UI. Restart System UI.</string>
+    <string name="loc_0794" formatted="false">Key mapping: X-Gravity gamepad options</string>
+    <string name="loc_0795" formatted="false">Key mapping: shoulder-trigger continuous click</string>
+    <string name="loc_0796" formatted="false">LSPosed scope</string>
+    <string name="loc_0797" formatted="false">Label above the icon</string>
+    <string name="loc_0798" formatted="false">Label line limit</string>
+    <string name="loc_0799" formatted="false">Large (85 %)</string>
+    <string name="loc_0800" formatted="false">Large gap</string>
+    <string name="loc_0801" formatted="false">Large tile arrangement</string>
+    <string name="loc_0802" formatted="false">Large tile shape</string>
+    <string name="loc_0803" formatted="false">Last page wraps around to the first.</string>
+    <string name="loc_0804" formatted="false">Leaves the header buttons as RedMagic has them (gear and ⋮ menu) instead of One UI\'s Edit, Power and Settings. Restart System UI.</string>
+    <string name="loc_0805" formatted="false">Left 2 dp</string>
+    <string name="loc_0806" formatted="false">Left 4 dp</string>
+    <string name="loc_0807" formatted="false">Left 8 dp</string>
+    <string name="loc_0808" formatted="false">Left stacked</string>
+    <string name="loc_0809" formatted="false">Lets Super Resolution / superior picture quality be enabled while in Balance or Power-saving mode instead of demanding Rise mode.</string>
+    <string name="loc_0810" formatted="false">Lets Super Resolution stay on while Diablo (extreme) performance mode is active, and stops auto-disable.</string>
+    <string name="loc_0811" formatted="false">Lets any app open in a floating small window (WindowReply) from recents / Game Space, not just the whitelist. Reboot.</string>
+    <string name="loc_0812" formatted="false">Letter spacing</string>
+    <string name="loc_0813" formatted="false">Light (30 %)</string>
+    <string name="loc_0814" formatted="false">Light Play Mode</string>
+    <string name="loc_0815" formatted="false">Light Strip</string>
+    <string name="loc_0816" formatted="false">Lighter Game Assist at game start (experimental)</string>
+    <string name="loc_0817" formatted="false">Lights: fan light settings</string>
+    <string name="loc_0818" formatted="false">Lights: new light protocol</string>
+    <string name="loc_0819" formatted="false">Loading the icons…</string>
+    <string name="loc_0820" formatted="false">Lock screen</string>
+    <string name="loc_0821" formatted="false">Lock screen &amp; AOD</string>
+    <string name="loc_0822" formatted="false">Lock screen clock colour</string>
+    <string name="loc_0823" formatted="false">Lock screen clock opacity</string>
+    <string name="loc_0824" formatted="false">Lock screen clock size</string>
+    <string name="loc_0825" formatted="false">Lock screen date colour</string>
+    <string name="loc_0826" formatted="false">Lock screen date opacity</string>
+    <string name="loc_0827" formatted="false">Lock screen date size</string>
+    <string name="loc_0828" formatted="false">Lock screen readout</string>
+    <string name="loc_0829" formatted="false">Lock screen video</string>
+    <string name="loc_0830" formatted="false">Lock screen video set (%.1f s). Lock the phone to see it.</string>
+    <string name="loc_0831" formatted="false">Lock screen video…</string>
+    <string name="loc_0832" formatted="false">Logging is off. Turn on Record logs above, then do what you want to check.</string>
+    <string name="loc_0833" formatted="false">Logging off</string>
+    <string name="loc_0834" formatted="false">Logging on</string>
+    <string name="loc_0835" formatted="false">Long-press power opens assistant</string>
+    <string name="loc_0836" formatted="false">Look of the volume slider in the Control Center. &quot;One UI 8&quot; is the Samsung bar: grey rounded track, light rounded fill that starts as a circle around the speaker icon (the icon turns dark so it stays readable). &quot;One UI&quot; matches the older One UI brightness style.</string>
+    <string name="loc_0837" formatted="false">Looks (presets)</string>
+    <string name="loc_0838" formatted="false">Loop (uses more battery)</string>
+    <string name="loc_0839" formatted="false">Loop while the lock screen shows</string>
+    <string name="loc_0840" formatted="false">Low-battery cut-off</string>
+    <string name="loc_0841" formatted="false">Lower (60 dp)</string>
+    <string name="loc_0842" formatted="false">Lower (80 dp)</string>
+    <string name="loc_0843" formatted="false">Lunar date on AOD</string>
+    <string name="loc_0844" formatted="false">Luo Tianyi collab (if shipped)</string>
+    <string name="loc_0845" formatted="false">Luo Tianyi edition</string>
+    <string name="loc_0846" formatted="false">Macros and combos in any game</string>
+    <string name="loc_0847" formatted="false">Made and tested on the REDMAGIC 10S Pro (NX789J) with the China firmware, RedMagic OS 11.0.11 (Android 16). </string>
+    <string name="loc_0848" formatted="false">Magic</string>
+    <string name="loc_0849" formatted="false">Magic Voice: allow in phone calls</string>
+    <string name="loc_0850" formatted="false">Makes the AOD clock (with its date and battery) smaller or bigger.</string>
+    <string name="loc_0851" formatted="false">Makes the AOD notification icons smaller or bigger. Restart System UI.</string>
+    <string name="loc_0852" formatted="false">Makes the Theme Store believe the phone is the chosen collaboration edition so its preset theme, AOD and wallpapers can be applied.</string>
+    <string name="loc_0853" formatted="false">Makes the card backgrounds partly transparent (text and icons stay solid). Applies immediately.</string>
+    <string name="loc_0854" formatted="false">Makes the date line partly transparent.</string>
+    <string name="loc_0855" formatted="false">Makes the idle fingerprint symbol (stock or custom) partly see-through on the lock screen and the PIN screen. Applies the next time the icon shows.</string>
+    <string name="loc_0856" formatted="false">Makes the round tiles slightly smaller inside their cells so there is clear space between them (like One UI), and adds a little space between the rows. Labels keep their size. Applies the next time the panel opens; if it does not, Restart System UI.</string>
+    <string name="loc_0857" formatted="false">Makes the system status icons partly transparent. Applies within a minute.</string>
+    <string name="loc_0858" formatted="false">Makes the time partly transparent.</string>
+    <string name="loc_0859" formatted="false">Makes the whole status bar taller or shorter; apps and the lock screen follow. Keep it at 95 % or more if icons get cut. Restart System UI after changing.</string>
+    <string name="loc_0860" formatted="false">Mark all as seen</string>
+    <string name="loc_0861" formatted="false">Match the interpolation: Super 120 Hz, Ultra 144 Hz</string>
+    <string name="loc_0862" formatted="false">Match the stock animation length</string>
+    <string name="loc_0863" formatted="false">Maximum lines for small tile labels (longer names are cut with …). Portrait panel and Control Center.</string>
+    <string name="loc_0864" formatted="false">Maximum rows per page (landscape)</string>
+    <string name="loc_0865" formatted="false">Maximum rows per page (portrait)</string>
+    <string name="loc_0866" formatted="false">Maximum rows; fewer are shown when they do not fit</string>
+    <string name="loc_0867" formatted="false">Media output</string>
+    <string name="loc_0868" formatted="false">Medium (50 %)</string>
+    <string name="loc_0869" formatted="false">Medium (70 %)</string>
+    <string name="loc_0870" formatted="false">Medium gap</string>
+    <string name="loc_0871" formatted="false">Messages</string>
+    <string name="loc_0872" formatted="false">Mini icons inside drawer folders</string>
+    <string name="loc_0873" formatted="false">Mobile data</string>
+    <string name="loc_0874" formatted="false">Mobile signal style</string>
+    <string name="loc_0875" formatted="false">Modes</string>
+    <string name="loc_0876" formatted="false">Module active</string>
+    <string name="loc_0877" formatted="false">Module is active</string>
+    <string name="loc_0878" formatted="false">Module not active — enable the module in LSPosed and reboot</string>
+    <string name="loc_0879" formatted="false">Mon 03-21 12:34</string>
+    <string name="loc_0880" formatted="false">Mon 12:34</string>
+    <string name="loc_0881" formatted="false">Mon 12:34:56</string>
+    <string name="loc_0882" formatted="false">Month &amp; day</string>
+    <string name="loc_0883" formatted="false">Month/day/year</string>
+    <string name="loc_0884" formatted="false">More</string>
+    <string name="loc_0885" formatted="false">More (or a little less) space between the cards in the shade and on the lock screen. Restart System UI after changing.</string>
+    <string name="loc_0886" formatted="false">More apps</string>
+    <string name="loc_0887" formatted="false">Moves the AOD clock (with its date and battery) up or down the screen. The burn-in shift still moves it a little around the new spot.</string>
+    <string name="loc_0888" formatted="false">Moves the brightness slider above the large tiles or below the small-tile grid. Portrait panel only.</string>
+    <string name="loc_0889" formatted="false">Moves the clock and the battery further from the screen edges, or a little closer. Restart System UI after changing.</string>
+    <string name="loc_0890" formatted="false">Moves the date left or right: a few dp, or any distance up to 120 dp with a typed value.</string>
+    <string name="loc_0891" formatted="false">Moves the date up or down: a few dp, or any distance up to 120 dp with a typed value.</string>
+    <string name="loc_0892" formatted="false">Moves the idle fingerprint symbol sideways, for a custom icon that does not sit exactly over the sensor. Touch still unlocks at the real sensor. Applies the next time the icon shows.</string>
+    <string name="loc_0893" formatted="false">Moves the idle fingerprint symbol up or down, for a custom icon that does not sit exactly over the sensor. Touch still unlocks at the real sensor. Applies the next time the icon shows.</string>
+    <string name="loc_0894" formatted="false">Moves the network speed readout sideways in the status bar. Applies the next time the speed updates.</string>
+    <string name="loc_0895" formatted="false">Moves the network speed readout up or down in the status bar. Applies the next time the speed updates.</string>
+    <string name="loc_0896" formatted="false">Moves the power-menu buttons up or down the screen. Any value from 400 dp up to 400 dp down. Works with RedMagic\'s buttons and the One UI 8 buttons. Applies the next time the menu opens.</string>
+    <string name="loc_0897" formatted="false">Moves the time left or right: a few dp, or any distance up to 120 dp with a typed value.</string>
+    <string name="loc_0898" formatted="false">Moves the time up or down: a few dp, or any distance up to 120 dp with a typed value.</string>
+    <string name="loc_0899" formatted="false">Moves the volume pop-up away from its screen edge (stock: right at the edge, past the camera cut-out). Any value up to 160 dp. Works on the One UI 8 panel and on RedMagic\'s own bar. Applies the next time the pop-up opens.</string>
+    <string name="loc_0900" formatted="false">Moves the volume pop-up up or down the edge of the screen (RedMagic centres it). Any value from 400 dp up to 400 dp down. Works on the One UI 8 panel and on RedMagic\'s own bar. Applies the next time the pop-up opens.</string>
+    <string name="loc_0901" formatted="false">Much higher (120 dp)</string>
+    <string name="loc_0902" formatted="false">Much higher (160 dp)</string>
+    <string name="loc_0903" formatted="false">Much lower (120 dp)</string>
+    <string name="loc_0904" formatted="false">Much lower (160 dp)</string>
+    <string name="loc_0905" formatted="false">NEW badges</string>
+    <string name="loc_0906" formatted="false">NEW badges…</string>
+    <string name="loc_0907" formatted="false">NFC: no tap sound</string>
+    <string name="loc_0908" formatted="false">NFC: read tags with the screen off / locked</string>
+    <string name="loc_0909" formatted="false">Narrower cards (16 dp more margin)</string>
+    <string name="loc_0910" formatted="false">Narrower cards (4 dp more margin)</string>
+    <string name="loc_0911" formatted="false">Narrower cards (8 dp more margin)</string>
+    <string name="loc_0912" formatted="false">Narrower cards with more space at both sides, or wider cards that reach closer to the screen edges. Restart System UI after changing.</string>
+    <string name="loc_0913" formatted="false">Needs </string>
+    <string name="loc_0914" formatted="false">Needs a System UI restart to apply.</string>
+    <string name="loc_0915" formatted="false">Needs a reboot to apply.</string>
+    <string name="loc_0916" formatted="false">Needs “</string>
+    <string name="loc_0917" formatted="false">Network speed</string>
+    <string name="loc_0918" formatted="false">Network speed colour</string>
+    <string name="loc_0919" formatted="false">Network speed nudge left / right</string>
+    <string name="loc_0920" formatted="false">Network speed nudge up / down</string>
+    <string name="loc_0921" formatted="false">Network speed refreshes every second</string>
+    <string name="loc_0922" formatted="false">Network speed style</string>
+    <string name="loc_0923" formatted="false">Network speed text size</string>
+    <string name="loc_0924" formatted="false">Never turn off</string>
+    <string name="loc_0925" formatted="false">New setting.</string>
+    <string name="loc_0926" formatted="false">New: besides the presets it takes any colour (Custom colour…).</string>
+    <string name="loc_0927" formatted="false">New: besides the presets it takes any value (slider or typed).</string>
+    <string name="loc_0928" formatted="false">Next to the clock (left)</string>
+    <string name="loc_0929" formatted="false">No &quot;Use USB for&quot; dialog when a cable is connected. The USB notification still opens the picker when you tap it.</string>
+    <string name="loc_0930" formatted="false">No \'safe volume\' warning</string>
+    <string name="loc_0931" formatted="false">No 2-second &quot;scanning&quot; splash and no online ad/virus check before the install screen.</string>
+    <string name="loc_0932" formatted="false">No 3-window limit</string>
+    <string name="loc_0933" formatted="false">No 72-hour password re-prompt</string>
+    <string name="loc_0934" formatted="false">No app icons found in that zip. It needs an appfilter.xml with its images, or images named after apps (for example com.whatsapp.png).</string>
+    <string name="loc_0935" formatted="false">No app matches.</string>
+    <string name="loc_0936" formatted="false">No automatic heads-up pop-ups</string>
+    <string name="loc_0937" formatted="false">No game found. Add the game in Game Space, or tick &quot;All apps&quot;.</string>
+    <string name="loc_0938" formatted="false">No high-volume warning dialog</string>
+    <string name="loc_0939" formatted="false">No icon pack app is installed. Pick an icon zip (an icon pack\'s appfilter.xml with its images, images named after apps such as com.whatsapp.png, or a Xiaomi .mtz theme), or install a pack from the Play Store.</string>
+    <string name="loc_0940" formatted="false">No icon pack is installed. Install one from the Play Store (any pack that supports Nova, ADW or Apex), then come back here.</string>
+    <string name="loc_0941" formatted="false">No image frames found in that folder</string>
+    <string name="loc_0942" formatted="false">No lock screen video yet.</string>
+    <string name="loc_0943" formatted="false">No log entries yet. Open a hooked app (Game Space, Launcher…) and come back.</string>
+    <string name="loc_0944" formatted="false">No notification sound or vibration while the screen is on and unlocked; lights and the shade still work. Reboot.</string>
+    <string name="loc_0945" formatted="false">No persistent notification for apps drawing overlays. Reboot.</string>
+    <string name="loc_0946" formatted="false">No thermal throttling of refresh rate / effects</string>
+    <string name="loc_0947" formatted="false">No vibration on volume-key long press</string>
+    <string name="loc_0948" formatted="false">None</string>
+    <string name="loc_0949" formatted="false">None (hide the stock effect)</string>
+    <string name="loc_0950" formatted="false">None yet</string>
+    <string name="loc_0951" formatted="false">None: black bars, no stretch</string>
+    <string name="loc_0952" formatted="false">Not active</string>
+    <string name="loc_0953" formatted="false">Not active yet</string>
+    <string name="loc_0954" formatted="false">Not affiliated with nubia, ZTE or REDMAGIC. REDMAGIC is their trademark.</string>
+    <string name="loc_0955" formatted="false">Not boosted</string>
+    <string name="loc_0956" formatted="false">Nothing changes until you apply it.</string>
+    <string name="loc_0957" formatted="false">Nothing stretched: the reference for the views below</string>
+    <string name="loc_0958" formatted="false">Nothing to save</string>
+    <string name="loc_0959" formatted="false">Nothing to share</string>
+    <string name="loc_0960" formatted="false">Notification card corners</string>
+    <string name="loc_0961" formatted="false">Notification card finish</string>
+    <string name="loc_0962" formatted="false">Notification card looks and behaviour, status-bar notification icons, volume slider and power-menu styles</string>
+    <string name="loc_0963" formatted="false">Notification card opacity</string>
+    <string name="loc_0964" formatted="false">Notification card side margin</string>
+    <string name="loc_0965" formatted="false">Notification card tint</string>
+    <string name="loc_0966" formatted="false">Notification icon opacity</string>
+    <string name="loc_0967" formatted="false">Notification icon size</string>
+    <string name="loc_0968" formatted="false">Notification icons</string>
+    <string name="loc_0969" formatted="false">Notification icons in the status bar</string>
+    <string name="loc_0970" formatted="false">Notification icons on AOD</string>
+    <string name="loc_0971" formatted="false">Notifications</string>
+    <string name="loc_0972" formatted="false">Notifications and the status bar show the small icon the app designed instead of the app\'s launcher icon.</string>
+    <string name="loc_0973" formatted="false">Notifications no longer drop down as a floating banner over what you are doing; they go straight to the shade. Banners you pinned yourself (and full-screen alarms / calls) still show.</string>
+    <string name="loc_0974" formatted="false">Notifications you already saw on the lock screen keep showing there until you dismiss them, instead of disappearing after the first unlock.</string>
+    <string name="loc_0975" formatted="false">Notifications, volume &amp; power menu</string>
+    <string name="loc_0976" formatted="false">Nudge sideways</string>
+    <string name="loc_0977" formatted="false">Nudge system icons sideways</string>
+    <string name="loc_0978" formatted="false">Nudge system icons up / down</string>
+    <string name="loc_0979" formatted="false">Nudge up / down</string>
+    <string name="loc_0980" formatted="false">Numeric date</string>
+    <string name="loc_0981" formatted="false">Ocean gradient</string>
+    <string name="loc_0982" formatted="false">Off</string>
+    <string name="loc_0983" formatted="false">Off (ZTE auto / Settings)</string>
+    <string name="loc_0984" formatted="false">Off (stays still)</string>
+    <string name="loc_0985" formatted="false">Off (stock)</string>
+    <string name="loc_0986" formatted="false">Off: nothing is recorded (errors still go to LSPosed\'s log)</string>
+    <string name="loc_0987" formatted="false">Off: the clip plays muted. On: its sound plays each time it starts. Applies the next time the screen turns on.</string>
+    <string name="loc_0988" formatted="false">On</string>
+    <string name="loc_0989" formatted="false">On: the tweaks write what they do here</string>
+    <string name="loc_0990" formatted="false">One UI (upper third)</string>
+    <string name="loc_0991" formatted="false">One UI 8 = Samsung\'s look: the app icon centred over each card, no name or buttons (tap the icon for the menu), rounder and slightly smaller cards, a &quot;Close all&quot; pill at the bottom. </string>
+    <string name="loc_0992" formatted="false">One UI 8 app drawer</string>
+    <string name="loc_0993" formatted="false">One UI 8 layout</string>
+    <string name="loc_0994" formatted="false">One UI 8 layout: hide the media card</string>
+    <string name="loc_0995" formatted="false">One UI 8 layout: hide the shortcut pills</string>
+    <string name="loc_0996" formatted="false">One UI 8 layout: keep the big clock and date</string>
+    <string name="loc_0997" formatted="false">One UI 8 layout: stock header buttons</string>
+    <string name="loc_0998" formatted="false">One UI 8 look</string>
+    <string name="loc_0999" formatted="false">One UI 8 look and tweaks for REDMAGIC phones (NX789J, RedMagic OS 11): status bar, Control Center, lock screen, launcher and recent apps, Game Space, charging and fingerprint animations.</string>
+    <string name="loc_1000" formatted="false">One UI 8 look, stock look and your saved layouts</string>
+    <string name="loc_1001" formatted="false">One UI 8 power menu</string>
+    <string name="loc_1002" formatted="false">One UI 8 size</string>
+    <string name="loc_1003" formatted="false">One UI 8 size (88 dp)</string>
+    <string name="loc_1004" formatted="false">One UI 8 volume panel</string>
+    <string name="loc_1005" formatted="false">One UI 8 · stacked</string>
+    <string name="loc_1006" formatted="false">One UI 8\'s stacked clock, or one of the ClockFace-style faces: text, words, LCD, dot matrix, rings and analog dials. Restart System UI.</string>
+    <string name="loc_1007" formatted="false">One UI AOD clock face</string>
+    <string name="loc_1008" formatted="false">One UI AOD clock size</string>
+    <string name="loc_1009" formatted="false">One UI clock</string>
+    <string name="loc_1010" formatted="false">One UI clock face</string>
+    <string name="loc_1011" formatted="false">One UI clock on the AOD</string>
+    <string name="loc_1012" formatted="false">One UI clock position</string>
+    <string name="loc_1013" formatted="false">One UI clock size</string>
+    <string name="loc_1014" formatted="false">One UI clock, widgets and always-on display</string>
+    <string name="loc_1015" formatted="false">One UI pill</string>
+    <string name="loc_1016" formatted="false">One UI shortcut buttons</string>
+    <string name="loc_1017" formatted="false">One UI widget tiles</string>
+    <string name="loc_1018" formatted="false">One UI\'s red, green and grey, your wallpaper colour, RedMagic red, all grey, see-through glass, or white with dark icons. Applies the next time the menu opens.</string>
+    <string name="loc_1019" formatted="false">One row</string>
+    <string name="loc_1020" formatted="false">One tap sets a whole group of tweaks across Quick Settings, status bar, notifications and battery</string>
+    <string name="loc_1021" formatted="false">Only icons on the home screen, no app names. Restart the launcher.</string>
+    <string name="loc_1022" formatted="false">Only the first time after each unlock</string>
+    <string name="loc_1023" formatted="false">Only used by the code-drawn icon styles (Rings, Scan frame, Hexagon, Diamond, Dot).</string>
+    <string name="loc_1024" formatted="false">Only used with the paged drawer; Auto fits as many rows as the screen allows. Restart the launcher after changing.</string>
+    <string name="loc_1025" formatted="false">Opacity</string>
+    <string name="loc_1026" formatted="false">Open</string>
+    <string name="loc_1027" formatted="false">Open LSPosed › Modules › </string>
+    <string name="loc_1028" formatted="false">Open-source licences</string>
+    <string name="loc_1029" formatted="false">Opened folder background</string>
+    <string name="loc_1030" formatted="false">Opened folder columns</string>
+    <string name="loc_1031" formatted="false">Opened folder corners</string>
+    <string name="loc_1032" formatted="false">Opened folder style</string>
+    <string name="loc_1033" formatted="false">Orange</string>
+    <string name="loc_1034" formatted="false">Original notification icons</string>
+    <string name="loc_1035" formatted="false">Outline, bevel, thin-line or One UI look for the brightness slider in Quick Settings and the Control Center. &quot;One UI&quot; paints the thick track in Samsung colours with a small sun inside its start; &quot;One UI 8&quot; also rounds the fill and keeps it at least a circle around the icon, like Samsung\'s quick panel. Pair either with &quot;Hide the sun icons next to the brightness slider&quot; for the full One UI look.</string>
+    <string name="loc_1036" formatted="false">Outline, gradient, neumorphic or layered look for RedMagic\'s own sliders, while none of the bar options above is changed. Applies the next time the pop-up opens.</string>
+    <string name="loc_1037" formatted="false">Overrides ZTE\'s smart refresh-rate engine: every refresh-rate decision while the screen is on (per-app lists, scrolling, idle fallback, brightness, Game Space votes) is replaced by this rate, like the OnePlus Force165 tool but system-wide. Screen-off / AOD rates are left alone. Applies within a second; no reboot.</string>
+    <string name="loc_1038" formatted="false">Overrides the screen-off timeout with \'never\' (~24 days) regardless of Settings. Reboot.</string>
+    <string name="loc_1039" formatted="false">Package installer</string>
+    <string name="loc_1040" formatted="false">Packs of other RedMagic models usually have no files on this phone and are then skipped automatically.</string>
+    <string name="loc_1041" formatted="false">Page dots in the app drawer</string>
+    <string name="loc_1042" formatted="false">Panel height</string>
+    <string name="loc_1043" formatted="false">Panel position</string>
+    <string name="loc_1044" formatted="false">Panel side</string>
+    <string name="loc_1045" formatted="false">Panel width</string>
+    <string name="loc_1046" formatted="false">Pauses every tweak, keeps your settings</string>
+    <string name="loc_1047" formatted="false">Percent inside the icon</string>
+    <string name="loc_1048" formatted="false">Percent next to the icon</string>
+    <string name="loc_1049" formatted="false">Percent only (no icon)</string>
+    <string name="loc_1050" formatted="false">Personal Hotspot</string>
+    <string name="loc_1051" formatted="false">Phantom-process limit off</string>
+    <string name="loc_1052" formatted="false">Phone (left) and camera (right) in round translucent buttons in the bottom corners, the RedMagic slide tip hidden. Swipe them from the corner as before. Restart System UI.</string>
+    <string name="loc_1053" formatted="false">Phone Manager (heartyservice) never shows advertising: the advertising_control check and the app-lock ad switch always read as off. Restart Phone Manager.</string>
+    <string name="loc_1054" formatted="false">Phone Manager reports landscape support (ro.build.supportLandscape) so its pages rotate. Restart Phone Manager.</string>
+    <string name="loc_1055" formatted="false">Phone Manager: allow landscape</string>
+    <string name="loc_1056" formatted="false">Phone Manager: no ads</string>
+    <string name="loc_1057" formatted="false">Photo transfer (PTP)</string>
+    <string name="loc_1058" formatted="false">Pick a .zip</string>
+    <string name="loc_1059" formatted="false">Pick a bootanimation.zip (desc.txt + part0/, part1/… frames, stored uncompressed). Then choose &quot;Your own&quot; above.</string>
+    <string name="loc_1060" formatted="false">Pick a file</string>
+    <string name="loc_1061" formatted="false">Pick a folder</string>
+    <string name="loc_1062" formatted="false">Pick a folder of PNG/WEBP/JPG frames (sorted by file name). They are copied into </string>
+    <string name="loc_1063" formatted="false">Pick a folder of PNG/WEBP/JPG frames (sorted by file name, square with a transparent background recommended, up to 400 frames; the first 120 are used). A file named icon.png / icon.webp in the same folder becomes the idle icon for the &quot;Icon shipped with the animation set&quot; style.</string>
+    <string name="loc_1064" formatted="false">Pick a short video (up to 60 s, 100 MB) to play behind the AOD clock when the screen goes off: any clip of your own, or the China firmware\'s AOD animations (copy them from aodfiles to the phone first). It plays muted.</string>
+    <string name="loc_1065" formatted="false">Pick a starting look</string>
+    <string name="loc_1066" formatted="false">Pick a video</string>
+    <string name="loc_1067" formatted="false">Pick a video (or send one here from a gallery with Set as / Share › Lock screen video) and choose up to 20 seconds of it. Like Samsung\'s lock screen video: it plays when the screen turns on while the phone is locked; the home screen keeps its wallpaper.</string>
+    <string name="loc_1068" formatted="false">Pick a video and choose up to 20 seconds of it. It plays when the screen turns on while the phone is locked, </string>
+    <string name="loc_1069" formatted="false">Pick a view for single games (for example iPad view only for PUBG). Games without their own choice use the Game view above. Each choice shows a picture of how the game will look. Applies the next time the game opens, no reboot needed.</string>
+    <string name="loc_1070" formatted="false">Pick another</string>
+    <string name="loc_1071" formatted="false">Pick another video</string>
+    <string name="loc_1072" formatted="false">Pick the games that get the extra boost (for example only PUBG). With none picked, every Game Space game gets it. Applies the next time the game starts, no reboot needed.</string>
+    <string name="loc_1073" formatted="false">Picking one stages it right away with root; it plays from the next boot. A small helper module (</string>
+    <string name="loc_1074" formatted="false">Pink</string>
+    <string name="loc_1075" formatted="false">Platform and UI library, Apache License 2.0</string>
+    <string name="loc_1076" formatted="false">Play charging animation on every screen-on</string>
+    <string name="loc_1077" formatted="false">Play music</string>
+    <string name="loc_1078" formatted="false">Play once and fade back to the normal AOD (least battery, no burn-in), keep the last frame on screen (a still full-screen picture: mind OLED burn-in), or loop it while the AOD shows (keeps the phone awake: uses clearly more battery).</string>
+    <string name="loc_1079" formatted="false">Play once, then the normal AOD</string>
+    <string name="loc_1080" formatted="false">Play the AOD video</string>
+    <string name="loc_1081" formatted="false">Play the lock screen video</string>
+    <string name="loc_1082" formatted="false">Play the video\'s sound</string>
+    <string name="loc_1083" formatted="false">Power</string>
+    <string name="loc_1084" formatted="false">Power menu</string>
+    <string name="loc_1085" formatted="false">Power menu background dim</string>
+    <string name="loc_1086" formatted="false">Power menu button finish</string>
+    <string name="loc_1087" formatted="false">Power menu layout</string>
+    <string name="loc_1088" formatted="false">Power menu position</string>
+    <string name="loc_1089" formatted="false">Power off</string>
+    <string name="loc_1090" formatted="false">Power-saver</string>
+    <string name="loc_1091" formatted="false">Preparing the boot animation…</string>
+    <string name="loc_1092" formatted="false">Preview</string>
+    <string name="loc_1093" formatted="false">Preview, tap to scroll up</string>
+    <string name="loc_1094" formatted="false">Privacy and system</string>
+    <string name="loc_1095" formatted="false">Purple</string>
+    <string name="loc_1096" formatted="false">Quick (0.3 s)</string>
+    <string name="loc_1097" formatted="false">Quick Settings</string>
+    <string name="loc_1098" formatted="false">Quick Settings, status bar, clock, icon, notification, volume and power menu backends; fingerprint and charging catalogue; boot animation set. Used with permission</string>
+    <string name="loc_1099" formatted="false">Quick panel</string>
+    <string name="loc_1100" formatted="false">Real PUBG screenshot, shown the way the screen stretches it</string>
+    <string name="loc_1101" formatted="false">Reboot</string>
+    <string name="loc_1102" formatted="false">Reboot needed</string>
+    <string name="loc_1103" formatted="false">Reboot now</string>
+    <string name="loc_1104" formatted="false">Reboot now?</string>
+    <string name="loc_1105" formatted="false">Reboot once</string>
+    <string name="loc_1106" formatted="false">Recent apps</string>
+    <string name="loc_1107" formatted="false">Recent apps style</string>
+    <string name="loc_1108" formatted="false">Recent apps styles, paged drawer, folders and grid</string>
+    <string name="loc_1109" formatted="false">Recent colour </string>
+    <string name="loc_1110" formatted="false">Record Red Magic Moments anywhere</string>
+    <string name="loc_1111" formatted="false">Record logs</string>
+    <string name="loc_1112" formatted="false">Record screen</string>
+    <string name="loc_1113" formatted="false">Red</string>
+    <string name="loc_1114" formatted="false">RedMagic 10 / 10S Pro packs only</string>
+    <string name="loc_1115" formatted="false">RedMagic CN · blue ring</string>
+    <string name="loc_1116" formatted="false">RedMagic CN · blue ring fast charge</string>
+    <string name="loc_1117" formatted="false">RedMagic Helper by 酷安@卒迹</string>
+    <string name="loc_1118" formatted="false">RedMagic Time in Diablo mode</string>
+    <string name="loc_1119" formatted="false">RedMagic gradient</string>
+    <string name="loc_1120" formatted="false">RedMagic red</string>
+    <string name="loc_1121" formatted="false">RedMagic wired</string>
+    <string name="loc_1122" formatted="false">RedMagic wireless</string>
+    <string name="loc_1123" formatted="false">Redraws the system status icons and the Quick Settings tile icons (Wi-Fi, signal, Bluetooth, flashlight, rotation, ringer, location…) with a coordinated icon set. &quot;One UI 8&quot; is a rounded, filled set made for </string>
+    <string name="loc_1124" formatted="false">Refresh rate</string>
+    <string name="loc_1125" formatted="false">Refresh rate during frame interpolation</string>
+    <string name="loc_1126" formatted="false">Refresh rate, screen timeout and small windows</string>
+    <string name="loc_1127" formatted="false">Remember Active Mode per game</string>
+    <string name="loc_1128" formatted="false">Remove</string>
+    <string name="loc_1129" formatted="false">Remove the icon zip</string>
+    <string name="loc_1130" formatted="false">Remove the lock screen video?</string>
+    <string name="loc_1131" formatted="false">Remove the video</string>
+    <string name="loc_1132" formatted="false">Removes the &quot;Play music / Media output&quot; card. RedMagic\'s own media player (⋮ → show media player) then stays at the top. Restart System UI.</string>
+    <string name="loc_1133" formatted="false">Removes the &quot;swipe down to exit&quot; tutorial panel shown in the empty area of one-handed mode.</string>
+    <string name="loc_1134" formatted="false">Removes the &quot;swipe up to unlock&quot; style hint under the lock screen clock.</string>
+    <string name="loc_1135" formatted="false">Removes the Device Center / Screen cast / Modes / Share pills at the bottom. Restart System UI.</string>
+    <string name="loc_1136" formatted="false">Removes the Settings gear from the Control Center header.</string>
+    <string name="loc_1137" formatted="false">Removes the abnormal-state abort so recording works in any mode.</string>
+    <string name="loc_1138" formatted="false">Removes the battery widget shown under the lock screen clock. Lock and unlock once after changing.</string>
+    <string name="loc_1139" formatted="false">Removes the cap on how many small windows can be open at once and its warning toast. Reboot.</string>
+    <string name="loc_1140" formatted="false">Removes the clock from the top status bar (the pull-down header clock stays). Applies within a minute.</string>
+    <string name="loc_1141" formatted="false">Removes the date line under the clock in the Control Center header.</string>
+    <string name="loc_1142" formatted="false">Removes the dialer / contacts / in-call UI from Magic Voice\'s block list so the global voice changer also applies during calls. Restart Magic Voice.</string>
+    <string name="loc_1143" formatted="false">Removes the haptic tick when a volume key is held down.</string>
+    <string name="loc_1144" formatted="false">Removes the macro / one-key combo blacklist.</string>
+    <string name="loc_1145" formatted="false">Removes the memory-based limit on how many apps can be cloned (showLimitedApps). Restart App cloner.</string>
+    <string name="loc_1146" formatted="false">Removes the multi-user avatar from the Control Center header.</string>
+    <string name="loc_1147" formatted="false">Removes the next-alarm widget shown under the lock screen clock. Lock and unlock once after changing.</string>
+    <string name="loc_1148" formatted="false">Removes the official-store recommendation when installing from a browser or file manager.</string>
+    <string name="loc_1149" formatted="false">Removes the power-menu button from the Control Center header.</string>
+    <string name="loc_1150" formatted="false">Removes the search bar (and the ⋮ button in it) at the top of the app drawer; the apps move up into its space. Restart the launcher.</string>
+    <string name="loc_1151" formatted="false">Removes the search button from the Control Center / notification header.</string>
+    <string name="loc_1152" formatted="false">Removes the small and large sun icons at both ends of the slider; auto-brightness stays.</string>
+    <string name="loc_1153" formatted="false">Removes the tile-edit (pencil / menu) button from the Control Center header.</string>
+    <string name="loc_1154" formatted="false">Removes the weather widget shown under the lock screen clock (all three layouts). Lock and unlock once after changing.</string>
+    <string name="loc_1155" formatted="false">Rename</string>
+    <string name="loc_1156" formatted="false">Rename failed: </string>
+    <string name="loc_1157" formatted="false">Rename layout</string>
+    <string name="loc_1158" formatted="false">Renders </string>
+    <string name="loc_1159" formatted="false">Replaces the fingerprint symbol shown on the lock screen (and the PIN screen) with the style chosen below. Enrollment, in-app fingerprint prompts and the Always-on display keep the stock symbol. Lock and unlock once after changing.</string>
+    <string name="loc_1160" formatted="false">Replaces the picture of the stock effect while your finger rests on the sensor with the set chosen below. Position and scan duration follow the phone\'s own animation, so keep any stock animation style selected in Settings (not &quot;none&quot;). Applies on the next press.</string>
+    <string name="loc_1161" formatted="false">Replaces the small overflow dot in the status bar with &quot;+N&quot;, the number of notification icons that did not fit.</string>
+    <string name="loc_1162" formatted="false">Report a problem</string>
+    <string name="loc_1163" formatted="false">Reports the screen as on-and-unlocked to the NFC stack so tag reading and card emulation keep working while locked or off (MSG_APPLY_SCREEN_STATE rewrite). Toggle NFC off/on.</string>
+    <string name="loc_1164" formatted="false">Reset</string>
+    <string name="loc_1165" formatted="false">Reset </string>
+    <string name="loc_1166" formatted="false">Reset all settings?</string>
+    <string name="loc_1167" formatted="false">Reset all settings…</string>
+    <string name="loc_1168" formatted="false">Reset failed: </string>
+    <string name="loc_1169" formatted="false">Reset this page to stock…</string>
+    <string name="loc_1170" formatted="false">Reset to stock</string>
+    <string name="loc_1171" formatted="false">Reset · saved &quot;</string>
+    <string name="loc_1172" formatted="false">Resets every launcher setting the One UI drawer preset touched. Restart the launcher.</string>
+    <string name="loc_1173" formatted="false">Resets every setting the One UI preset touched to stock. Other tweaks are left alone. Restart System UI.</string>
+    <string name="loc_1174" formatted="false">Restart</string>
+    <string name="loc_1175" formatted="false">Restart System UI</string>
+    <string name="loc_1176" formatted="false">Restart System UI after changing.</string>
+    <string name="loc_1177" formatted="false">Restart System UI?</string>
+    <string name="loc_1178" formatted="false">Restart all tweaked apps</string>
+    <string name="loc_1179" formatted="false">Restart all tweaked apps?</string>
+    <string name="loc_1180" formatted="false">Restarting the launcher with </string>
+    <string name="loc_1181" formatted="false">Restarting…</string>
+    <string name="loc_1182" formatted="false">Restarts Android without restarting the phone (about 15 seconds). Enough for framework tweaks.</string>
+    <string name="loc_1183" formatted="false">Restores the two longest screen-timeout choices that ZTE removes (30 minutes and never) and stops Settings from resetting a long timeout back to 1 minute. Reopen the timeout page after changing.</string>
+    <string name="loc_1184" formatted="false">Retro LCD</string>
+    <string name="loc_1185" formatted="false">Right 2 dp</string>
+    <string name="loc_1186" formatted="false">Right 4 dp</string>
+    <string name="loc_1187" formatted="false">Right 8 dp</string>
+    <string name="loc_1188" formatted="false">Ring</string>
+    <string name="loc_1189" formatted="false">Rings</string>
+    <string name="loc_1190" formatted="false">Rising · Default</string>
+    <string name="loc_1191" formatted="false">Rising · Default 1</string>
+    <string name="loc_1192" formatted="false">Rising · Default 2</string>
+    <string name="loc_1193" formatted="false">Rising · Default 3</string>
+    <string name="loc_1194" formatted="false">Rising · Default 4</string>
+    <string name="loc_1195" formatted="false">Rising · Default 5</string>
+    <string name="loc_1196" formatted="false">Rising · Transparent</string>
+    <string name="loc_1197" formatted="false">Rising, Cyberpunk, Valorant, Google and Google Monet (from nubia-ly / RisingOS), the stock one, or your own archive. </string>
+    <string name="loc_1198" formatted="false">RisingOS effects (MIUI, OnePlus, PureView, ROG…) ported from nubia-ly, two </string>
+    <string name="loc_1199" formatted="false">RisingOS icons and scan effects from nubia-ly, your own frames, hide the icon</string>
+    <string name="loc_1200" formatted="false">Root command failed: </string>
+    <string name="loc_1201" formatted="false">Round</string>
+    <string name="loc_1202" formatted="false">Round tiles of the Control Center, 5 per row</string>
+    <string name="loc_1203" formatted="false">Rounded translucent tiles under the One UI clock: battery ring with the level, today\'s date and the next alarm (&quot;Off&quot; when none) — in place of RedMagic\'s lock screen widgets. Needs the One UI clock. Restart System UI.</string>
+    <string name="loc_1204" formatted="false">Rounds the card background corners more than stock (26 dp matches One UI 7/8). Applies immediately.</string>
+    <string name="loc_1205" formatted="false">Rows of small tiles per page. Extra rows only appear when they fit the screen; the expansion animation is extended to match. Applies the next time the panel opens.</string>
+    <string name="loc_1206" formatted="false">Rows per drawer page</string>
+    <string name="loc_1207" formatted="false">Rows per page in the opened folders of the home screen. Restart the launcher.</string>
+    <string name="loc_1208" formatted="false">Rows per page when the phone is held sideways.</string>
+    <string name="loc_1209" formatted="false">Safe mode</string>
+    <string name="loc_1210" formatted="false">Safe mode is on</string>
+    <string name="loc_1211" formatted="false">Safe mode is on: every tweak is paused. Your settings are kept and come back when you turn it off.</string>
+    <string name="loc_1212" formatted="false">Safe mode off: restarting the tweaked apps…</string>
+    <string name="loc_1213" formatted="false">Safe mode on: restarting the tweaked apps…</string>
+    <string name="loc_1214" formatted="false">Same as Game view</string>
+    <string name="loc_1215" formatted="false">Same as the clock</string>
+    <string name="loc_1216" formatted="false">Same as the lock screen</string>
+    <string name="loc_1217" formatted="false">Same top-to-bottom</string>
+    <string name="loc_1218" formatted="false">Same view as Full screen</string>
+    <string name="loc_1219" formatted="false">Samsung-style buttons in the power menu: Power off is a solid red circle, Restart a green one and the other buttons grey, all a little bigger (72 dp), with bold white names under them. Size, shape, colours and labels can be changed below. RedMagic\'s blurred background and tap-twice confirmation stay. Overrides the button finish. Applies the next time the menu opens.</string>
+    <string name="loc_1220" formatted="false">Save</string>
+    <string name="loc_1221" formatted="false">Save .txt to Download</string>
+    <string name="loc_1222" formatted="false">Save current</string>
+    <string name="loc_1223" formatted="false">Save current layout</string>
+    <string name="loc_1224" formatted="false">Save current…</string>
+    <string name="loc_1225" formatted="false">Save everything you have set up as a named layout, switch between layouts, export or import them as files.</string>
+    <string name="loc_1226" formatted="false">Save everything you\'ve set up (Control Center, status bar, launcher, looks…) as a named layout, then switch between layouts or go back to one any time. Layouts can also be exported to a file to keep or share.</string>
+    <string name="loc_1227" formatted="false">Save failed: </string>
+    <string name="loc_1228" formatted="false">Save your setup as a layout, export or import it</string>
+    <string name="loc_1229" formatted="false">Saved </string>
+    <string name="loc_1230" formatted="false">Saved &quot;</string>
+    <string name="loc_1231" formatted="false">Saved Download/</string>
+    <string name="loc_1232" formatted="false">Saved layouts</string>
+    <string name="loc_1233" formatted="false">Saved layouts…</string>
+    <string name="loc_1234" formatted="false">Scales the date line around its centre.</string>
+    <string name="loc_1235" formatted="false">Scales the effect inside the stock animation area around the sensor.</string>
+    <string name="loc_1236" formatted="false">Scales the group of system status icons on the right (not the battery or clock). Applies within a minute.</string>
+    <string name="loc_1237" formatted="false">Scales the idle icon relative to the stock size.</string>
+    <string name="loc_1238" formatted="false">Scales the notification icons on the left of the status bar.</string>
+    <string name="loc_1239" formatted="false">Scales the time of the lock screen clock around its centre. Lock and unlock once after changing.</string>
+    <string name="loc_1240" formatted="false">Scan</string>
+    <string name="loc_1241" formatted="false">Scan frame</string>
+    <string name="loc_1242" formatted="false">Schematic of the Control Center page</string>
+    <string name="loc_1243" formatted="false">Schematic of the pull-down panel</string>
+    <string name="loc_1244" formatted="false">Schematic of the top of the Control Center page</string>
+    <string name="loc_1245" formatted="false">Scope list copied</string>
+    <string name="loc_1246" formatted="false">Scope: tick every app listed in LSPosed, then restart the apps (or reboot).</string>
+    <string name="loc_1247" formatted="false">Screen</string>
+    <string name="loc_1248" formatted="false">Screen cast</string>
+    <string name="loc_1249" formatted="false">Screen cast: high FPS PC mirror</string>
+    <string name="loc_1250" formatted="false">Screen cast: show every projection option</string>
+    <string name="loc_1251" formatted="false">Screen casting</string>
+    <string name="loc_1252" formatted="false">Screen never turns off</string>
+    <string name="loc_1253" formatted="false">Screen timeout 30 minutes / never</string>
+    <string name="loc_1254" formatted="false">Screenshot</string>
+    <string name="loc_1255" formatted="false">Screenshots in protected apps</string>
+    <string name="loc_1256" formatted="false">Search</string>
+    <string name="loc_1257" formatted="false">Search button</string>
+    <string name="loc_1258" formatted="false">Search button in Quick Settings</string>
+    <string name="loc_1259" formatted="false">Search every setting</string>
+    <string name="loc_1260" formatted="false">Seconds in the status bar clock</string>
+    <string name="loc_1261" formatted="false">Seconds on the Always-on display</string>
+    <string name="loc_1262" formatted="false">See you at 8!</string>
+    <string name="loc_1263" formatted="false">Selected</string>
+    <string name="loc_1264" formatted="false">Settings</string>
+    <string name="loc_1265" formatted="false">Settings app</string>
+    <string name="loc_1266" formatted="false">Settings, gestures, connections and app extras</string>
+    <string name="loc_1267" formatted="false">Setup guide</string>
+    <string name="loc_1268" formatted="false">Shape of the app icons (circle, squircle, rounded square, square, teardrop, One UI, diamond). Works on apps with adaptive icons; a theme or icon pack with fixed icons keeps its own shape. Restart the launcher.</string>
+    <string name="loc_1269" formatted="false">Shape of the folder tiles in the paged drawer: rounded square, circle, squircle, square, leaf or One UI (rounded square with rounded mini icons). Only our drawer folders (custom drawer layout). Reopen the drawer.</string>
+    <string name="loc_1270" formatted="false">Share</string>
+    <string name="loc_1271" formatted="false">Share </string>
+    <string name="loc_1272" formatted="false">Share as .txt file</string>
+    <string name="loc_1273" formatted="false">Sharp</string>
+    <string name="loc_1274" formatted="false">Shifts the clock left or right.</string>
+    <string name="loc_1275" formatted="false">Shifts the clock up or down.</string>
+    <string name="loc_1276" formatted="false">Shortens template-scan, click and cooldown delays of Game Lab AI triggers. A typed value is how many times faster (1 = stock).</string>
+    <string name="loc_1277" formatted="false">Shoulder keys, plugins and the in-game panel work in any app, not just whitelisted games. Restart Game Assist after changing.</string>
+    <string name="loc_1278" formatted="false">Shoulder-trigger key mapping is never disabled per game.</string>
+    <string name="loc_1279" formatted="false">Show advanced settings</string>
+    <string name="loc_1280" formatted="false">Show all collaboration packs</string>
+    <string name="loc_1281" formatted="false">Show clipboard overlay</string>
+    <string name="loc_1282" formatted="false">Show hidden developer options</string>
+    <string name="loc_1283" formatted="false">Show it in Quick Settings</string>
+    <string name="loc_1284" formatted="false">Show labels in dock</string>
+    <string name="loc_1285" formatted="false">Show preferred network type</string>
+    <string name="loc_1286" formatted="false">Show the folder name under the tile in the app-label colour, in white or black, or hide it.</string>
+    <string name="loc_1287" formatted="false">Show the hidden-notification count</string>
+    <string name="loc_1288" formatted="false">Show the volume level</string>
+    <string name="loc_1289" formatted="false">Show the whole video (the bars are black like the AOD, so they don\'t show), or fill the screen and crop what doesn\'t fit.</string>
+    <string name="loc_1290" formatted="false">Shown at 9:18 · notifications go below the clock</string>
+    <string name="loc_1291" formatted="false">Shows live battery temperature, charge / discharge current and power as text in the status bar (read from the kernel).</string>
+    <string name="loc_1292" formatted="false">Shows no idle fingerprint symbol at all on the lock screen and PIN screen; touching the sensor position still unlocks. Overrides the custom icon. Lock and unlock once after changing.</string>
+    <string name="loc_1293" formatted="false">Shows only the icons inside the opened folder.</string>
+    <string name="loc_1294" formatted="false">Shows or hides the Chinese lunar date on the styles that have one.</string>
+    <string name="loc_1295" formatted="false">Shows or hides the battery line on every AOD style, also on styles that have no switch for it.</string>
+    <string name="loc_1296" formatted="false">Shows or hides the icons of waiting notifications on every AOD style.</string>
+    <string name="loc_1297" formatted="false">Shows small page-indicator dots under the paged drawer, the current page as the long bright one (One UI style). Tap the dots strip to show the Edit button. Only with the horizontal paged drawer; works with or without the custom layout. Reopen the drawer.</string>
+    <string name="loc_1298" formatted="false">Shows the &quot;remind when charging for a long time&quot; switch (ZTE_FEATURE_SHOW_LONG_CHARGE_NOTIFY). Restart the Battery app.</string>
+    <string name="loc_1299" formatted="false">Shows the 5G power-saving menu and per-app 5G setting. Restart the Battery app.</string>
+    <string name="loc_1300" formatted="false">Shows the Super (ultra) power saving mode entry when ZTE removed it (ZTE_FEATURE_REMOVE_SUPER_MODE). Restart the Battery app.</string>
+    <string name="loc_1301" formatted="false">Shows the animation each time the lock screen appears while charging, not only when the charger is plugged in.</string>
+    <string name="loc_1302" formatted="false">Shows the bypass / charge-separation switch in the Battery app outside Game Space (ZTE_FEATURE_BYPASS_CHARGE_SEPARATION). Restart the Battery app.</string>
+    <string name="loc_1303" formatted="false">Shows the carrier / SIM name in the pull-down header. Restart System UI after changing.</string>
+    <string name="loc_1304" formatted="false">Shows the chosen clip behind the lock screen clock and notifications instead of the lock screen wallpaper. Unlocking, the PIN pad and the Always-on display work as before. Applies the next time the screen turns on.</string>
+    <string name="loc_1305" formatted="false">Shows the chosen clip full screen behind the AOD clock, date and notification icons each time the AOD appears. Use it with a clock style: RedMagic\'s own video and animated styles cover it.</string>
+    <string name="loc_1306" formatted="false">Shows the developer entries ZTE hides on this model: Show / Lock refresh rate, 5G debug messages and the Game Space launch mode picker. Reopen Developer options after changing.</string>
+    <string name="loc_1307" formatted="false">Shows the mobile network type (5G/4G/3G/2G) picker in SIM settings even when ZTE hides it for the carrier or SIM.</string>
+    <string name="loc_1308" formatted="false">Shows the refresh-rate items the power-saving pages hide (ZTE_FEATURE_POWER_SAVER_REMOVE_REFRESH_RATE and the save-mode item filter). Restart the Battery app.</string>
+    <string name="loc_1309" formatted="false">Shows the search button in the pull-down header (needs the nubia / Mifavor search app). Restart System UI after changing.</string>
+    <string name="loc_1310" formatted="false">Side by side</string>
+    <string name="loc_1311" formatted="false">Silences the NFC start/end/error sounds (NfcService.playSound). Restart NFC service (toggle NFC off/on).</string>
+    <string name="loc_1312" formatted="false">Silent notifications while unlocked</string>
+    <string name="loc_1313" formatted="false">Simple</string>
+    <string name="loc_1314" formatted="false">Simple: fine-tuning is hidden</string>
+    <string name="loc_1315" formatted="false">Size of the app icons on the home screen, in the dock, in folders and in the app drawer, compared with the launcher\'s default. The grid stays the same, so at 120 % big icons can sit close to their labels. Restart the launcher.</string>
+    <string name="loc_1316" formatted="false">Size of the app names under the icons on the home screen, in the dock and in folders. Restart the launcher.</string>
+    <string name="loc_1317" formatted="false">Size of the network speed readout (works with every network speed style). Restart System UI after changing.</string>
+    <string name="loc_1318" formatted="false">Size of the power-menu buttons. Applies the next time the menu opens.</string>
+    <string name="loc_1319" formatted="false">Size of the status bar clock (same setting as in &quot;Status bar clock&quot;). Applies at the next clock tick.</string>
+    <string name="loc_1320" formatted="false">Skip Diablo confirmation dialogs</string>
+    <string name="loc_1321" formatted="false">Skip the APK scan</string>
+    <string name="loc_1322" formatted="false">Skips the account login that the store demands before any online download (theme, AOD, wallpaper, font).</string>
+    <string name="loc_1323" formatted="false">Slants the clock text.</string>
+    <string name="loc_1324" formatted="false">Slightly tighter (−0.02 em)</string>
+    <string name="loc_1325" formatted="false">Slightly wider (+0.02 em)</string>
+    <string name="loc_1326" formatted="false">Slim</string>
+    <string name="loc_1327" formatted="false">Slim (44 dp)</string>
+    <string name="loc_1328" formatted="false">Slow (2 s)</string>
+    <string name="loc_1329" formatted="false">Small (55 %)</string>
+    <string name="loc_1330" formatted="false">Small (72 dp)</string>
+    <string name="loc_1331" formatted="false">Small gap</string>
+    <string name="loc_1332" formatted="false">Small tile labels</string>
+    <string name="loc_1333" formatted="false">Small tile shape</string>
+    <string name="loc_1334" formatted="false">Small tiles per row (landscape)</string>
+    <string name="loc_1335" formatted="false">Small tiles per row (portrait)</string>
+    <string name="loc_1336" formatted="false">Small window for every app</string>
+    <string name="loc_1337" formatted="false">Smaller app names under the drawer icons (86 % / 74 % of stock). Restart the launcher.</string>
+    <string name="loc_1338" formatted="false">Smaller cards show more of the apps next to them. Auto: One UI 8 90 %, carousel and stack 92 %, cover flow 86 %. Only the list layout. Restart the launcher.</string>
+    <string name="loc_1339" formatted="false">Smoke</string>
+    <string name="loc_1340" formatted="false">Soft reboot</string>
+    <string name="loc_1341" formatted="false">Soft reboot?</string>
+    <string name="loc_1342" formatted="false">Solid</string>
+    <string name="loc_1343" formatted="false">Sound mode</string>
+    <string name="loc_1344" formatted="false">Source code</string>
+    <string name="loc_1345" formatted="false">Space</string>
+    <string name="loc_1346" formatted="false">Space between notification cards</string>
+    <string name="loc_1347" formatted="false">Space between the digits of the clock (a typed value is in hundredths of a letter width: 5 = 0.05).</string>
+    <string name="loc_1348" formatted="false">Speaker icon</string>
+    <string name="loc_1349" formatted="false">Split shade (Control Center)</string>
+    <string name="loc_1350" formatted="false">Split upload and download speeds into two small rows instead of one total value. Restart System UI after changing.</string>
+    <string name="loc_1351" formatted="false">Squircle</string>
+    <string name="loc_1352" formatted="false">Stardust</string>
+    <string name="loc_1353" formatted="false">Start</string>
+    <string name="loc_1354" formatted="false">Status / restore stock</string>
+    <string name="loc_1355" formatted="false">Status bar</string>
+    <string name="loc_1356" formatted="false">Status bar &amp; notifications</string>
+    <string name="loc_1357" formatted="false">Status bar clock</string>
+    <string name="loc_1358" formatted="false">Status bar clock format</string>
+    <string name="loc_1359" formatted="false">Status bar height</string>
+    <string name="loc_1360" formatted="false">Status bar icons</string>
+    <string name="loc_1361" formatted="false">Status bar side margins</string>
+    <string name="loc_1362" formatted="false">Status bar, gestures, charging readout, clock &amp; date appearance, widgets and Always-on display</string>
+    <string name="loc_1363" formatted="false">Status icon colour</string>
+    <string name="loc_1364" formatted="false">Status icon size</string>
+    <string name="loc_1365" formatted="false">Stock</string>
+    <string name="loc_1366" formatted="false">Stock (1 s)</string>
+    <string name="loc_1367" formatted="false">Stock (10 %)</string>
+    <string name="loc_1368" formatted="false">Stock (10 s)</string>
+    <string name="loc_1369" formatted="false">Stock (100 %)</string>
+    <string name="loc_1370" formatted="false">Stock (4 large tiles in 2 rows)</string>
+    <string name="loc_1371" formatted="false">Stock (4)</string>
+    <string name="loc_1372" formatted="false">Stock (Game Space\'s ratio if you picked one)</string>
+    <string name="loc_1373" formatted="false">Stock (RedMagic)</string>
+    <string name="loc_1374" formatted="false">Stock (Super 120 Hz, Ultra the panel\'s top rate)</string>
+    <string name="loc_1375" formatted="false">Stock (ask every time)</string>
+    <string name="loc_1376" formatted="false">Stock (centred)</string>
+    <string name="loc_1377" formatted="false">Stock (every minute)</string>
+    <string name="loc_1378" formatted="false">Stock (fill the animation area)</string>
+    <string name="loc_1379" formatted="false">Stock (follows the icons)</string>
+    <string name="loc_1380" formatted="false">Stock (label under the icon)</string>
+    <string name="loc_1381" formatted="false">Stock (no change)</string>
+    <string name="loc_1382" formatted="false">Stock (per style)</string>
+    <string name="loc_1383" formatted="false">Stock (style colour)</string>
+    <string name="loc_1384" formatted="false">Stock (theme shape)</string>
+    <string name="loc_1385" formatted="false">Stock (total speed)</string>
+    <string name="loc_1386" formatted="false">Stock (vertical, next to the big tiles)</string>
+    <string name="loc_1387" formatted="false">Stock RedMagic</string>
+    <string name="loc_1388" formatted="false">Stock case</string>
+    <string name="loc_1389" formatted="false">Stock clock and date</string>
+    <string name="loc_1390" formatted="false">Stock icons</string>
+    <string name="loc_1391" formatted="false">Stock launcher and recents settings are hidden (they don\'t run while One UI Home is your home screen)</string>
+    <string name="loc_1392" formatted="false">Stock launcher and recents settings are shown</string>
+    <string name="loc_1393" formatted="false">Stock launcher drawer, grid and behaviour</string>
+    <string name="loc_1394" formatted="false">Stock look</string>
+    <string name="loc_1395" formatted="false">Stock updates the speed every 3 seconds.</string>
+    <string name="loc_1396" formatted="false">Stop on the last frame</string>
+    <string name="loc_1397" formatted="false">Stop on the last frame (like Samsung), or loop the clip while the lock screen shows (uses more battery). Applies the next time the screen turns on.</string>
+    <string name="loc_1398" formatted="false">Stops Android from killing background child processes (Termux, emulators, sync tools). Reboot.</string>
+    <string name="loc_1399" formatted="false">Stretch only the game (experimental)</string>
+    <string name="loc_1400" formatted="false">Stretch strength</string>
+    <string name="loc_1401" formatted="false">Stroke</string>
+    <string name="loc_1402" formatted="false">Strong (70 %)</string>
+    <string name="loc_1403" formatted="false">Stronger (every 30 s)</string>
+    <string name="loc_1404" formatted="false">Style of the names under the buttons. Applies the next time the menu opens.</string>
+    <string name="loc_1405" formatted="false">Sunset gradient</string>
+    <string name="loc_1406" formatted="false">Super Resolution with Diablo mode</string>
+    <string name="loc_1407" formatted="false">Super power saving normally turns the always-on display off; this keeps it on (it uses a little battery).</string>
+    <string name="loc_1408" formatted="false">Superior picture quality in Balance mode</string>
+    <string name="loc_1409" formatted="false">Swirl</string>
+    <string name="loc_1410" formatted="false">Sync</string>
+    <string name="loc_1411" formatted="false">System &amp; apps</string>
+    <string name="loc_1412" formatted="false">System UI did not restart</string>
+    <string name="loc_1413" formatted="false">System UI did not restart (still </string>
+    <string name="loc_1414" formatted="false">System UI font, boot animation, Theme Store</string>
+    <string name="loc_1415" formatted="false">System UI restarted (</string>
+    <string name="loc_1416" formatted="false">System UI stops showing the &quot;listening at high volume&quot; dialog when raising media volume with headphones. The system volume cap itself is not changed.</string>
+    <string name="loc_1417" formatted="false">System icon opacity</string>
+    <string name="loc_1418" formatted="false">System icon size</string>
+    <string name="loc_1419" formatted="false">System-level behaviour: small windows, rotation, background, screenshots, audio</string>
+    <string name="loc_1420" formatted="false">Tap a set to preview it · plays on the lock screen when charging</string>
+    <string name="loc_1421" formatted="false">Tap an option to see it here. Nothing changes until you apply it.</string>
+    <string name="loc_1422" formatted="false">Tap to play the preview · shown from the next boot</string>
+    <string name="loc_1423" formatted="false">Tap to preview · plays while your finger rests on the sensor; position and scan duration follow the phone\'s own animation</string>
+    <string name="loc_1424" formatted="false">Tap-to-show time</string>
+    <string name="loc_1425" formatted="false">Teal</string>
+    <string name="loc_1426" formatted="false">Team call</string>
+    <string name="loc_1427" formatted="false">Teardrop</string>
+    <string name="loc_1428" formatted="false">Temperature</string>
+    <string name="loc_1429" formatted="false">Temperature + current + power</string>
+    <string name="loc_1430" formatted="false">Temperature + current · voltage · power</string>
+    <string name="loc_1431" formatted="false">Temperature + power</string>
+    <string name="loc_1432" formatted="false">Text size relative to stock.</string>
+    <string name="loc_1433" formatted="false">That file has no video in it.</string>
+    <string name="loc_1434" formatted="false">That file is bigger than 300 MB.</string>
+    <string name="loc_1435" formatted="false">That file isn\'t a layout from </string>
+    <string name="loc_1436" formatted="false">That isn\'t a zip file.</string>
+    <string name="loc_1437" formatted="false">The &quot;Allow USB debugging?&quot; dialog is confirmed automatically with &quot;always allow from this computer&quot;. Only enable on a phone you keep physically safe.</string>
+    <string name="loc_1438" formatted="false">The AOD clock also shows seconds and ticks every second (uses a little more power). Restart System UI after changing.</string>
+    <string name="loc_1439" formatted="false">The AOD shows each app\'s own colour icon instead of the small white notification icon.</string>
+    <string name="loc_1440" formatted="false">The App cloner list offers every installed app with a launcher icon, not only ZTE\'s supported list. Restart App cloner.</string>
+    <string name="loc_1441" formatted="false">The Default home app list (Settings &gt; Apps &gt; Default apps &gt; Home) also lists third-party launchers, not only system ones.</string>
+    <string name="loc_1442" formatted="false">The One UI lock screen clock in place of the stock clock style (the AOD keeps its own): the face chosen below, centred in the upper third, notifications below it. Uses the font from Look &amp; feel → Lock screen clock font when one is chosen. Restart System UI.</string>
+    <string name="loc_1443" formatted="false">The USB mode that is switched to automatically when a cable is plugged in, instead of staying in charge-only until you pick one.</string>
+    <string name="loc_1444" formatted="false">The always-on display shows a One UI clock face in place of the RedMagic style: the face, then the date, the battery (while charging, or always with &quot;Battery on AOD&quot; set to always show) and the notification icons, laid out like One UI\'s AOD. Uses the AOD clock colour (a gradient\'s first colour) and the AOD clock position; the burn-in shift still moves it. Redrawn once a minute only.</string>
+    <string name="loc_1445" formatted="false">The app drawer scrolls sideways page by page instead of a vertical list. Turn on &quot;Hide A–Z fast scroller&quot; with it. Restart the launcher after changing.</string>
+    <string name="loc_1446" formatted="false">The bar\'s shape: a pill like One UI, rounded, soft or sharp corners, a leaf, pointed ends, a thin line with a knob, segments, dots, an outline, or notched every tenth. With corner shapes the blurred panel and the ringer button take the same corners. Works on the One UI 8 panel and on RedMagic\'s own bar. Applies the next time the pop-up opens.</string>
+    <string name="loc_1447" formatted="false">The brightness bar</string>
+    <string name="loc_1448" formatted="false">The carrier name, battery and status icons at the top of the lock screen are hidden. Takes effect the next time the lock screen appears.</string>
+    <string name="loc_1449" formatted="false">The date line under the lock screen clock is not shown. Lock and unlock once after changing.</string>
+    <string name="loc_1450" formatted="false">The empty part of the bar: see-through glass, clear, dim, solid, or a faint tint of the bar colour. Works on the One UI 8 panel and on RedMagic\'s own bar. Applies the next time the pop-up opens.</string>
+    <string name="loc_1451" formatted="false">The face of the One UI clock on the AOD: the same as the lock screen\'s One UI clock, or any of the One UI faces.</string>
+    <string name="loc_1452" formatted="false">The fonts and libraries this app bundles</string>
+    <string name="loc_1453" formatted="false">The framework tweaks load when Android starts, and the hooked apps can only read the settings after one reboot.</string>
+    <string name="loc_1454" formatted="false">The hook framework</string>
+    <string name="loc_1455" formatted="false">The lock screen never forces PIN/password instead of fingerprint after 72 h. Reboot.</string>
+    <string name="loc_1456" formatted="false">The lock screen shows its wallpaper again.</string>
+    <string name="loc_1457" formatted="false">The magnifier button at the top of the panel: stock, also shown in the classic Quick Settings, or removed from Control Center. Restart System UI.</string>
+    <string name="loc_1458" formatted="false">The options below can change each part of a style. Restart the launcher after changing.</string>
+    <string name="loc_1459" formatted="false">The panel\'s top rate (165 Hz with the DTBO mod)</string>
+    <string name="loc_1460" formatted="false">The pop-up you get with the volume keys looks like Samsung\'s: a slim, tall panel whose bar fills from a circle at the bottom, with the speaker / bell icon inside the fill (tap it to mute, as before). Works collapsed and expanded. Off: RedMagic\'s own bar, which the options below can restyle too. Applies the next time the pop-up opens.</string>
+    <string name="loc_1461" formatted="false">The preset is damaged.</string>
+    <string name="loc_1462" formatted="false">The preview can\'t play this video (</string>
+    <string name="loc_1463" formatted="false">The round button under the cards, a One UI &quot;Close all&quot; pill, or no button. Auto follows the style. Restart the launcher.</string>
+    <string name="loc_1464" formatted="false">The status bar clock ticks every second. Restart System UI after changing.</string>
+    <string name="loc_1465" formatted="false">The status bar, lock screen and panels reload; takes about two seconds.</string>
+    <string name="loc_1466" formatted="false">The system never reports a thermal status above NONE to apps and System UI (except emergency shutdown), so refresh rate and blur are not reduced when warm. Reboot.</string>
+    <string name="loc_1467" formatted="false">The time of the lock screen clock style is not shown (the date and widgets stay). Lock and unlock once after changing.</string>
+    <string name="loc_1468" formatted="false">The video can\'t be opened.</string>
+    <string name="loc_1469" formatted="false">The video could not be saved.</string>
+    <string name="loc_1470" formatted="false">The video has no length.</string>
+    <string name="loc_1471" formatted="false">The video is %.0f s long; the AOD video can be at most 60 s.</string>
+    <string name="loc_1472" formatted="false">The video is bigger than 100 MB. Pick a shorter clip.</string>
+    <string name="loc_1473" formatted="false">The whole battery icon with its percentage (same setting as in &quot;Look &amp; feel&quot;). Applies within a minute.</string>
+    <string name="loc_1474" formatted="false">Theme Store</string>
+    <string name="loc_1475" formatted="false">Themes</string>
+    <string name="loc_1476" formatted="false">Themes &amp; fingerprint</string>
+    <string name="loc_1477" formatted="false">These apps crashed again and again with the tweaks loaded, so they run stock now:</string>
+    <string name="loc_1478" formatted="false">These tweaks switch off protections (screenshots in banking apps, touches through overlays, the last warning before installing a risky APK) or let the phone run hotter than ZTE allows. Turn one on only when you know you need it.</string>
+    <string name="loc_1479" formatted="false">This app and the parts it bundles</string>
+    <string name="loc_1480" formatted="false">This app\'s font and the One UI style System UI font; One UI clock digits. SIL Open Font License 1.1</string>
+    <string name="loc_1481" formatted="false">This file has no video.</string>
+    <string name="loc_1482" formatted="false">This option changes </string>
+    <string name="loc_1483" formatted="false">This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.\n\nThis program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details: https://www.gnu.org/licenses/gpl-3.0.html\n\nSource: </string>
+    <string name="loc_1484" formatted="false">This video can\'t be cut here and is too big to use whole. Trim it to 20 seconds in a video editor first.</string>
+    <string name="loc_1485" formatted="false">This video is shorter than a second.</string>
+    <string name="loc_1486" formatted="false">This video is too big to use whole. Trim it to 20 seconds in a video editor first.</string>
+    <string name="loc_1487" formatted="false">Tighter (−0.05 em)</string>
+    <string name="loc_1488" formatted="false">Tile finish</string>
+    <string name="loc_1489" formatted="false">Tile grid, large-tile layout, labels, brightness slider placement, tile shapes and finishes</string>
+    <string name="loc_1490" formatted="false">Tile look</string>
+    <string name="loc_1491" formatted="false">Tilts the date line.</string>
+    <string name="loc_1492" formatted="false">Tilts the time (text clock styles; dial hands are left alone).</string>
+    <string name="loc_1493" formatted="false">Toggling Diablo mode applies immediately without the warning pop-up.</string>
+    <string name="loc_1494" formatted="false">Top = stock. Bottom (One UI) = the search pill sits at the bottom just above the navigation bar, the page dots right above it and the ⋮ menu (Sort, Edit, Hidden apps) next to it, opening upwards; the apps start at the top. Tap it to search: while you type it is back at the top, like stock. Hidden = no search bar. Restart the launcher.</string>
+    <string name="loc_1495" formatted="false">TouPingStatusUtils.isSupportHightFPS always true — the PC mirror (touping) negotiates its high-frame-rate mode even when the host did not advertise it. Restart Screen cast.</string>
+    <string name="loc_1496" formatted="false">Treats every package as safe: no red warning title, no isolation, no risk checkbox.</string>
+    <string name="loc_1497" formatted="false">Trigger-key linkage everywhere</string>
+    <string name="loc_1498" formatted="false">Turn back on</string>
+    <string name="loc_1499" formatted="false">Turn it on</string>
+    <string name="loc_1500" formatted="false">Turn it on in LSPosed</string>
+    <string name="loc_1501" formatted="false">Turn on “</string>
+    <string name="loc_1502" formatted="false">Turning airplane mode on no longer switches Bluetooth off. Reboot.</string>
+    <string name="loc_1503" formatted="false">Turning airplane mode on no longer switches Wi-Fi / hotspot off. Reboot.</string>
+    <string name="loc_1504" formatted="false">Turning on &quot;Install via USB&quot; in Developer options no longer asks for the ZTE / nubia account password; the switch simply turns on.</string>
+    <string name="loc_1505" formatted="false">Turns the network speed indicator on and shows it in the top status bar too, not only in the pull-down header. Restart System UI after changing.</string>
+    <string name="loc_1506" formatted="false">Tweaks paused</string>
+    <string name="loc_1507" formatted="false">Tweaks paused by the fail-safe</string>
+    <string name="loc_1508" formatted="false">Tweaks that weaken protections or push the hardware</string>
+    <string name="loc_1509" formatted="false">Twin dials</string>
+    <string name="loc_1510" formatted="false">Two cards with the tint</string>
+    <string name="loc_1511" formatted="false">Two-line app labels</string>
+    <string name="loc_1512" formatted="false">Two-tone</string>
+    <string name="loc_1513" formatted="false">Typeface of the status bar clock. Applies on the next clock tick (within a minute).</string>
+    <string name="loc_1514" formatted="false">Ultra PowerSaver</string>
+    <string name="loc_1515" formatted="false">Unlock all fingerprint animations</string>
+    <string name="loc_1516" formatted="false">Unlock animation</string>
+    <string name="loc_1517" formatted="false">Unlock animation, icon and collab styles</string>
+    <string name="loc_1518" formatted="false">Unlocking</string>
+    <string name="loc_1519" formatted="false">Unlocks for Game Assist, macros, triggers and performance modes</string>
+    <string name="loc_1520" formatted="false">Unlocks the Black Myth: Wukong fingerprint style.</string>
+    <string name="loc_1521" formatted="false">Unlocks the Chisa collaboration fingerprint style and its rendering.</string>
+    <string name="loc_1522" formatted="false">Unlocks the GOLDEN SAGA reskins.</string>
+    <string name="loc_1523" formatted="false">Unlocks the Luo Tianyi fingerprint style.</string>
+    <string name="loc_1524" formatted="false">Unlocks the Wuthering Waves style (replaces Force Matrix with the collab version).</string>
+    <string name="loc_1525" formatted="false">Until I\'ve seen them once</string>
+    <string name="loc_1526" formatted="false">Up 2 dp</string>
+    <string name="loc_1527" formatted="false">Up 4 dp</string>
+    <string name="loc_1528" formatted="false">Update installed: </string>
+    <string name="loc_1529" formatted="false">Update installed: reboot the phone to load it</string>
+    <string name="loc_1530" formatted="false">Update it with my current settings</string>
+    <string name="loc_1531" formatted="false">Updated &quot;</string>
+    <string name="loc_1532" formatted="false">Upload / download, slightly larger text</string>
+    <string name="loc_1533" formatted="false">Upload ↑ / download ↓ in two rows</string>
+    <string name="loc_1534" formatted="false">Use</string>
+    <string name="loc_1535" formatted="false">Use this part</string>
+    <string name="loc_1536" formatted="false">Use with care</string>
+    <string name="loc_1537" formatted="false">Uses an installed icon pack (any ADW / Nova / Apex style pack from the Play Store) for the app icons on the home screen, in the app drawer and in folders. Apps the pack has no icon for are drawn on the pack\'s own background when it has one. The launcher restarts by itself after you pick one.</string>
+    <string name="loc_1538" formatted="false">Vector / LSPosed and the Xposed API</string>
+    <string name="loc_1539" formatted="false">Version </string>
+    <string name="loc_1540" formatted="false">Vertical list</string>
+    <string name="loc_1541" formatted="false">Vertical, on the left</string>
+    <string name="loc_1542" formatted="false">Video fit</string>
+    <string name="loc_1543" formatted="false">Video wallpaper</string>
+    <string name="loc_1544" formatted="false">Volume</string>
+    <string name="loc_1545" formatted="false">Volume &amp; power</string>
+    <string name="loc_1546" formatted="false">Volume boost</string>
+    <string name="loc_1547" formatted="false">Volume boost past maximum</string>
+    <string name="loc_1548" formatted="false">Volume keys</string>
+    <string name="loc_1549" formatted="false">Volume keys still change muted streams while DND is on. Reboot.</string>
+    <string name="loc_1550" formatted="false">Volume panel</string>
+    <string name="loc_1551" formatted="false">Volume panel, power menu and volume limits</string>
+    <string name="loc_1552" formatted="false">Volume slider style</string>
+    <string name="loc_1553" formatted="false">Wallpaper colour</string>
+    <string name="loc_1554" formatted="false">Wallpaper colour </string>
+    <string name="loc_1555" formatted="false">Wallpaper colours and your recent colours</string>
+    <string name="loc_1556" formatted="false">Warp</string>
+    <string name="loc_1557" formatted="false">Washes every notification card with a colour: your wallpaper colour, plain colours or a gradient. The text stays readable; the card finish, opacity and corners still apply. Applies immediately.</string>
+    <string name="loc_1558" formatted="false">Wavy</string>
+    <string name="loc_1559" formatted="false">Wed, Oct 21</string>
+    <string name="loc_1560" formatted="false">Wed, October 21</string>
+    <string name="loc_1561" formatted="false">Wednesday, October 21</string>
+    <string name="loc_1562" formatted="false">Welcome</string>
+    <string name="loc_1563" formatted="false">What is selected, what the last boot did, and a button back to the stock animation.</string>
+    <string name="loc_1564" formatted="false">What it does</string>
+    <string name="loc_1565" formatted="false">What the One UI 8 look gives with your settings. Tap for every screen.</string>
+    <string name="loc_1566" formatted="false">When a preset pack is marked &quot;download from server&quot; in the firmware, the store asks ZTE\'s server with the pack\'s own model name (e.g. NX789S for a Wukong pack) instead of this phone\'s. Works only if the server offers that pack; the answer is written to Logs (&quot;server url for …&quot;).</string>
+    <string name="loc_1567" formatted="false">When it plays, looping, sound and fit are under Lock screen &amp; AOD › Video wallpaper. After installing this RM Tweaks update, </string>
+    <string name="loc_1568" formatted="false">When media volume is already at 100 %, every playing media / game session gets an extra loudness gain (LoudnessEnhancer). Louder than the speaker was tuned for — can clip or distort; start low. Reboot.</string>
+    <string name="loc_1569" formatted="false">When the video plays</string>
+    <string name="loc_1570" formatted="false">When you pick a ratio for a game in Game Space (for example 16:10), the game is stretched to the full screen instead of getting black bars, the same way as &quot;Stretch only the game&quot;: only the game\'s picture is widened, Game Space and notifications stay normal, touches follow the picture. Set the ratio in Game Space as usual (Free display gets 3:2, 16:10 and 2:1 too, and its move arrows stay hidden); games with their own Game view here keep that. Restart Game Space after turning it on. Applies the next time the game opens or the ratio changes.</string>
+    <string name="loc_1571" formatted="false">Where the One UI clock sits.</string>
+    <string name="loc_1572" formatted="false">Where the battery percentage is shown, or hide the icon / the whole battery. Restart System UI after changing.</string>
+    <string name="loc_1573" formatted="false">Where the brightness and volume bars sit on the Control Center page: stock vertical bars next to the big tiles, vertical on the left, or full-width horizontal bars under / above the big tiles or at the bottom under the small tiles. Pick a &quot;One UI 8&quot; slider style for the Samsung look. Portrait only (landscape keeps the stock layout). Applies the next time the panel opens; if it does not, Restart System UI.</string>
+    <string name="loc_1574" formatted="false">Where the stock clock is</string>
+    <string name="loc_1575" formatted="false">Where the text under each small tile goes, or hide it and keep icons only. Portrait panel; also applies to the small tiles of the Control Center.</string>
+    <string name="loc_1576" formatted="false">Which edge of the screen the volume pop-up sits on: the right (RedMagic\'s) or the left, where it slides in from. Works on the One UI 8 panel and on RedMagic\'s own bar. Applies the next time the pop-up opens.</string>
+    <string name="loc_1577" formatted="false">Which frame set System UI plays when the charger is connected. Custom frames come from the folder you import below.</string>
+    <string name="loc_1578" formatted="false">While charging, shows live battery temperature, current, voltage and power (read from the kernel) under the lock screen hint area. Restart System UI after changing.</string>
+    <string name="loc_1579" formatted="false">White</string>
+    <string name="loc_1580" formatted="false">Whole video (bars blend into the black AOD)</string>
+    <string name="loc_1581" formatted="false">Whole video (black bars)</string>
+    <string name="loc_1582" formatted="false">Wi-Fi icon style</string>
+    <string name="loc_1583" formatted="false">Wi-Fi, signal, Bluetooth and flashlight glyphs of each pack</string>
+    <string name="loc_1584" formatted="false">Wi-Fi, signal, Bluetooth and the other system icons on the right (same setting as in &quot;Status bar icons&quot;). Applies within a minute.</string>
+    <string name="loc_1585" formatted="false">Wide (+0.10 em)</string>
+    <string name="loc_1586" formatted="false">Wider (+0.05 em)</string>
+    <string name="loc_1587" formatted="false">Wider cards (4 dp less margin)</string>
+    <string name="loc_1588" formatted="false">Wider cards (8 dp less margin)</string>
+    <string name="loc_1589" formatted="false">Widest (+0.15 em)</string>
+    <string name="loc_1590" formatted="false">Windows</string>
+    <string name="loc_1591" formatted="false">With RedMagic\'s &quot;turn the AOD off at low battery&quot; on, the battery level at which it goes off, or never (a custom value of 0 % = never).</string>
+    <string name="loc_1592" formatted="false">With the AOD set to show when you tap the screen, how long it stays before it fades out.</string>
+    <string name="loc_1593" formatted="false">With the forced rate on, YouTube, Netflix, Prime Video, Disney+, VLC, MX Player and the stock video player still get 60 Hz to avoid judder.</string>
+    <string name="loc_1594" formatted="false">Without a Game Space ratio the game fills the screen</string>
+    <string name="loc_1595" formatted="false">Words · hour minute</string>
+    <string name="loc_1596" formatted="false">Words · it\'s … past …</string>
+    <string name="loc_1597" formatted="false">Worm Hole</string>
+    <string name="loc_1598" formatted="false">Wuthering Waves CAMELLYA edition (CN) · pink lotus</string>
+    <string name="loc_1599" formatted="false">Wuthering Waves CAMELLYA edition (CN) · pink lotus fast charge</string>
+    <string name="loc_1600" formatted="false">Wuthering Waves edition</string>
+    <string name="loc_1601" formatted="false">You can change every part of it later, or switch back any time.</string>
+    <string name="loc_1602" formatted="false">Your current settings, drawn the way the phone shows them. Tap for every screen.</string>
+    <string name="loc_1603" formatted="false">Your order has shipped</string>
+    <string name="loc_1604" formatted="false">Your other recent apps options stay as they are</string>
+    <string name="loc_1605" formatted="false">Your own (imported .zip)</string>
+    <string name="loc_1606" formatted="false">a System UI restart</string>
+    <string name="loc_1607" formatted="false">all lines</string>
+    <string name="loc_1608" formatted="false">behind the clock and notifications; the home screen keeps its wallpaper. A gallery\'s Set as… or Share › Lock screen video </string>
+    <string name="loc_1609" formatted="false">can\'t create the file in Download</string>
+    <string name="loc_1610" formatted="false">can\'t seek</string>
+    <string name="loc_1611" formatted="false">e.g. One UI daily, Gaming, Stock</string>
+    <string name="loc_1612" formatted="false">errors and warnings</string>
+    <string name="loc_1613" formatted="false">file too large</string>
+    <string name="loc_1614" formatted="false">hook installs</string>
+    <string name="loc_1615" formatted="false">iPad view: 4:3, stretched to full screen</string>
+    <string name="loc_1616" formatted="false">icon zip</string>
+    <string name="loc_1617" formatted="false">no file</string>
+    <string name="loc_1618" formatted="false">no video track</string>
+    <string name="loc_1619" formatted="false">nothing to cut</string>
+    <string name="loc_1620" formatted="false">nubia-ly\'s boot animations or your own, shown from the next boot (root; the stock file is never changed)</string>
+    <string name="loc_1621" formatted="false">only work on China firmware are hidden there.</string>
+    <string name="loc_1622" formatted="false">opens this screen too.</string>
+    <string name="loc_1623" formatted="false">restart System UI once.</string>
+    <string name="loc_1624" formatted="false">shows it at boot without touching the original file, and goes back to stock by itself after two boots in a row that don\'t finish. Reboot to see it.</string>
+    <string name="loc_1625" formatted="false">stock icons</string>
+    <string name="loc_1626" formatted="false">” on.</string>
+    <string name="loc_1627" formatted="false">…but 60 Hz in video apps</string>
+    <string name="loc_1628" formatted="false">App language</string>
+    <string name="loc_1629" formatted="false">English</string>
+    <string name="loc_1630" formatted="false">Русский</string>
+    <string name="loc_1631" formatted="false">Looks</string>
+    <string name="loc_1632" formatted="false">Game Space</string>
+    <string name="loc_1633" formatted="false">Magic Voice</string>
+    <string name="loc_1634" formatted="false">All plugins in unsupported games (experimental)</string>
+    <string name="loc_1635" formatted="false">Forces Game Space / Game Assist plugin eligibility checks on and adds plugin IDs discovered from the firmware PluginConfig catalogue to the in-game plugin list, including the Equalizer. Plugin availability still depends on the plugin being installed in this ROM. Restart Game Space and Game Assist after changing.</string>
+    <string name="loc_1636" formatted="false">Links</string>
+    <string name="loc_1637" formatted="false">Nothing matches. Try another word, or turn on “Show advanced settings” in the menu.</string>
+    <string name="loc_1638" formatted="false">Readable number in the stock battery</string>
+    <string name="loc_1639" formatted="false">Black</string>
+    <string name="loc_1640" formatted="false">Status bar battery icon</string>
+    <string name="loc_1641" formatted="false">Level inside the custom battery icon</string>
+    <string name="loc_1642" formatted="false">Hide the charging symbol</string>
+    <string name="loc_1643" formatted="false">Battery icon size</string>
+    <string name="loc_1644" formatted="false">System UI font</string>
+    <string name="loc_1645" formatted="false">Lock screen clock font</string>
+    <string name="loc_1646" formatted="false">Import a clock font file…</string>
 </resources>
