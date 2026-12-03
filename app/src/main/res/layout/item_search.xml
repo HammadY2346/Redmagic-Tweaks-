@@ -6,7 +6,7 @@
     <ImageView android:layout_width="22dp" android:layout_height="22dp" android:layout_marginEnd="12dp"
         android:src="@drawable/ic_search" android:alpha="0.7" android:contentDescription="@null" />
     <EditText android:id="@+id/search" android:layout_width="match_parent" android:layout_height="match_parent"
-        android:background="@null" android:hint="Search every setting" android:imeOptions="actionSearch"
+        android:background="@null" android:hint="@string/loc_1259" android:imeOptions="actionSearch"
         android:inputType="text" android:maxLines="1" android:textColor="@color/text"
         android:textColorHint="@color/text_dim" android:textSize="16sp" />
 </LinearLayout>
