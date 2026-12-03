@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <item android:id="@+id/action_language" android:title="@string/language" app:showAsAction="never" />
-    <item android:id="@+id/action_advanced" android:title="@string/menu_advanced" android:checkable="true" app:showAsAction="never" />
-    <item android:id="@+id/action_detailed" android:title="@string/menu_detailed" android:checkable="true" app:showAsAction="never" />
-    <item android:id="@+id/action_oneui_home" android:title="@string/menu_oneui_home" android:checkable="true" app:showAsAction="never" />
-    <item android:id="@+id/action_new_badges" android:title="@string/menu_new_badges" app:showAsAction="never" />
-    <item android:id="@+id/action_export_icons" android:title="@string/menu_export_icons" app:showAsAction="never" />
-    <item android:id="@+id/action_global" android:title="@string/menu_global" android:checkable="true" app:showAsAction="never" />
-    <item android:id="@+id/action_restart_sysui" android:title="@string/menu_restart_sysui" app:showAsAction="never" />
-    <item android:id="@+id/action_restart_all" android:title="@string/menu_restart_all" app:showAsAction="never" />
-    <item android:id="@+id/action_soft_reboot" android:title="@string/menu_soft_reboot" app:showAsAction="never" />
-    <item android:id="@+id/action_reboot" android:title="@string/menu_reboot" app:showAsAction="never" />
-    <item android:id="@+id/action_reset_all" android:title="@string/menu_reset_all" app:showAsAction="never" />
-    <item android:id="@+id/action_setup" android:title="@string/menu_setup" app:showAsAction="never" />
+    <item android:id="@+id/action_language" android:title="@string/loc_1628" app:showAsAction="never" />
+    <item android:id="@+id/action_advanced" android:title="@string/loc_1279" android:checkable="true" app:showAsAction="never" />
+    <item android:id="@+id/action_detailed" android:title="@string/loc_0479" android:checkable="true" app:showAsAction="never" />
+    <item android:id="@+id/action_oneui_home" android:title="@string/loc_0744" android:checkable="true" app:showAsAction="never" />
+    <item android:id="@+id/action_new_badges" android:title="@string/loc_0906" app:showAsAction="never" />
+    <item android:id="@+id/action_export_icons" android:title="@string/loc_0531" app:showAsAction="never" />
+    <item android:id="@+id/action_global" android:title="@string/loc_0629" android:checkable="true" app:showAsAction="never" />
+    <item android:id="@+id/action_restart_sysui" android:title="@string/loc_1175" app:showAsAction="never" />
+    <item android:id="@+id/action_restart_all" android:title="@string/loc_1178" app:showAsAction="never" />
+    <item android:id="@+id/action_soft_reboot" android:title="@string/loc_1340" app:showAsAction="never" />
+    <item android:id="@+id/action_reboot" android:title="@string/loc_1101" app:showAsAction="never" />
+    <item android:id="@+id/action_reset_all" android:title="@string/loc_1167" app:showAsAction="never" />
+    <item android:id="@+id/action_setup" android:title="@string/loc_1267" app:showAsAction="never" />
 </menu>
