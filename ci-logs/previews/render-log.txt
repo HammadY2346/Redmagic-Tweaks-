@@ -1,4 +1,14 @@
-43:BUILD SUCCESSFUL in 48s
+53:BUILD SUCCESSFUL in 1m 11s
+
+Welcome to Gradle 8.7!
+
+Here are the highlights of this release:
+ - Compiling and testing with Java 22
+ - Cacheable Groovy script compilation
+ - New methods in lazy collection properties
+
+For more details see https://docs.gradle.org/8.7/release-notes.html
+
 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.7/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
 > Task :app:preBuild UP-TO-DATE
@@ -13,13 +23,13 @@ Daemon will be stopped at the end of the build
 > Task :app:mergePublicDebugResources
 > Task :app:createPublicDebugCompatibleScreenManifests
 > Task :app:extractDeepLinksPublicDebug
+> Task :app:parsePublicDebugLocalResources
 > Task :app:processPublicDebugMainManifest
 > Task :app:processPublicDebugManifest
 > Task :app:prePublicDebugUnitTestBuild UP-TO-DATE
-> Task :app:parsePublicDebugLocalResources
+> Task :app:processPublicDebugManifestForPackage
 > Task :app:javaPreCompilePublicDebugUnitTest
 > Task :app:mergePublicDebugShaders
-> Task :app:processPublicDebugManifestForPackage
 > Task :app:compilePublicDebugShaders NO-SOURCE
 > Task :app:generatePublicDebugAssets UP-TO-DATE
 > Task :app:mergePublicDebugAssets
@@ -39,7 +49,7 @@ Note: Recompile with -Xlint:unchecked for details.
 > Task :app:compilePublicDebugUnitTestJavaWithJavac
 > Task :app:generatePublicDebugUnitTestConfig
 > Task :app:testPublicDebugUnitTest
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1792779524483.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796290515308.json
 
-BUILD SUCCESSFUL in 48s
+BUILD SUCCESSFUL in 1m 11s
 25 actionable tasks: 25 executed
