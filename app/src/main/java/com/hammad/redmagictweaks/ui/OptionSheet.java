@@ -25,6 +25,7 @@ import com.hammad.redmagictweaks.LookPreview;
 import com.hammad.redmagictweaks.Looks;
 import com.hammad.redmagictweaks.Previews;
 import com.hammad.redmagictweaks.R;
+import com.hammad.redmagictweaks.L;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -83,7 +84,13 @@ final class OptionSheet {
         sel = current;
         int[] v = new int[item.feature.choices.length];
         int k = 0;
-        for (int i = 0; i < v.length; i++) if (item.feature.offered(i)) v[k++] = i;
+        boolean chargeSets = com.hammad.redmagictweaks.Features.CHARGE_SET.equals(item.key());
+        for (int i = 0; i < v.length; i++) {
+            if (!item.feature.offered(i)) continue;
+            // charging sets this firmware has no frames for are left out (the current pick always stays listed)
+            if (chargeSets && i != current && !com.hammad.redmagictweaks.ChargeSets.available(a, i)) continue;
+            v[k++] = i;
+        }
         vis = java.util.Arrays.copyOf(v, k);
         provider = Previews.of(item.key());
         frames = Previews.frames(item.key());
@@ -92,10 +99,10 @@ final class OptionSheet {
     void show() {
         final BottomSheetDialog d = new BottomSheetDialog(a);
         View v = LayoutInflater.from(a).inflate(R.layout.sheet_options, null);
-        ((TextView) v.findViewById(R.id.sheet_title)).setText(item.feature.title);
+        ((TextView) v.findViewById(R.id.sheet_title)).setText(L.t(a, item.feature.title));
         TextView sub = v.findViewById(R.id.sheet_sub);
         String hint = Previews.hint(item.key());
-        sub.setText(com.hammad.redmagictweaks.RussianText.t(hint != null ? hint : screenCategory != null || provider != null ? "Tap an option to see it here. Nothing changes until you apply it." : "Nothing changes until you apply it."));
+        sub.setText(L.t(a, hint != null ? hint : screenCategory != null || provider != null ? "Tap an option to see it here. Nothing changes until you apply it." : "Nothing changes until you apply it."));
         preview = v.findViewById(R.id.sheet_preview);
         list = v.findViewById(R.id.sheet_list);
         boolean grid = provider != null;
@@ -114,7 +121,7 @@ final class OptionSheet {
         b.setSkipCollapsed(true);
         b.setState(BottomSheetBehavior.STATE_EXPANDED);
         keepFooterAboveKeyboard(d, v);
-        // the list scrolls inside a sheet that may take most of the screen
+        // the list is the only scrolling view: title and preview stay put, and the sheet drags down only once the list is at its top
         listHeight();
         fitPreview();
         drawPreview();
@@ -125,7 +132,7 @@ final class OptionSheet {
     private boolean imeOpen;
 
     /**
-     * Cancel / Apply stay pinned under the scrolling content (sheet_options.xml). While the keyboard is open (a typed
+     * Cancel / Apply stay pinned under the option list (sheet_options.xml). While the keyboard is open (a typed
      * value or a hex code) the sheet is padded by the part of the keyboard that covers it, so the buttons sit right above
      * the keyboard; the preview shrinks meanwhile.
      */
@@ -237,7 +244,7 @@ final class OptionSheet {
         unit.setText(n.unit == null ? "" : n.unit);
         unit.setTextColor(a.getColor(R.color.text_dim));
         TextView range = new TextView(a);
-        range.setText("Any value from " + n.format(n.min) + " to " + n.format(n.max));
+        range.setText(L.t(a, "Any value from " + n.format(n.min) + " to " + n.format(n.max)));
         range.setTextColor(a.getColor(R.color.text_dim));
         range.setTextSize(12);
         android.widget.LinearLayout row = new android.widget.LinearLayout(a);
@@ -435,7 +442,7 @@ final class OptionSheet {
             View v = h.itemView;
             final int pos = indexAt(row);
             TextView t = v.findViewById(R.id.opt_text);
-            t.setText(label(pos));
+            t.setText(L.t(a, label(pos)));
             if (pos == colorIndex) {
                 android.graphics.drawable.Drawable sw = com.hammad.redmagictweaks.ColorPick.swatch(a, pickedColor(), 18);
                 sw.setBounds(0, 0, Ui.dp(a, 18), Ui.dp(a, 18));
@@ -458,7 +465,7 @@ final class OptionSheet {
         @Override public void onBindViewHolder(@NonNull RecyclerView.ViewHolder h, int row) {
             View v = h.itemView;
             final int pos = indexAt(row);
-            ((TextView) v.findViewById(R.id.label)).setText(label(pos));
+            ((TextView) v.findViewById(R.id.label)).setText(L.t(a, label(pos)));
             MaterialCardView card = v.findViewById(R.id.card);
             boolean on = pos == sel;
             card.setStrokeColor(a.getColor(on ? R.color.accent : R.color.outline));
