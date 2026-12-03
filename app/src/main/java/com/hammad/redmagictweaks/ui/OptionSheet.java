@@ -238,7 +238,7 @@ final class OptionSheet {
         unit.setText(n.unit == null ? "" : n.unit);
         unit.setTextColor(a.getColor(R.color.text_dim));
         TextView range = new TextView(a);
-        range.setText("Any value from " + n.format(n.min) + " to " + n.format(n.max));
+        range.setText(L.t(a, "Any value from " + n.format(n.min) + " to " + n.format(n.max)));
         range.setTextColor(a.getColor(R.color.text_dim));
         range.setTextSize(12);
         android.widget.LinearLayout row = new android.widget.LinearLayout(a);
@@ -436,7 +436,7 @@ final class OptionSheet {
             View v = h.itemView;
             final int pos = indexAt(row);
             TextView t = v.findViewById(R.id.opt_text);
-            t.setText(label(pos));
+            t.setText(L.t(a, label(pos)));
             if (pos == colorIndex) {
                 android.graphics.drawable.Drawable sw = com.hammad.redmagictweaks.ColorPick.swatch(a, pickedColor(), 18);
                 sw.setBounds(0, 0, Ui.dp(a, 18), Ui.dp(a, 18));
@@ -459,7 +459,7 @@ final class OptionSheet {
         @Override public void onBindViewHolder(@NonNull RecyclerView.ViewHolder h, int row) {
             View v = h.itemView;
             final int pos = indexAt(row);
-            ((TextView) v.findViewById(R.id.label)).setText(label(pos));
+            ((TextView) v.findViewById(R.id.label)).setText(L.t(a, label(pos)));
             MaterialCardView card = v.findViewById(R.id.card);
             boolean on = pos == sel;
             card.setStrokeColor(a.getColor(on ? R.color.accent : R.color.outline));
