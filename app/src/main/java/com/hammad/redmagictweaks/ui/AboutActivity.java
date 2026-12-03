@@ -18,6 +18,7 @@ import com.google.android.material.appbar.MaterialToolbar;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.hammad.redmagictweaks.BuildConfig;
 import com.hammad.redmagictweaks.R;
+import com.hammad.redmagictweaks.L;
 
 import java.io.InputStream;
 
@@ -46,7 +47,7 @@ public class AboutActivity extends BaseActivity {
     @Override protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_about);
-        ((CollapsingToolbarLayout) findViewById(R.id.collapsing)).setTitle("About");
+        ((CollapsingToolbarLayout) findViewById(R.id.collapsing)).setTitle(L.t(this, "About"));
         MaterialToolbar tb = findViewById(R.id.toolbar);
         tb.setNavigationOnClickListener(v -> finish());
         LinearLayout c = findViewById(R.id.content);
@@ -115,7 +116,7 @@ public class AboutActivity extends BaseActivity {
 
     private TextView text(String s, float sp, int color, int weight, int gravity, int topDp) {
         TextView t = new TextView(this);
-        t.setText(s);
+        t.setText(L.t(this, s));
         t.setTextSize(sp);
         t.setTextColor(getColor(color));
         t.setGravity(gravity);

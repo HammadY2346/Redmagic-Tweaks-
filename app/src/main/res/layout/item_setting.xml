@@ -34,7 +34,7 @@
     </LinearLayout>
     <ImageView android:id="@+id/info" android:layout_width="40dp" android:layout_height="40dp"
         android:background="?attr/selectableItemBackgroundBorderless" android:padding="10dp"
-        android:alpha="0.55" android:src="@drawable/ic_info_outline" android:contentDescription="What it does" />
+        android:alpha="0.55" android:src="@drawable/ic_info_outline" android:contentDescription="@string/loc_1564" />
     <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/toggle"
         android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp"
         android:visibility="gone" />

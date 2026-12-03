@@ -25,6 +25,7 @@ import com.google.android.material.button.MaterialButton;
 import com.google.android.material.button.MaterialButtonToggleGroup;
 import com.hammad.redmagictweaks.ColorPick;
 import com.hammad.redmagictweaks.R;
+import com.hammad.redmagictweaks.L;
 import com.hammad.redmagictweaks.UiPrefs;
 
 /**
@@ -122,7 +123,7 @@ final class ColorPanel extends LinearLayout {
         row.setGravity(Gravity.CENTER_VERTICAL);
         row.setPadding(0, Ui.dp(c, 6), 0, 0);
         TextView label = new TextView(c);
-        label.setText("Hex");
+        label.setText(L.t(c, "Hex"));
         label.setTextColor(c.getColor(R.color.text_dim));
         hex = new EditText(c);
         hex.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS | InputType.TYPE_TEXT_FLAG_CAP_CHARACTERS);
@@ -164,7 +165,7 @@ final class ColorPanel extends LinearLayout {
 
     private static MaterialButton outlined(Context c, String text) {
         MaterialButton b = new MaterialButton(c, null, com.google.android.material.R.attr.materialButtonOutlinedStyle);
-        b.setText(text);
+        b.setText(L.t(c, text));
         b.setAllCaps(false);
         return b;
     }
@@ -176,7 +177,7 @@ final class ColorPanel extends LinearLayout {
         View sw = new View(c);
         box.addView(sw, new LayoutParams(Ui.dp(c, 26), Ui.dp(c, 26)));
         TextView t = new TextView(c);
-        t.setText(text);
+        t.setText(L.t(c, text));
         t.setTextColor(c.getColor(R.color.text));
         t.setPadding(Ui.dp(c, 8), 0, 0, 0);
         box.addView(t);
@@ -203,7 +204,7 @@ final class ColorPanel extends LinearLayout {
         for (int col : UiPrefs.recentColors(c)) { strip.addView(chip(c, allowAlpha ? col : col | 0xFF000000, false)); n++; }
         if (n == 0) return;
         TextView t = new TextView(c);
-        t.setText("Wallpaper colours and your recent colours");
+        t.setText(L.t(c, "Wallpaper colours and your recent colours"));
         t.setTextColor(c.getColor(R.color.text_dim));
         t.setTextSize(12);
         t.setPadding(0, Ui.dp(c, 8), 0, Ui.dp(c, 2));

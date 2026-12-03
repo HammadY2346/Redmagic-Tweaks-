@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <item android:id="@+id/action_advanced" android:title="Show advanced settings" android:checkable="true" app:showAsAction="never" />
-    <item android:id="@+id/action_detailed" android:title="Detailed mode (show descriptions)" android:checkable="true" app:showAsAction="never" />
-    <item android:id="@+id/action_oneui_home" android:title="I use One UI Home (hide stock launcher &amp; recents)" android:checkable="true" app:showAsAction="never" />
-    <item android:id="@+id/action_new_badges" android:title="NEW badges…" app:showAsAction="never" />
-    <item android:id="@+id/action_export_icons" android:title="Export app icons (for a theme)" app:showAsAction="never" />
-    <item android:id="@+id/action_global" android:title="Global tweaks only (hide China-only)" android:checkable="true" app:showAsAction="never" />
-    <item android:id="@+id/action_restart_sysui" android:title="Restart System UI" app:showAsAction="never" />
-    <item android:id="@+id/action_restart_all" android:title="Restart all tweaked apps" app:showAsAction="never" />
-    <item android:id="@+id/action_soft_reboot" android:title="Soft reboot" app:showAsAction="never" />
-    <item android:id="@+id/action_reboot" android:title="Reboot" app:showAsAction="never" />
-    <item android:id="@+id/action_reset_all" android:title="Reset all settings…" app:showAsAction="never" />
-    <item android:id="@+id/action_setup" android:title="Setup guide" app:showAsAction="never" />
+    <item android:id="@+id/action_language" android:title="@string/loc_1628" app:showAsAction="never" />
+    <item android:id="@+id/action_advanced" android:title="@string/loc_1279" android:checkable="true" app:showAsAction="never" />
+    <item android:id="@+id/action_detailed" android:title="@string/loc_0479" android:checkable="true" app:showAsAction="never" />
+    <item android:id="@+id/action_oneui_home" android:title="@string/loc_0744" android:checkable="true" app:showAsAction="never" />
+    <item android:id="@+id/action_new_badges" android:title="@string/loc_0906" app:showAsAction="never" />
+    <item android:id="@+id/action_export_icons" android:title="@string/loc_0531" app:showAsAction="never" />
+    <item android:id="@+id/action_global" android:title="@string/loc_0629" android:checkable="true" app:showAsAction="never" />
+    <item android:id="@+id/action_restart_sysui" android:title="@string/loc_1175" app:showAsAction="never" />
+    <item android:id="@+id/action_restart_all" android:title="@string/loc_1178" app:showAsAction="never" />
+    <item android:id="@+id/action_soft_reboot" android:title="@string/loc_1340" app:showAsAction="never" />
+    <item android:id="@+id/action_reboot" android:title="@string/loc_1101" app:showAsAction="never" />
+    <item android:id="@+id/action_reset_all" android:title="@string/loc_1167" app:showAsAction="never" />
+    <item android:id="@+id/action_setup" android:title="@string/loc_1267" app:showAsAction="never" />
 </menu>

@@ -31,7 +31,7 @@
             android:layout_width="match_parent" android:layout_height="64dp"
             android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingBottom="8dp"
             android:scaleType="fitCenter" android:visibility="gone"
-            android:contentDescription="Preview, tap to scroll up" />
+            android:contentDescription="@string/loc_1093" />
     </com.google.android.material.appbar.AppBarLayout>
 
     <androidx.recyclerview.widget.RecyclerView
