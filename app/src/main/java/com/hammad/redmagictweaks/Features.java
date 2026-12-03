@@ -73,6 +73,7 @@ public final class Features {
     public static final String GAME_UNFREEZE = "game_unfreeze";
     public static final String GAME_MACRO_ANY = "game_macro_any";
     public static final String GAME_EQ_ANY = "game_eq_any";
+    public static final String GAME_ALL_PLUGINS = "game_all_plugins";
     public static final String GAME_COMBO_SPEED = "game_combo_speed";
     public static final String GAME_TGK_ALL = "game_tgk_link_all";
     public static final String GAME_SR_COEXIST = "game_sr_coexist";
@@ -273,6 +274,7 @@ public final class Features {
         new Feature(GAME_UNFREEZE, "Game Assist in every app", "Shoulder keys, plugins and the in-game panel work in any app, not just whitelisted games. Restart Game Assist after changing."),
         new Feature(GAME_MACRO_ANY, "Macros and combos in any game", "Removes the macro / one-key combo blacklist."),
         new Feature(GAME_EQ_ANY, "All plugins in unsupported games (experimental)", "Forces Game Space / Game Assist plugin eligibility checks on and adds plugin IDs discovered from the firmware PluginConfig catalogue to the in-game plugin list, including the Equalizer. Plugin availability still depends on the plugin being installed in this ROM. Restart Game Space and Game Assist after changing."),
+        new Feature(GAME_ALL_PLUGINS, "Every plugin in every game", "Allows every plugin for every game and adds plugin IDs discovered in the firmware catalogue when the ROM hides them. Each plugin keeps its own on/off switch. Unsupported plugins may appear but may not function on this ROM or in every game. Restart Game Assist after changing."),
         new Feature(GAME_COMBO_SPEED, "Combo playback speed control", "Enables the hidden playback-speed option for recorded combos."),
         new Feature(GAME_TGK_ALL, "Trigger-key linkage everywhere", "Shoulder-trigger key mapping is never disabled per game."),
         new Feature(GAME_SR_BALANCE, "Superior picture quality in Balance mode", "Lets Super Resolution / superior picture quality be enabled while in Balance or Power-saving mode instead of demanding Rise mode."),
