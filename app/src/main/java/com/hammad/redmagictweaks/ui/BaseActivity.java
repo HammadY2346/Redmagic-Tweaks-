@@ -76,7 +76,7 @@ public abstract class BaseActivity extends AppCompatActivity {
     protected void setupOneUiHome(android.view.Menu menu) {
         MenuItem m = menu.findItem(R.id.action_oneui_home);
         if (m == null) return;
-        m.setVisible(true);
+        m.setVisible(!com.hammad.redmagictweaks.FlavorBits.publicBuild());
         m.setChecked(UiPrefs.oneUiHome(this));
         if (com.hammad.redmagictweaks.WhatsNew.isNew(this, MENU_ONE_UI_HOME, com.hammad.redmagictweaks.WhatsNew.since(MENU_ONE_UI_HOME)))
             m.setTitle(com.hammad.redmagictweaks.WhatsNew.withPill(this, m.getTitle(), "NEW"));
