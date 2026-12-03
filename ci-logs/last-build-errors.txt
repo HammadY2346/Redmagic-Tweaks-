@@ -1,42 +1,50 @@
-42:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/GameAssistHooks.java:292: error: cannot find symbol
-47:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/CategoryActivity.java:307: error: method show in class IconPackPicker cannot be applied to given types;
-53:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:66: error: cannot find symbol
-58:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:66: error: cannot find symbol
-63:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:80: error: package com.hammad.redmagictweaks.IconZip does not exist
-66:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:80: error: cannot find symbol
-71:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:81: error: cannot find symbol
-76:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:83: error: cannot find symbol
-81:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:85: error: cannot find symbol
-86:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:89: error: cannot find symbol
-91:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:89: error: cannot find symbol
-96:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:98: error: cannot find symbol
-101:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:111: error: cannot find symbol
-106:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:121: error: cannot find symbol
-111:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:122: error: cannot find symbol
-116:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/AboutActivity.java:59: error: cannot find symbol
-121:Note: Some input files use or override a deprecated API.
-122:Note: Recompile with -Xlint:deprecation for details.
-123:Note: /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/ThemeStoreHooks.java uses unchecked or unsafe operations.
-124:Note: Recompile with -Xlint:unchecked for details.
-127:> Task :app:compilePublicReleaseJavaWithJavac FAILED
-132:* What went wrong:
-140:BUILD FAILED in 1m 11s
+43:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/GameAssistHooks.java:292: error: cannot find symbol
+48:/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/AboutActivity.java:59: error: cannot find symbol
+53:Note: Some input files use or override a deprecated API.
+54:Note: Recompile with -Xlint:deprecation for details.
+55:Note: /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/ThemeStoreHooks.java uses unchecked or unsafe operations.
+56:Note: Recompile with -Xlint:unchecked for details.
+59:> Task :app:compilePublicReleaseJavaWithJavac FAILED
+64:* What went wrong:
+72:BUILD FAILED in 1m 31s
+
+Welcome to Gradle 8.7!
+
+Here are the highlights of this release:
+ - Compiling and testing with Java 22
+ - Cacheable Groovy script compilation
+ - New methods in lazy collection properties
+
+For more details see https://docs.gradle.org/8.7/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.7/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :app:prePublicReleaseBuild UP-TO-DATE
+> Task :app:generatePublicReleaseBuildConfig
+> Task :app:javaPreCompilePublicRelease
+> Task :app:checkPublicReleaseAarMetadata
+> Task :app:generatePublicReleaseResValues
+> Task :app:mapPublicReleaseSourceSetPaths
+> Task :app:generatePublicReleaseResources
+> Task :app:packagePublicReleaseResources
 > Task :app:mergePublicReleaseResources
 > Task :app:createPublicReleaseCompatibleScreenManifests
 > Task :app:extractDeepLinksPublicRelease
-> Task :app:processPublicReleaseMainManifest
 > Task :app:parsePublicReleaseLocalResources
+> Task :app:processPublicReleaseMainManifest
 > Task :app:processPublicReleaseManifest
 > Task :app:extractProguardFiles
 > Task :app:mergePublicReleaseJniLibFolders
 > Task :app:mergePublicReleaseNativeLibs NO-SOURCE
+> Task :app:processPublicReleaseManifestForPackage
 > Task :app:stripPublicReleaseDebugSymbols NO-SOURCE
 > Task :app:extractPublicReleaseNativeSymbolTables NO-SOURCE
 > Task :app:mergePublicReleaseNativeDebugMetadata NO-SOURCE
-> Task :app:processPublicReleaseManifestForPackage
-> Task :app:checkPublicReleaseDuplicateClasses
 > Task :app:desugarPublicReleaseFileDependencies
 > Task :app:mergePublicReleaseStartupProfile
+> Task :app:checkPublicReleaseDuplicateClasses
+> Task :app:mergePublicReleaseArtProfile
 > Task :app:processPublicReleaseResources
 > Task :app:mergeExtDexPublicRelease
 
@@ -46,75 +54,6 @@
                                     ^
   symbol:   variable GAME_ALL_PLUGINS
   location: class Features
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/CategoryActivity.java:307: error: method show in class IconPackPicker cannot be applied to given types;
-        } else if (Features.LAUNCHER_ICON_PACK.equals(f.key)) IconPackPicker.show(this, this::refresh);
-                                                                            ^
-  required: Activity,Runnable,Runnable
-  found:    CategoryActivity,this::refresh
-  reason: actual and formal argument lists differ in length
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:66: error: cannot find symbol
-        if (com.hammad.redmagictweaks.IconZip.isZipValue(pkg)) return com.hammad.redmagictweaks.IconZip.label(c);
-                                     ^
-  symbol:   class IconZip
-  location: package com.hammad.redmagictweaks
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:66: error: cannot find symbol
-        if (com.hammad.redmagictweaks.IconZip.isZipValue(pkg)) return com.hammad.redmagictweaks.IconZip.label(c);
-                                                                                               ^
-  symbol:   class IconZip
-  location: package com.hammad.redmagictweaks
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:80: error: package com.hammad.redmagictweaks.IconZip does not exist
-        com.hammad.redmagictweaks.IconZip.Meta zm = pickZip == null ? null : com.hammad.redmagictweaks.IconZip.meta(a);
-                                         ^
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:80: error: cannot find symbol
-        com.hammad.redmagictweaks.IconZip.Meta zm = pickZip == null ? null : com.hammad.redmagictweaks.IconZip.meta(a);
-                                                                                                      ^
-  symbol:   class IconZip
-  location: package com.hammad.redmagictweaks
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:81: error: cannot find symbol
-        String fromPreset = zm == null ? null : com.hammad.redmagictweaks.IconZip.presetOf(a);
-                                                                         ^
-  symbol:   class IconZip
-  location: package com.hammad.redmagictweaks
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:83: error: cannot find symbol
-        boolean zipOn = com.hammad.redmagictweaks.IconZip.isZipValue(cur0);
-                                                 ^
-  symbol:   class IconZip
-  location: package com.hammad.redmagictweaks
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:85: error: cannot find symbol
-        if (pickZip != null) for (Map.Entry<String, String> e : com.hammad.redmagictweaks.IconZip.presets(a).entrySet()) {
-                                                                                         ^
-  symbol:   class IconZip
-  location: package com.hammad.redmagictweaks
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:89: error: cannot find symbol
-        if (zm != null && fromPreset == null) { pkgs.add(com.hammad.redmagictweaks.IconZip.PREFIX + zm.version); names.add(com.hammad.redmagictweaks.IconZip.label(a)); }
-                                                                                  ^
-  symbol:   class IconZip
-  location: package com.hammad.redmagictweaks
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:89: error: cannot find symbol
-        if (zm != null && fromPreset == null) { pkgs.add(com.hammad.redmagictweaks.IconZip.PREFIX + zm.version); names.add(com.hammad.redmagictweaks.IconZip.label(a)); }
-                                                                                                                                                    ^
-  symbol:   class IconZip
-  location: package com.hammad.redmagictweaks
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:98: error: cannot find symbol
-        if (packs.isEmpty() && zm == null && (pickZip == null || com.hammad.redmagictweaks.IconZip.presets(a).isEmpty())) b.setMessage(L.t(a, pickZip == null
-                                                                                          ^
-  symbol:   class IconZip
-  location: package com.hammad.redmagictweaks
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:111: error: cannot find symbol
-                    String err = com.hammad.redmagictweaks.IconZip.applyPreset(a, id);
-                                                          ^
-  symbol:   class IconZip
-  location: package com.hammad.redmagictweaks
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:121: error: cannot find symbol
-                boolean wasOn = com.hammad.redmagictweaks.IconZip.isZipValue(Prefs.str(a, Features.LAUNCHER_ICON_PACK));
-                                                         ^
-  symbol:   class IconZip
-  location: package com.hammad.redmagictweaks
-/home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/IconPackPicker.java:122: error: cannot find symbol
-                com.hammad.redmagictweaks.IconZip.remove(a);
-                                         ^
-  symbol:   class IconZip
-  location: package com.hammad.redmagictweaks
 /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/ui/AboutActivity.java:59: error: cannot find symbol
         icon.setImageResource(com.hammad.redmagictweaks.FlavorBits.appIconRes(this));
                                                                   ^
@@ -124,10 +63,10 @@ Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: /home/runner/work/Redmagic-Tweaks-/Redmagic-Tweaks-/app/src/main/java/com/hammad/redmagictweaks/xposed/ThemeStoreHooks.java uses unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-16 errors
+2 errors
 
 > Task :app:compilePublicReleaseJavaWithJavac FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796287772141.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796287772777.json
 
 FAILURE: Build failed with an exception.
 
@@ -139,5 +78,5 @@ Execution failed for task ':app:compilePublicReleaseJavaWithJavac'.
 > Run with --info option to get more log output.
 > Run with --scan to get full insights.
 
-BUILD FAILED in 1m 11s
-22 actionable tasks: 22 executed
+BUILD FAILED in 1m 31s
+23 actionable tasks: 23 executed
