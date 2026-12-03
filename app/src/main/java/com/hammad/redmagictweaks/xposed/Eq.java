@@ -12,47 +12,48 @@ import java.util.Map;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-/** Runtime plugin-ID discovery for the firmware's Game Assist PluginConfig catalogue. */
+/** Runtime discovery of plugin IDs declared by the firmware's Game Assist PluginConfig. */
 final class Eq {
     private Eq() {}
-    static final String SOUND = "sound_effect";
-    private static final Pattern KEY = Pattern.compile("(^|_)(eq|equalizer|sound|audio|effect|effects|dts)(_|$)");
+
+    private static final String SOUND = "sound_effect";
+    private static final Pattern AUDIO_KEY = Pattern.compile("(^|_)(eq|equalizer|sound|audio|effect|effects|dts)(_|$)");
     private static final Pattern JSON_KEY = Pattern.compile("\"([A-Za-z0-9_]+)\"\\s*:");
     private static final Pattern ID = Pattern.compile("[a-z][a-z0-9_]{2,39}");
     private static final java.util.Set<String> NOT_IDS = new java.util.HashSet<>(java.util.Arrays.asList(
             "true", "false", "null", "none", "default", "enabled", "disabled", "plugin", "plugins",
             "success", "failure", "unknown", "visible", "hidden", "on", "off"));
 
-    static boolean isEq(String id) {
-        if (id == null) return false;
-        String s = id.toLowerCase(Locale.ROOT);
-        return SOUND.equals(s) || KEY.matcher(s).find();
+    static boolean isAudioFlag(String key) {
+        if (key == null) return false;
+        String value = key.toLowerCase(Locale.ROOT);
+        return SOUND.equals(value) || AUDIO_KEY.matcher(value).find();
     }
 
-    /**
-     * Preserve the ROM's own entries, then append IDs found only in fields that look
-     * like plugin/catalogue declarations. Do not scrape every static String in the
-     * class: unrelated constants can look like IDs and create broken plugin tiles.
-     */
-    static List<String> withEq(List<?> current, Class<?> config) {
+    /** Preserve the ROM's own entries, then append IDs from fields that look like plugin declarations. */
+    static List<String> withAllPlugins(List<?> current, Class<?> config) {
         List<String> out = new ArrayList<>(current == null ? 8 : current.size() + 8);
-        if (current != null) for (Object o : current) {
-            String value = String.valueOf(o);
-            if (!out.contains(value)) out.add(value);
+        if (current != null) {
+            for (Object item : current) {
+                if (item == null) continue;
+                String value = String.valueOf(item);
+                if (!out.contains(value)) out.add(value);
+            }
         }
 
         LinkedHashSet<String> ids = new LinkedHashSet<>();
+        // The sound/effects plugin is hidden from the default catalogue on some firmware builds.
         ids.add(SOUND);
         if (config != null) {
-            for (Field f : config.getDeclaredFields()) {
-                if (!Modifier.isStatic(f.getModifiers()) || f.isSynthetic()) continue;
-                String name = f.getName().toLowerCase(Locale.ROOT);
+            for (Field field : config.getDeclaredFields()) {
+                if (!Modifier.isStatic(field.getModifiers()) || field.isSynthetic()) continue;
+                String name = field.getName().toLowerCase(Locale.ROOT);
                 boolean catalogueField = name.contains("plugin") || name.contains("catalog")
                         || name.contains("feature") || name.endsWith("_ids") || name.endsWith("ids");
                 if (!catalogueField) continue;
                 try {
-                    f.setAccessible(true);
-                    collect(f.get(null), ids, true);
+                    field.setAccessible(true);
+                    collect(field.get(null), ids, true);
                 } catch (Throwable ignored) { }
             }
         }
@@ -66,16 +67,19 @@ final class Eq {
         if (value == null) return;
         if (value instanceof String) {
             String s = ((String) value).trim();
-            Matcher m = JSON_KEY.matcher(s);
-            while (m.find()) add(m.group(1), ids);
-            if (allowScalar && m.reset().find() == false) add(s, ids);
+            Matcher matcher = JSON_KEY.matcher(s);
+            boolean foundJsonKey = false;
+            while (matcher.find()) {
+                foundJsonKey = true;
+                add(matcher.group(1), ids);
+            }
+            if (allowScalar && !foundJsonKey) add(s, ids);
             return;
         }
         if (value instanceof Map) {
-            Map<?, ?> map = (Map<?, ?>) value;
-            for (Map.Entry<?, ?> e : map.entrySet()) {
-                collect(e.getKey(), ids, true);
-                collect(e.getValue(), ids, true);
+            for (Map.Entry<?, ?> entry : ((Map<?, ?>) value).entrySet()) {
+                collect(entry.getKey(), ids, true);
+                collect(entry.getValue(), ids, true);
             }
             return;
         }
@@ -85,8 +89,8 @@ final class Eq {
         }
         Class<?> type = value.getClass();
         if (type.isArray()) {
-            int n = Array.getLength(value);
-            for (int i = 0; i < n; i++) collect(Array.get(value, i), ids, true);
+            int length = Array.getLength(value);
+            for (int i = 0; i < length; i++) collect(Array.get(value, i), ids, true);
         }
     }
 
