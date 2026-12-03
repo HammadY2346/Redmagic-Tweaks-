@@ -1,38 +1,1667 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="language">Язык приложения</string>
-    <string name="menu_advanced">Показывать расширенные настройки</string>
-    <string name="menu_detailed">Подробный режим (показывать описания)</string>
-    <string name="menu_oneui_home">Использую One UI Home (скрыть стандартный лаунчер и недавние приложения)</string>
-    <string name="menu_new_badges">Метки NEW…</string>
-    <string name="menu_export_icons">Экспорт значков приложений (для темы)</string>
-    <string name="menu_global">Только глобальные твики (скрыть функции для Китая)</string>
-    <string name="menu_restart_sysui">Перезапустить System UI</string>
-    <string name="menu_restart_all">Перезапустить все изменённые приложения</string>
-    <string name="menu_soft_reboot">Мягкая перезагрузка</string>
-    <string name="menu_reboot">Перезагрузка</string>
-    <string name="menu_reset_all">Сбросить все настройки…</string>
-    <string name="menu_setup">Руководство по настройке</string>
-    <string name="menu_reset_page">Сбросить эту страницу…</string>
-    <string name="language_system">Как в системе</string>
-    <string name="language_english">Английский</string>
-    <string name="language_russian">Русский</string>
-    <string name="xposed_description">Оформление One UI 8 и твики для смартфонов REDMAGIC (NX789J, RedMagic OS 11): строка состояния, Центр управления, экран блокировки, лаунчер и недавние приложения, Игровое пространство, анимации зарядки и отпечатка пальца.</string>
+    <string name="loc_0000" formatted="false">\n\nЕсли знаете, какой твик виноват, сначала отключите его, затем включите их снова.</string>
+    <string name="loc_0001" formatted="false">\nВключите </string>
+    <string name="loc_0002" formatted="false">\nПеренастроенные приложения подхватят это после перезагрузки.</string>
+    <string name="loc_0003" formatted="false">\nФайл настроек ещё не доступен перенастроенным приложениям: перезагрузите телефон один раз.</string>
+    <string name="loc_0004" formatted="false"> % по вертикали</string>
+    <string name="loc_0005" formatted="false"> % по вертикали относительно «Во весь экран»</string>
+    <string name="loc_0006" formatted="false"> % шире (HUD тоже)</string>
+    <string name="loc_0007" formatted="false"> (Перезапуск обновит только </string>
+    <string name="loc_0008" formatted="false"> (веер Wi-Fi и полоски сигнала с приглушёнными пустыми уровнями, также Wi-Fi без интернета, отсутствие мобильных данных и роуминг). Значки без аналога в наборе остаются стандартными. Применится при следующей перерисовке: опустите шторку или перезапустите System UI.</string>
+    <string name="loc_0009" formatted="false"> (не установлен)</string>
+    <string name="loc_0010" formatted="false"> (собственная форма экрана), без полос</string>
+    <string name="loc_0011" formatted="false"> / импортированные наборы)</string>
+    <string name="loc_0012" formatted="false"> Применяется при следующем показе AOD.</string>
+    <string name="loc_0013" formatted="false"> НОВОЕ</string>
+    <string name="loc_0014" formatted="false"> Та же настройка, что в «Внешний вид».</string>
+    <string name="loc_0015" formatted="false"> Samsung One UI служит лишь источником вдохновения для дизайна: файлы Samsung не включены.</string>
+    <string name="loc_0016" formatted="false"> [app] журналирование выключено</string>
+    <string name="loc_0017" formatted="false"> [app] журналирование включено</string>
+    <string name="loc_0018" formatted="false"> [app] всё ещё работает предыдущая сборка: </string>
+    <string name="loc_0019" formatted="false"> [app] система (system_server) всё ещё использует предыдущую сборку: перезагрузите телефон, чтобы загрузить новые игровые и системные твики и твики частоты обновления</string>
+    <string name="loc_0020" formatted="false"> — перезагрузка</string>
+    <string name="loc_0021" formatted="false"> перезапуска для загрузки</string>
+    <string name="loc_0022" formatted="false"> добавляет </string>
+    <string name="loc_0023" formatted="false"> и </string>
+    <string name="loc_0024" formatted="false"> и передаются System UI.</string>
+    <string name="loc_0025" formatted="false"> значков приложений в Download/RMTweaks-app-icons.zip</string>
+    <string name="loc_0026" formatted="false"> применено</string>
+    <string name="loc_0027" formatted="false"> шт., начиная с System Framework). LSPosed может предупредить о системных приложениях — это нормально.</string>
+    <string name="loc_0028" formatted="false"> сборка</string>
+    <string name="loc_0029" formatted="false"> изм. — перезагрузки</string>
+    <string name="loc_0030" formatted="false"> изм. требуют: </string>
+    <string name="loc_0031" formatted="false"> изм. требуют перезагрузки</string>
+    <string name="loc_0032" formatted="false"> записей · что сделал каждый хук, по приложениям</string>
+    <string name="loc_0033" formatted="false"> параметр тонкой настройки скрыт</string>
+    <string name="loc_0034" formatted="false"> параметр(ов) тонкой настройки скрыто</string>
+    <string name="loc_0035" formatted="false"> кадр(ов)</string>
+    <string name="loc_0036" formatted="false"> кадр(ов) импортировано</string>
+    <string name="loc_0037" formatted="false"> игр</string>
+    <string name="loc_0038" formatted="false"> придаёт вашему REDMAGIC вид One UI 8 и добавляет </string>
+    <string name="loc_0039" formatted="false">. Чтобы показать, откройте Меню › Показать расширенные настройки.</string>
+    <string name="loc_0040" formatted="false"> в LSPosed, отметьте все приложения в его области и перезагрузите телефон.</string>
+    <string name="loc_0041" formatted="false"> создан и протестирован на REDMAGIC 10S Pro (NX789J). На </string>
+    <string name="loc_0042" formatted="false"> строк\n</string>
+    <string name="loc_0043" formatted="false"> — журнал</string>
+    <string name="loc_0044" formatted="false"> журнал, </string>
+    <string name="loc_0045" formatted="false"> требуют</string>
+    <string name="loc_0046" formatted="false"> требует</string>
+    <string name="loc_0047" formatted="false"> вкл. из </string>
+    <string name="loc_0048" formatted="false"> сохранено</string>
+    <string name="loc_0049" formatted="false"> сохранённых профилей</string>
+    <string name="loc_0050" formatted="false">» или папка, импортированная ниже. «Нет» ничего не показывает там, где был бы стандартный эффект.</string>
+    <string name="loc_0051" formatted="false"> настроек · </string>
+    <string name="loc_0052" formatted="false"> настроек · нажмите на картинку, чтобы увидеть все экраны</string>
+    <string name="loc_0053" formatted="false"> настроек)</string>
+    <string name="loc_0054" formatted="false"> некоторые твики могут не работать; в логах видно, какие из них нашли свою цель.</string>
+    <string name="loc_0055" formatted="false"> до </string>
+    <string name="loc_0056" formatted="false"> (перезапуск)</string>
+    <string name="loc_0057" formatted="false">.</string>
+    <string name="loc_0058" formatted="false">» к стандартным настройкам?</string>
+    <string name="loc_0059" formatted="false"> твиков</string>
+    <string name="loc_0060" formatted="false"> твиков для вашего REDMAGIC. Два шага — и готово.</string>
+    <string name="loc_0061" formatted="false"> твиков. Три шага — и готово.</string>
+    <string name="loc_0062" formatted="false"> относительно «Во весь экран», та же ширина</string>
+    <string name="loc_0063" formatted="false"> · Пульсирующее кольцо</string>
+    <string name="loc_0064" formatted="false"> · Линии сканирования</string>
+    <string name="loc_0065" formatted="false"> · загрузочная анимация) </string>
+    <string name="loc_0066" formatted="false"> · все, чьи наработки здесь использованы</string>
+    <string name="loc_0067" formatted="false">&quot; применено</string>
+    <string name="loc_0068" formatted="false">» перед этим</string>
+    <string name="loc_0069" formatted="false">&quot;, так что можно вернуться.</string>
+    <string name="loc_0070" formatted="false">«One UI 8» перестраивает страницу Центра управления как панель Samsung: маленькие часы с кнопками Изменить / Питание / Настройки, Wi-Fi и Bluetooth в виде двух капсул (остальные большие плитки переходят к круглым), круглые плитки на матовой карточке, яркость и громкость в виде полос One UI 8 с кнопками тёмной темы и режима звука, медиакарточка (Воспроизвести музыку + Вывод звука) и четыре капсулы-ярлыка (Device Center, Трансляция экрана, Режимы, Поделиться). Только в портретной ориентации; в ландшафтной остаётся стандартная страница. Сочетайте с отделкой плиток «One UI 8 (white on)» и стилями ползунков One UI 8 или используйте пресет One UI. Перезапустите System UI.</string>
+    <string name="loc_0071" formatted="false">Клип %.1f с</string>
+    <string name="loc_0072" formatted="false">Видео %.1f с</string>
+    <string name="loc_0073" formatted="false">Включено: %1$d из %2$d</string>
+    <string name="loc_0074" formatted="false">%s (значков: %d)</string>
+    <string name="loc_0075" formatted="false">, 1 — перезагрузка</string>
+    <string name="loc_0076" formatted="false">, 1 изменение — перезагрузки</string>
+    <string name="loc_0077" formatted="false">, чёрные полосы по бокам</string>
+    <string name="loc_0078" formatted="false">, та же ширина, без растяжения</string>
+    <string name="loc_0079" formatted="false">, растянуто до </string>
+    <string name="loc_0080" formatted="false">, включите модуль и отметьте все приложения в его области действия (</string>
+    <string name="loc_0081" formatted="false">», но она выключена, поэтому пока ничего не изменится.</string>
+    <string name="loc_0082" formatted="false">1 изменение требует: </string>
+    <string name="loc_0083" formatted="false">1 изменение требует перезагрузки</string>
+    <string name="loc_0084" formatted="false">На 1 dp ниже</string>
+    <string name="loc_0085" formatted="false">На 1 dp выше</string>
+    <string name="loc_0086" formatted="false">1 игра</string>
+    <string name="loc_0087" formatted="false">1 строка</string>
+    <string name="loc_0088" formatted="false">1 минута</string>
+    <string name="loc_0089" formatted="false">1 ряд</string>
+    <string name="loc_0090" formatted="false">1 секунда</string>
+    <string name="loc_0091" formatted="false">10 секунд</string>
+    <string name="loc_0092" formatted="false">Влево на 10°</string>
+    <string name="loc_0093" formatted="false">Вправо на 10°</string>
+    <string name="loc_0094" formatted="false">10× быстрее</string>
+    <string name="loc_0095" formatted="false">На 12 dp больше</string>
+    <string name="loc_0096" formatted="false">12 секунд</string>
+    <string name="loc_0097" formatted="false">15 секунд</string>
+    <string name="loc_0098" formatted="false">Влево на 15°</string>
+    <string name="loc_0099" formatted="false">Вправо на 15°</string>
+    <string name="loc_0100" formatted="false">На 16 dp больше</string>
+    <string name="loc_0101" formatted="false">16 ms на кадр (60 fps)</string>
+    <string name="loc_0102" formatted="false">16:10, растянуто на весь экран</string>
+    <string name="loc_0103" formatted="false">16:9, растянуто на весь экран</string>
+    <string name="loc_0104" formatted="false">2 столбца</string>
+    <string name="loc_0105" formatted="false">На 2 dp ближе к краям</string>
+    <string name="loc_0106" formatted="false">Вниз на 2 dp</string>
+    <string name="loc_0107" formatted="false">Влево на 2 dp</string>
+    <string name="loc_0108" formatted="false">Вправо на 2 dp</string>
+    <string name="loc_0109" formatted="false">Вверх на 2 dp</string>
+    <string name="loc_0110" formatted="false">2 больших плитки в одном ряду</string>
+    <string name="loc_0111" formatted="false">2 строки</string>
+    <string name="loc_0112" formatted="false">2 ряда</string>
+    <string name="loc_0113" formatted="false">2 секунды</string>
+    <string name="loc_0114" formatted="false">Значки приложений 2 × 2 или 3 × 3 на плитке либо один большой значок первого приложения со счётчиком приложений.</string>
+    <string name="loc_0115" formatted="false">20 с</string>
+    <string name="loc_0116" formatted="false">20 секунд</string>
+    <string name="loc_0117" formatted="false">Влево на 20°</string>
+    <string name="loc_0118" formatted="false">Вправо на 20°</string>
+    <string name="loc_0119" formatted="false">2:1, растянуто на весь экран</string>
+    <string name="loc_0120" formatted="false">2× быстрее</string>
+    <string name="loc_0121" formatted="false">3 столбца</string>
+    <string name="loc_0122" formatted="false">3 строки</string>
+    <string name="loc_0123" formatted="false">3 новых сообщения</string>
+    <string name="loc_0124" formatted="false">3 ряда</string>
+    <string name="loc_0125" formatted="false">3 секунды</string>
+    <string name="loc_0126" formatted="false">30 с</string>
+    <string name="loc_0127" formatted="false">33 ms на кадр (30 fps)</string>
+    <string name="loc_0128" formatted="false">3:2, растянуто на весь экран</string>
+    <string name="loc_0129" formatted="false">3× быстрее</string>
+    <string name="loc_0130" formatted="false">4 столбца</string>
+    <string name="loc_0131" formatted="false">На 4 dp ближе к краям</string>
+    <string name="loc_0132" formatted="false">Вниз на 4 dp</string>
+    <string name="loc_0133" formatted="false">Влево на 4 dp</string>
+    <string name="loc_0134" formatted="false">На 4 dp больше</string>
+    <string name="loc_0135" formatted="false">Вправо на 4 dp</string>
+    <string name="loc_0136" formatted="false">Вверх на 4 dp</string>
+    <string name="loc_0137" formatted="false">4 большие плитки в столбец</string>
+    <string name="loc_0138" formatted="false">4 ряда</string>
+    <string name="loc_0139" formatted="false">5 столбцов</string>
+    <string name="loc_0140" formatted="false">5 рядов</string>
+    <string name="loc_0141" formatted="false">5 с</string>
+    <string name="loc_0142" formatted="false">5 секунд</string>
+    <string name="loc_0143" formatted="false">50 ms на кадр (20 fps)</string>
+    <string name="loc_0144" formatted="false">Влево на 5°</string>
+    <string name="loc_0145" formatted="false">Вправо на 5°</string>
+    <string name="loc_0146" formatted="false">5× быстрее</string>
+    <string name="loc_0147" formatted="false">6 столбцов</string>
+    <string name="loc_0148" formatted="false">Вниз на 6 dp</string>
+    <string name="loc_0149" formatted="false">Влево на 6 dp</string>
+    <string name="loc_0150" formatted="false">Вправо на 6 dp</string>
+    <string name="loc_0151" formatted="false">Вверх на 6 dp</string>
+    <string name="loc_0152" formatted="false">6 больших плиток в три ряда</string>
+    <string name="loc_0153" formatted="false">6 рядов</string>
+    <string name="loc_0154" formatted="false">Вниз на 8 dp</string>
+    <string name="loc_0155" formatted="false">Влево на 8 dp</string>
+    <string name="loc_0156" formatted="false">На 8 dp больше</string>
+    <string name="loc_0157" formatted="false">Вправо на 8 dp</string>
+    <string name="loc_0158" formatted="false">Вверх на 8 dp</string>
+    <string name="loc_0159" formatted="false">8 секунд</string>
+    <string name="loc_0160" formatted="false">; игровым и системным твикам нужна перезагрузка)</string>
+    <string name="loc_0161" formatted="false">Фиксированный цвет индикатора скорости сети вместо автоматического светлого / тёмного оттенка или тот же цвет, что у часов. Применяется при следующем обновлении скорости.</string>
+    <string name="loc_0162" formatted="false">Большая и две малые включённые плитки</string>
+    <string name="loc_0163" formatted="false">Небольшое число (от 0 до 100) вверху шкалы. Работает на панели One UI 8 и на шкале RedMagic. Применится при следующем открытии панели.</string>
+    <string name="loc_0164" formatted="false">Скорость реакции ИИ-триггеров</string>
+    <string name="loc_0165" formatted="false">Яркость AOD</string>
+    <string name="loc_0166" formatted="false">Часы и строки AOD</string>
+    <string name="loc_0167" formatted="false">Цвет часов AOD</string>
+    <string name="loc_0168" formatted="false">Положение часов AOD</string>
+    <string name="loc_0169" formatted="false">Размер часов AOD</string>
+    <string name="loc_0170" formatted="false">Уведомления AOD</string>
+    <string name="loc_0171" formatted="false">Стили AOD, которые обычно скрывают строку даты / времени, всё равно её показывают. После изменения перезапустите System UI.</string>
+    <string name="loc_0172" formatted="false">Видео AOD</string>
+    <string name="loc_0173" formatted="false">Масштаб видео AOD</string>
+    <string name="loc_0174" formatted="false">Видео AOD установлено: оно воспроизведётся при следующем показе AOD</string>
+    <string name="loc_0175" formatted="false">Видео AOD…</string>
+    <string name="loc_0176" formatted="false">О приложении</string>
+    <string name="loc_0177" formatted="false">О приложении и благодарности</string>
+    <string name="loc_0178" formatted="false">Над всеми плитками</string>
+    <string name="loc_0179" formatted="false">Выше стандартного максимума динамики могут искажать звук или быстрее изнашиваться, а громкие наушники могут повредить слух. Повышайте громкость постепенно и выключите усиление, если появится треск.</string>
+    <string name="loc_0180" formatted="false">Acherus, Aurora, Circular, Filled, Gradicon, Kai, Lorn, Nostalgic, OxygenOS, Outline, Plumpy, Pavlova UI, Rounded, Sam, Victor, Xperia (через nubia-ly)</string>
+    <string name="loc_0181" formatted="false">Активен</string>
+    <string name="loc_0182" formatted="false">Добавляет вариант «Custom» с этим соотношением в свободное отображение Game Space, рядом с 4:3, 16:10 и другими. Выберите здесь или введите своё как ширина ÷ высота × 100: 170 — это 17:10, 125 — 5:4, 160 — 16:10. Чем меньше число, тем больше игра показывает сверху и снизу и тем сильнее растягивается в стороны. После изменения перезапустите Game Space (или перезагрузите телефон), затем выберите «Custom» в свободном отображении.</string>
+    <string name="loc_0183" formatted="false">Добавляет в выбор все анимации из прошивки (Chisa, Luo Tianyi, Fighting Buddha, Wuthering Waves, Force Matrix…).</string>
+    <string name="loc_0184" formatted="false">Добавляет страницу состояния батареи из глобальной прошивки в Настройки → Батарея: состояние батареи в %, циклы зарядки, дата производства и первого использования, а также ограничение заряда до 80 % (ZTE_FEATURE_POWER_BATTERY_HEALTH). Если прошивка не сообщает число циклов или состояние, данные считываются из драйвера батареи. Перезапустите приложение «Батарея».</string>
+    <string name="loc_0185" formatted="false">Добавляет дату к часам в строке состояния. Игнорируется, если в разделе «Строка состояния и уведомления» выбран свой «Формат часов в строке состояния».</string>
+    <string name="loc_0186" formatted="false">Добавляет списки тем и экранов блокировки всех коллаборационных изданий (Mora Pink, CAMELLYA, Black Myth: Wukong, GOLDEN SAGA…) в локальные списки рядом с изданием, выбранным в разделе «Тема». Добавляются только пакеты, файлы которых есть на этом телефоне (/system/etc/custom_config/themes) или которые сервер ZTE предлагает для загрузки; остальные пропускаются и записываются в журналы. После изменения принудительно остановите Магазин тем.</string>
+    <string name="loc_0187" formatted="false">Громкость в режиме «Не беспокоить»</string>
+    <string name="loc_0188" formatted="false">Расширенные</string>
+    <string name="loc_0189" formatted="false">Расширенный: тонкая настройка и категория «Дополнительно» показаны</string>
+    <string name="loc_0190" formatted="false">После применения · нажмите на картинку, чтобы увидеть все экраны</string>
+    <string name="loc_0191" formatted="false">После времени</string>
+    <string name="loc_0192" formatted="false">Режим полёта</string>
+    <string name="loc_0193" formatted="false">Bluetooth в режиме полёта</string>
+    <string name="loc_0194" formatted="false">Wi-Fi в режиме полёта</string>
+    <string name="loc_0195" formatted="false">Все</string>
+    <string name="loc_0196" formatted="false">Все приложения (вкл. системные)</string>
+    <string name="loc_0197" formatted="false">Все приложения (не только игры)</string>
+    <string name="loc_0198" formatted="false">Все настройки будут заменены этой раскладкой. Текущие настройки сначала сохраняются как &quot;</string>
+    <string name="loc_0199" formatted="false">Все настройки: настройки только для Китая показаны (с пометкой CN)</string>
+    <string name="loc_0200" formatted="false">Все пользовательские приложения</string>
+    <string name="loc_0201" formatted="false">Любой лаунчер как главный экран</string>
+    <string name="loc_0202" formatted="false">Поворот главного экрана</string>
+    <string name="loc_0203" formatted="false">Касания сквозь наложения</string>
+    <string name="loc_0204" formatted="false">Разрешает скриншоты и запись экрана в приложениях с FLAG_SECURE (банки, стриминг). Приложения не узнают о захвате. Нужна перезагрузка.</string>
+    <string name="loc_0205" formatted="false">Почти чёрный (90 %)</string>
+    <string name="loc_0206" formatted="false">Альтернативный вид значка уровня Wi-Fi в строке состояния (заменяет набор значков для Wi-Fi).</string>
+    <string name="loc_0207" formatted="false">Альтернативный вид полосок мобильного сигнала в строке состояния (заменяет набор значков для сигнала).</string>
+    <string name="loc_0208" formatted="false">Всегда скрывать</string>
+    <string name="loc_0209" formatted="false">Всегда показывать</string>
+    <string name="loc_0210" formatted="false">Всегда показывать дату и время на AOD</string>
+    <string name="loc_0211" formatted="false">Всегда показывать скорость сети</string>
+    <string name="loc_0212" formatted="false">Всегда показывает оценку оставшегося времени работы на странице «Батарея». Перезапустите приложение «Батарея».</string>
+    <string name="loc_0213" formatted="false">Всегда максимум: Super и Ultra на максимальной частоте панели</string>
+    <string name="loc_0214" formatted="false">Always On Display</string>
+    <string name="loc_0215" formatted="false">Янтарный</string>
+    <string name="loc_0216" formatted="false">Стрелочный · минимализм</string>
+    <string name="loc_0217" formatted="false">Стрелочный · цифры</string>
+    <string name="loc_0218" formatted="false">Стрелочный · римские</string>
+    <string name="loc_0219" formatted="false">Android не может прочитать это видео (</string>
+    <string name="loc_0220" formatted="false">Фреймворк Android</string>
+    <string name="loc_0221" formatted="false">Фреймворк Android (две загрузки подряд не завершились)</string>
+    <string name="loc_0222" formatted="false">Набор анимации</string>
+    <string name="loc_0223" formatted="false">Размер анимации</string>
+    <string name="loc_0224" formatted="false">Другой zip-файл…</string>
+    <string name="loc_0225" formatted="false">Любое значение от </string>
+    <string name="loc_0226" formatted="false">Клонирование: любые приложения</string>
+    <string name="loc_0227" formatted="false">Клонирование: без ограничения количества</string>
+    <string name="loc_0228" formatted="false">Меню приложений</string>
+    <string name="loc_0229" formatted="false">Форма значков приложений</string>
+    <string name="loc_0230" formatted="false">Размер значков приложений</string>
+    <string name="loc_0231" formatted="false">Значки приложений</string>
+    <string name="loc_0232" formatted="false">Значки приложений в уведомлениях слева (та же настройка, что в «Значки строки состояния»). Применяется в течение минуты.</string>
+    <string name="loc_0233" formatted="false">Размер подписей приложений</string>
+    <string name="loc_0234" formatted="false">Перезапуск приложения</string>
+    <string name="loc_0235" formatted="false">Применено</string>
+    <string name="loc_0236" formatted="false">Применяется без перезапуска.</string>
+    <string name="loc_0237" formatted="false">Применить</string>
+    <string name="loc_0238" formatted="false">Применить &quot;</string>
+    <string name="loc_0239" formatted="false">Ошибка применения: </string>
+    <string name="loc_0240" formatted="false">Применить эту раскладку</string>
+    <string name="loc_0241" formatted="false">Приложения</string>
+    <string name="loc_0242" formatted="false">Приложений в ряду в открытых папках главного экрана. Перезапустите лаунчер.</string>
+    <string name="loc_0243" formatted="false">Приложения, закреплённые в портретной ориентации, следуют повороту телефона (только пользовательские приложения; тот же механизм, что в Android 16 для больших экранов). Нужна перезагрузка.</string>
+    <string name="loc_0244" formatted="false">Перезапущенные приложения теперь работают в стандартном виде. Твики фреймворка (частота обновления, маленькие окна, усиление громкости…) отключатся после следующей перезагрузки.</string>
+    <string name="loc_0245" formatted="false">Расставляйте приложения в меню сами, а не по алфавиту. Нажмите на полосу с точками (или удерживайте пустое место в меню), чтобы войти в режим правки; удерживайте значок и перетащите его куда угодно (и на другие страницы; задержите у края экрана, чтобы перелистнуть), бросьте на центр другого приложения, чтобы создать папку, или на нижнюю кнопку, чтобы скрыть. Нажмите на папку, чтобы открыть или переименовать её. Работает только с горизонтальным постраничным меню. После изменения перезапустите лаунчер.</string>
+    <string name="loc_0246" formatted="false">Располагает кнопки меню питания в один ряд, в 2 или 3 столбца или вертикальным списком. Работает с кнопками RedMagic и One UI 8. Применится при следующем открытии меню.</string>
+    <string name="loc_0247" formatted="false">Сколько поместится</string>
+    <string name="loc_0248" formatted="false">Не больше 16:10 (узкие полосы по бокам)</string>
+    <string name="loc_0249" formatted="false">Не больше 16:9 (узкие полосы по бокам)</string>
+    <string name="loc_0250" formatted="false">В конце видео AOD</string>
+    <string name="loc_0251" formatted="false">В конце клипа</string>
+    <string name="loc_0252" formatted="false">Приложите журналы (Журналы › Поделиться)</string>
+    <string name="loc_0253" formatted="false">Градиент «Сияние»</string>
+    <string name="loc_0254" formatted="false">Автор: исследование NX789J, модуль и это приложение, работа над One UI 8</string>
+    <string name="loc_0255" formatted="false">Авто</string>
+    <string name="loc_0256" formatted="false">«Авто» следует стилю (One UI 8 = значок по центру, остальные — стандарт). Без стандартной строки кнопки мини-окна, разделения экрана и ⋮ пропадают: нажмите на значок приложения для того же меню. Перезапустите лаунчер.</string>
+    <string name="loc_0257" formatted="false">Авточастота обновления до 165 Hz</string>
+    <string name="loc_0258" formatted="false">Автоматически разрешать отладку по USB</string>
+    <string name="loc_0259" formatted="false">Автокопия (перед последним применением)</string>
+    <string name="loc_0260" formatted="false">Автоповорот</string>
+    <string name="loc_0261" formatted="false">Автоматически (стандарт)</string>
+    <string name="loc_0262" formatted="false">Назад</string>
+    <string name="loc_0263" formatted="false">Вернуть стандартное меню</string>
+    <string name="loc_0264" formatted="false">Вернуть стандартный стиль</string>
+    <string name="loc_0265" formatted="false">Цвет фона плиток папок. «Авто» — полупрозрачная белая плитка; «Прозрачный» показывает только мини-значки. Для отдельной папки можно задать свой: удерживайте папку &gt; Цвет папки…</string>
+    <string name="loc_0266" formatted="false">Резервная копия и восстановление</string>
+    <string name="loc_0267" formatted="false">Черта  |</string>
+    <string name="loc_0268" formatted="false">Фон шкалы</string>
+    <string name="loc_0269" formatted="false">Цвет шкалы</string>
+    <string name="loc_0270" formatted="false">Форма шкалы</string>
+    <string name="loc_0271" formatted="false">Батарея</string>
+    <string name="loc_0272" formatted="false">Приложение «Батарея»</string>
+    <string name="loc_0273" formatted="false">Стиль значка батареи</string>
+    <string name="loc_0274" formatted="false">Батарея на AOD</string>
+    <string name="loc_0275" formatted="false">Данные батареи в строке состояния</string>
+    <string name="loc_0276" formatted="false">Положение данных батареи</string>
+    <string name="loc_0277" formatted="false">Обновление данных батареи</string>
+    <string name="loc_0278" formatted="false">Форма батареи</string>
+    <string name="loc_0279" formatted="false">Формы батареи, графика Wi-Fi и сигнала, значки и анимации отпечатка, загрузочные анимации (Apache 2.0)</string>
+    <string name="loc_0280" formatted="false">Размер батареи</string>
+    <string name="loc_0281" formatted="false">Температура батареи</string>
+    <string name="loc_0282" formatted="false">Батарея: меню энергосбережения 5G</string>
+    <string name="loc_0283" formatted="false">Батарея: страница состояния батареи</string>
+    <string name="loc_0284" formatted="false">Батарея: переключатель разделения заряда</string>
+    <string name="loc_0285" formatted="false">Батарея: разделение заряда до 100 %</string>
+    <string name="loc_0286" formatted="false">Батарея: напоминание о долгой зарядке</string>
+    <string name="loc_0287" formatted="false">Батарея: частота обновления в энергосбережении</string>
+    <string name="loc_0288" formatted="false">Батарея: оценка оставшегося времени</string>
+    <string name="loc_0289" formatted="false">Батарея: сверхэкономия энергии</string>
+    <string name="loc_0290" formatted="false">До сброса </string>
+    <string name="loc_0291" formatted="false">Перед значком батареи (справа)</string>
+    <string name="loc_0292" formatted="false">Перед временем</string>
+    <string name="loc_0293" formatted="false">Поведение</string>
+    <string name="loc_0294" formatted="false">Под малыми плитками</string>
+    <string name="loc_0295" formatted="false">Между большими и малыми плитками (стандарт, порядок One UI)</string>
+    <string name="loc_0296" formatted="false">Крупный</string>
+    <string name="loc_0297" formatted="false">Большие (108 dp)</string>
+    <string name="loc_0298" formatted="false">Крупный час</string>
+    <string name="loc_0299" formatted="false">Крупнее</string>
+    <string name="loc_0300" formatted="false">Крупнее (124 dp)</string>
+    <string name="loc_0301" formatted="false">Самый крупный</string>
+    <string name="loc_0302" formatted="false">Коллаборация Black Myth: Wukong (3 стадии)</string>
+    <string name="loc_0303" formatted="false">Black Myth: Wukong · золотой посох (от 90 до 100 %)</string>
+    <string name="loc_0304" formatted="false">Black Myth: Wukong · золотой посох (до 89 %)</string>
+    <string name="loc_0305" formatted="false">Black Myth: Wukong · золотой посох, быстрая зарядка (от 90 до 100 %)</string>
+    <string name="loc_0306" formatted="false">Black Myth: Wukong · золотой посох, быстрая зарядка (до 89 %)</string>
+    <string name="loc_0307" formatted="false">Black Myth: Wukong · золотой посох, быстрая зарядка, превращается в жезл (на 90 %)</string>
+    <string name="loc_0308" formatted="false">Black Myth: Wukong · золотой посох превращается в жезл (на 90 %)</string>
+    <string name="loc_0309" formatted="false">Блокировать телеметрию ZTE</string>
+    <string name="loc_0310" formatted="false">Цветение</string>
+    <string name="loc_0311" formatted="false">Синий</string>
+    <string name="loc_0312" formatted="false">Жирные часы</string>
+    <string name="loc_0313" formatted="false">Ускорять только эти игры</string>
+    <string name="loc_0314" formatted="false">Ускорять только эти игры…</string>
+    <string name="loc_0315" formatted="false">Ускорено</string>
+    <string name="loc_0316" formatted="false">Ускорено (все игры Game Space)</string>
+    <string name="loc_0317" formatted="false">Загрузочная анимация</string>
+    <string name="loc_0318" formatted="false">Состояние анимации загрузки</string>
+    <string name="loc_0319" formatted="false">Яркость</string>
+    <string name="loc_0320" formatted="false">Цвет полос яркости и громкости</string>
+    <string name="loc_0321" formatted="false">Положение ползунка яркости</string>
+    <string name="loc_0322" formatted="false">Стиль ползунка яркости</string>
+    <string name="loc_0323" formatted="false">Яркость, время показа, защита от выгорания, что показывает каждый стиль, значки уведомлений и часы</string>
+    <string name="loc_0324" formatted="false">Пузырьки</string>
+    <string name="loc_0325" formatted="false">Пузыри</string>
+    <string name="loc_0326" formatted="false">Встроенный: </string>
+    <string name="loc_0327" formatted="false">Защита от выгорания</string>
+    <string name="loc_0328" formatted="false">Цвета кнопок</string>
+    <string name="loc_0329" formatted="false">Подписи кнопок</string>
+    <string name="loc_0330" formatted="false">Форма кнопок</string>
+    <string name="loc_0331" formatted="false">Размер кнопок</string>
+    <string name="loc_0332" formatted="false">Календарь</string>
+    <string name="loc_0333" formatted="false">Не удаётся открыть это видео.</string>
+    <string name="loc_0334" formatted="false">Не удаётся прочитать это видео (</string>
+    <string name="loc_0335" formatted="false">Не удаётся сохранить клип.</string>
+    <string name="loc_0336" formatted="false">Не удаётся сохранить журнал: </string>
+    <string name="loc_0337" formatted="false">Не удаётся отправить журнал: </string>
+    <string name="loc_0338" formatted="false">Отмена</string>
+    <string name="loc_0339" formatted="false">Карточка = небольшая всплывающая карточка. One UI = на весь экран, как у Samsung: размытый фон, крупное название папки (нажмите, чтобы переименовать), + для добавления приложений и кнопка цвета, скруглённая панель в 4 столбца; открывается из значка папки. Только со своей раскладкой меню. Перезапустите лаунчер.</string>
+    <string name="loc_0340" formatted="false">Цвет карточки открытой папки в меню: тёмный, светлый или полупрозрачный тёмный. Цвет текста подстраивается.</string>
+    <string name="loc_0341" formatted="false">Углы карточек</string>
+    <string name="loc_0342" formatted="false">Вид карточек, всплывающие уведомления и что остаётся после разблокировки</string>
+    <string name="loc_0343" formatted="false">Размер карточек</string>
+    <string name="loc_0344" formatted="false">Стили карточек недавних приложений стандартного лаунчера: One UI 8, карусель, стопка, cover flow, сетка</string>
+    <string name="loc_0345" formatted="false">Карточки</string>
+    <string name="loc_0346" formatted="false">Карусель = центральная карточка в полный размер, остальные уменьшаются к краям. Стопка = колода в стиле iOS, каждая карточка лежит поверх левой. </string>
+    <string name="loc_0347" formatted="false">Оператор</string>
+    <string name="loc_0348" formatted="false">Название оператора в Быстрых настройках</string>
+    <string name="loc_0349" formatted="false">Изменения вступят в силу после перезапуска приложения (остановите его принудительно или перезагрузите телефон).</string>
+    <string name="loc_0350" formatted="false">Меняет настройки, которые использует этот стиль; всё остальное не меняется. Текущая конфигурация сначала сохраняется, так что можно вернуться к ней из «Сохранённые раскладки».</string>
+    <string name="loc_0351" formatted="false">Символ между временем и датой.</string>
+    <string name="loc_0352" formatted="false">Обходная зарядка</string>
+    <string name="loc_0353" formatted="false">Только зарядка</string>
+    <string name="loc_0354" formatted="false">Ползунок «Автовключение» разделения заряда доходит до 100 %, а не останавливается на 90 %: телефон заряжается полностью, затем работает только от зарядного устройства и больше не подзаряжает батарею. Приложение «Батарея» и служба разделения заряда ZTE (отметьте ChargeSeparation в области RM Tweaks в LSPosed) больше не сбрасывают значение выше 90 % обратно на 90 %. Перезапустите приложение «Батарея».</string>
+    <string name="loc_0355" formatted="false">Зарядка и батарея</string>
+    <string name="loc_0356" formatted="false">Анимация зарядки</string>
+    <string name="loc_0357" formatted="false">Анимация зарядки и экран блокировки</string>
+    <string name="loc_0358" formatted="false">Анимация зарядки, показатели и параметры батареи</string>
+    <string name="loc_0359" formatted="false">Данные зарядки на экране блокировки</string>
+    <string name="loc_0360" formatted="false">Обновление данных зарядки</string>
+    <string name="loc_0361" formatted="false">Проверить</string>
+    <string name="loc_0362" formatted="false">Проверка…</string>
+    <string name="loc_0363" formatted="false">Китайская прошивка сообщает приложениям, что это китайский телефон (функция cn.google.services). Сервисы Google Play отключают то, что недоступно в Китае, например Quick Share / Nearby Share. Этот параметр скрывает флаг только от приложений Google; остальные приложения его по-прежнему видят. Перезагрузите телефон, затем принудительно остановите сервисы Google Play (или подождите несколько минут) и откройте Quick Share.</string>
+    <string name="loc_0364" formatted="false">Издание Chisa</string>
+    <string name="loc_0365" formatted="false">Выберите хотя бы одну секунду.</string>
+    <string name="loc_0366" formatted="false">Выберите до 20 секунд</string>
+    <string name="loc_0367" formatted="false">Круг как в One UI, сквиркл как у значков приложений One UI или более круглые либо более острые квадраты. Применится при следующем открытии меню.</string>
+    <string name="loc_0368" formatted="false">Классический</string>
+    <string name="loc_0369" formatted="false">Классическая Mifavor</string>
+    <string name="loc_0370" formatted="false">Классическая Mifavor, беспроводная</string>
+    <string name="loc_0371" formatted="false">Классическая панель</string>
+    <string name="loc_0372" formatted="false">Очистить</string>
+    <string name="loc_0373" formatted="false">Часы</string>
+    <string name="loc_0374" formatted="false">Цвета часов и даты</string>
+    <string name="loc_0375" formatted="false">Цвет часов</string>
+    <string name="loc_0376" formatted="false">Шрифт часов</string>
+    <string name="loc_0377" formatted="false">Сдвиг часов по горизонтали</string>
+    <string name="loc_0378" formatted="false">Поворот часов</string>
+    <string name="loc_0379" formatted="false">Размер часов</string>
+    <string name="loc_0380" formatted="false">Сдвиг часов по вертикали</string>
+    <string name="loc_0381" formatted="false">Часы, батарея, значки и скорость сети</string>
+    <string name="loc_0382" formatted="false">Часы, батарея, скорость сети, значки состояния, Быстрые настройки и диалоги System UI</string>
+    <string name="loc_0383" formatted="false">Закрыть</string>
+    <string name="loc_0384" formatted="false">Кнопка «Закрыть все»</string>
+    <string name="loc_0385" formatted="false">Ближе (на 4 dp меньше)</string>
+    <string name="loc_0386" formatted="false">Программно нарисованные фигуры используют цвет ниже; изображения RisingOS сохраняют свои цвета; два стиля берут картинку из выбранного набора анимации.</string>
+    <string name="loc_0387" formatted="false">Объединяемые пакеты коллабораций</string>
+    <string name="loc_0388" formatted="false">Пакеты коллабораций, платный контент и ограничения загрузки в Магазине тем</string>
+    <string name="loc_0389" formatted="false">Коллаборационные стили</string>
+    <string name="loc_0390" formatted="false">Коллаборационный пакет тем</string>
+    <string name="loc_0391" formatted="false">Коллаборационные темы и анимации отпечатка</string>
+    <string name="loc_0392" formatted="false">Цвет 1</string>
+    <string name="loc_0393" formatted="false">Цвет 2</string>
+    <string name="loc_0394" formatted="false">Цветные значки приложений на AOD</string>
+    <string name="loc_0395" formatted="false">Цвет заливки: светлая заливка One UI, цвет обоев, однотонные цвета или градиент снизу вверх. Значок становится тёмным или светлым, чтобы оставаться заметным. Работает на панели One UI 8 и на шкале RedMagic. Применится при следующем открытии панели.</string>
+    <string name="loc_0396" formatted="false">Цвет заполненной части полосы яркости в шторке и полос яркости и громкости в Центре управления: цвет обоев, однотонные цвета или градиент. Работает с любым стилем ползунка. Применяется сразу.</string>
+    <string name="loc_0397" formatted="false">Цвет включённых плиток</string>
+    <string name="loc_0398" formatted="false">Окрашивает все включённые плитки в шторке и Центре управления: цвет обоев, однотонные цвета или градиент. Значок (и название внутри больших плиток) становится тёмным или светлым для читаемости. Работает с любой отделкой плиток, включая One UI и One UI 8. Применяется сразу.</string>
+    <string name="loc_0399" formatted="false">Окрашивает цифры часов AOD: белый, цвет обоев, однотонные цвета или градиент. Работает в стилях, которые окрашивают цифры (большинство цифровых и текстовых стилей).</string>
+    <string name="loc_0400" formatted="false">Окрашивает строку даты под часами экрана блокировки теми же цветами и градиентами. Применится при следующем появлении экрана блокировки.</string>
+    <string name="loc_0401" formatted="false">Цвет времени на экране блокировки: белый, цвет обоев, однотонные цвета или градиент (сверху вниз). Работает со стандартными стилями часов, постерным экраном блокировки и часами One UI (они берут первый цвет градиента). Цифры-изображения окрашиваются в первый цвет. Применится при следующем появлении экрана блокировки.</string>
+    <string name="loc_0402" formatted="false">Число столбцов малых (круглых) плиток в шторке. 5 или 6 столбцов применяются, только если плитки помещаются в исходном размере. Применяется при следующем открытии панели.</string>
+    <string name="loc_0403" formatted="false">Число столбцов малых круглых плиток на странице Центра управления (стандарт 4). 5 или 6 применяются, только если плитки помещаются. Применяется при следующем открытии панели.</string>
+    <string name="loc_0404" formatted="false">Число столбцов в горизонтальной ориентации, независимо от настройки для портретной.</string>
+    <string name="loc_0405" formatted="false">Скорость воспроизведения комбо</string>
+    <string name="loc_0406" formatted="false">Компактный режим: нажмите (i), чтобы узнать, что делает настройка</string>
+    <string name="loc_0407" formatted="false">Подключения</string>
+    <string name="loc_0408" formatted="false">Центр управления</string>
+    <string name="loc_0409" formatted="false">Раскладка Центра управления</string>
+    <string name="loc_0410" formatted="false">Плиток в ряду Центра управления</string>
+    <string name="loc_0411" formatted="false">Стиль ползунка громкости в Центре управления</string>
+    <string name="loc_0412" formatted="false">Центр управления, плитки и ползунки</string>
+    <string name="loc_0413" formatted="false">Центр управления: крупные часы и дата, Wi-Fi / режим звука / Bluetooth / автоповорот в виде синих капсул One UI в два ряда, рядом вертикальные шкалы яркости и громкости (скруглённая заливка One UI 8), круглые синие / серые плитки с подписями, по четыре в ряд. А также непрозрачные скруглённые карточки уведомлений, значки состояния и батарея One UI 8 (с числом внутри), обычные часы без секунд, панель громкости и меню питания One UI 8 и экран блокировки One UI 8 (многоярусные часы, значок замка, плитки виджетов, круглые кнопки телефона / камеры). Предпросмотр выше показывает результат до применения. Каждую часть можно потом настроить в своём разделе. Перезапустите System UI.</string>
+    <string name="loc_0414" formatted="false">Центр управления: положение яркости и громкости</string>
+    <string name="loc_0415" formatted="false">Центр управления: скрыть дату</string>
+    <string name="loc_0416" formatted="false">Центр управления: скрыть кнопку изменения</string>
+    <string name="loc_0417" formatted="false">Центр управления: скрыть кнопку питания</string>
+    <string name="loc_0418" formatted="false">Центр управления: скрыть кнопку поиска</string>
+    <string name="loc_0419" formatted="false">Центр управления: скрыть кнопку настроек</string>
+    <string name="loc_0420" formatted="false">Центр управления: скрыть аватар пользователя</string>
+    <string name="loc_0421" formatted="false">Центр управления: толщина горизонтальных полос</string>
+    <string name="loc_0422" formatted="false">Центр управления: отступ между круглыми плитками</string>
+    <string name="loc_0423" formatted="false">Управление и подсветка</string>
+    <string name="loc_0424" formatted="false">Вентилятор</string>
+    <string name="loc_0425" formatted="false">Скопировано</string>
+    <string name="loc_0426" formatted="false">Копировать</string>
+    <string name="loc_0427" formatted="false">Копировать область</string>
+    <string name="loc_0428" formatted="false">Не удалось скопировать видео: </string>
+    <string name="loc_0429" formatted="false">Скругление углов скриншотов приложений; анимация свайпа вверх переходит в те же углы. Авто: One UI 8 26 dp, карусель и cover flow 24 dp, стопка 22 dp, иначе стандарт 16 dp. Перезапустите лаунчер.</string>
+    <string name="loc_0430" formatted="false">Скругление углов карточки открытой папки.</string>
+    <string name="loc_0431" formatted="false">Форма углов малых (круглых) плиток. Стандартные цвета сохраняются.</string>
+    <string name="loc_0432" formatted="false">Форма углов широких плиток (Wi-Fi, данные…). «One UI pill» — полностью скруглённая капсула Samsung; сочетайте её с отделкой плиток One UI для заливки синим.</string>
+    <string name="loc_0433" formatted="false">Не удалось прочитать файл</string>
+    <string name="loc_0434" formatted="false">Не удалось открыть файл.</string>
+    <string name="loc_0435" formatted="false">Не удалось прочитать пресет: </string>
+    <string name="loc_0436" formatted="false">Не удалось перезапустить лаунчер (нет root?). Перезапустите его вручную, чтобы увидеть новые значки.</string>
+    <string name="loc_0437" formatted="false">Не удалось сохранить значки.</string>
+    <string name="loc_0438" formatted="false">Не удалось сохранить значки: </string>
+    <string name="loc_0439" formatted="false">Не удалось использовать это видео</string>
+    <string name="loc_0440" formatted="false">Cover flow = боковые карточки повёрнуты к центру в 3D. Сетка / Список = два собственных макета лаунчера. Стандарт = как задано в настройках самого лаунчера. </string>
+    <string name="loc_0441" formatted="false">Благодарности</string>
+    <string name="loc_0442" formatted="false">Ток</string>
+    <string name="loc_0443" formatted="false">Текущий клип · %.1f s</string>
+    <string name="loc_0444" formatted="false">Ток · напряжение · мощность</string>
+    <string name="loc_0445" formatted="false">Своё соотношение для свободного отображения</string>
+    <string name="loc_0446" formatted="false">Свой цвет · </string>
+    <string name="loc_0447" formatted="false">Свой цвет…</string>
+    <string name="loc_0448" formatted="false">Своя раскладка меню (как в One UI)</string>
+    <string name="loc_0449" formatted="false">Своя анимация отпечатка</string>
+    <string name="loc_0450" formatted="false">Свои кадры (импорт ниже)</string>
+    <string name="loc_0451" formatted="false">Свой значок отпечатка в покое</string>
+    <string name="loc_0452" formatted="false">Своё значение…</string>
+    <string name="loc_0453" formatted="false">Свой · </string>
+    <string name="loc_0454" formatted="false">Обрезка клипа…</string>
+    <string name="loc_0455" formatted="false">Голубой</string>
+    <string name="loc_0456" formatted="false">Кибер</string>
+    <string name="loc_0457" formatted="false">Тёмная тема</string>
+    <string name="loc_0458" formatted="false">Тире  —</string>
+    <string name="loc_0459" formatted="false">Данные</string>
+    <string name="loc_0460" formatted="false">Сдвиг даты по горизонтали</string>
+    <string name="loc_0461" formatted="false">Регистр даты</string>
+    <string name="loc_0462" formatted="false">Дата рядом с часами</string>
+    <string name="loc_0463" formatted="false">Положение даты</string>
+    <string name="loc_0464" formatted="false">Поворот даты</string>
+    <string name="loc_0465" formatted="false">Разделитель даты</string>
+    <string name="loc_0466" formatted="false">Сдвиг даты по вертикали</string>
+    <string name="loc_0467" formatted="false">День и дата</string>
+    <string name="loc_0468" formatted="false">Число и месяц</string>
+    <string name="loc_0469" formatted="false">День недели</string>
+    <string name="loc_0470" formatted="false">День/месяц</string>
+    <string name="loc_0471" formatted="false">День/месяц/год</string>
+    <string name="loc_0472" formatted="false">Декоративная отделка поверх фона каждой карточки уведомления; цвета и размытие карточек остаются стандартными, кроме варианта «One UI», который делает карточку непрозрачной тёмной (или светлой) в стиле Samsung с тонкой каймой. Применяется сразу.</string>
+    <string name="loc_0473" formatted="false">Декоративная отделка поверх фона плитки: контур, фаска, градиенты… Стандартные цвета сохраняются, кроме «One UI», который перекрашивает плитки как в Samsung One UI 7/8: синие с заливкой во включённом состоянии, тёмно-серые в выключенном, белые / светло-серые значки и подписи (следует светлой и тёмной теме); и «One UI 8 (white on)» — матовая панель One UI 8: круглые плитки белые с тёмным значком во включённом состоянии, полупрозрачные в выключенном, большие капсулы полупрозрачные со значком в круге. Применяется сразу.</string>
+    <string name="loc_0474" formatted="false">Декоративная отделка круглых кнопок «Выключение» и «Перезагрузка» в меню питания. Применится при следующем открытии меню.</string>
+    <string name="loc_0475" formatted="false">По умолчанию (56 dp)</string>
+    <string name="loc_0476" formatted="false">Режим USB по умолчанию</string>
+    <string name="loc_0477" formatted="false">Удалить</string>
+    <string name="loc_0478" formatted="false">Удалить &quot;</string>
+    <string name="loc_0479" formatted="false">Подробный режим (показывать описания)</string>
+    <string name="loc_0480" formatted="false">Подробный режим: у каждой настройки есть описание</string>
+    <string name="loc_0481" formatted="false">Диагональ</string>
+    <string name="loc_0482" formatted="false">Ромб</string>
+    <string name="loc_0483" formatted="false">Отключает оба встроенных трекера использования в system server. Нужна перезагрузка.</string>
+    <string name="loc_0484" formatted="false">Отключает блокировку недоверенных касаний, чтобы приложения получали нажатия, пока другое приложение показывает наложение. Нужна перезагрузка.</string>
+    <string name="loc_0485" formatted="false">Экран и производительность</string>
+    <string name="loc_0486" formatted="false">Отступ от края</string>
+    <string name="loc_0487" formatted="false">Значки в доке</string>
+    <string name="loc_0488" formatted="false">Не показывать значки NEW</string>
+    <string name="loc_0489" formatted="false">Готово</string>
+    <string name="loc_0490" formatted="false">Точка</string>
+    <string name="loc_0491" formatted="false">Точка  ·</string>
+    <string name="loc_0492" formatted="false">Точечная матрица</string>
+    <string name="loc_0493" formatted="false">Дважды коснитесь пустой области экрана блокировки, чтобы выключить экран. Касания уведомлений, кнопок и PIN-клавиатуры игнорируются.</string>
+    <string name="loc_0494" formatted="false">Двойное касание экрана блокировки для отключения</string>
+    <string name="loc_0495" formatted="false">Двойное касание строки состояния для отключения</string>
+    <string name="loc_0496" formatted="false">Дважды коснитесь строки состояния (часы / ряд значков) в любом месте, чтобы выключить экран.</string>
+    <string name="loc_0497" formatted="false">Вниз на 2 dp</string>
+    <string name="loc_0498" formatted="false">Вниз на 4 dp</string>
+    <string name="loc_0499" formatted="false">Папка Download недоступна</string>
+    <string name="loc_0500" formatted="false">Загрузка без аккаунта ZTE / nubia</string>
+    <string name="loc_0501" formatted="false">Цвет папок в меню</string>
+    <string name="loc_0502" formatted="false">Название папки в меню</string>
+    <string name="loc_0503" formatted="false">Непрозрачность папок в меню</string>
+    <string name="loc_0504" formatted="false">Форма папок в меню</string>
+    <string name="loc_0505" formatted="false">Папки меню</string>
+    <string name="loc_0506" formatted="false">Размер подписей в меню</string>
+    <string name="loc_0507" formatted="false">Положение строки поиска в меню</string>
+    <string name="loc_0508" formatted="false">Отображает часы жирным начертанием выбранного шрифта.</string>
+    <string name="loc_0509" formatted="false">Электроника</string>
+    <string name="loc_0510" formatted="false">Установка через ADB без проверки аккаунта</string>
+    <string name="loc_0511" formatted="false">Включает всплывающее превью копирования Android в нижнем углу после копирования текста или скриншотов (скрыто в китайской прошивке).</string>
+    <string name="loc_0512" formatted="false">Включает скрытый параметр скорости воспроизведения записанных комбо.</string>
+    <string name="loc_0513" formatted="false">Ошибки</string>
+    <string name="loc_0514" formatted="false">Оценка для игр в стиле PUBG · применяется при следующем запуске игры, без перезагрузки</string>
+    <string name="loc_0515" formatted="false">Даже если в Game Space выбрано соотношение</string>
+    <string name="loc_0516" formatted="false">Все игры Game Space</string>
+    <string name="loc_0517" formatted="false">Все значки NEW сброшены</string>
+    <string name="loc_0518" formatted="false">Все пакеты RedMagic в прошивке (также 11 Pro, 9S Pro, 8S Pro)</string>
+    <string name="loc_0519" formatted="false">Все приложения из области модуля перезапустятся сами (твикам фреймворка нужна перезагрузка).</string>
+    <string name="loc_0520" formatted="false">Каждый хук также проверен на глобальной / EEA прошивке (RedMagic OS 11.0.4, Android 16); настройки, которые </string>
+    <string name="loc_0521" formatted="false">Каждую минуту AOD сдвигается на несколько пикселей, чтобы OLED-панель не выгорала. Выкл. — без сдвига (не рекомендуется надолго); Сильнее — сдвиг больше и каждые 30 секунд.</string>
+    <string name="loc_0522" formatted="false">Все плагины во всех играх</string>
+    <string name="loc_0523" formatted="false">Все настройки вернутся к стандартным. Сначала текущие настройки сохранятся как профиль («До сброса» и дата), чтобы их можно было восстановить в разделе «Резервная копия и восстановление».</string>
+    <string name="loc_0524" formatted="false">Все настройки этого стиля вернутся к стандартным. Текущая конфигурация сначала сохраняется, так что можно вернуться к ней из «Сохранённые раскладки».</string>
+    <string name="loc_0525" formatted="false">Все параметры на этой странице вернутся к стандартным (включая скрытые в простом режиме).</string>
+    <string name="loc_0526" formatted="false">При каждом включении экрана</string>
+    <string name="loc_0527" formatted="false">При каждом включении экрана на экране блокировки или только первый раз после разблокировки (при последующих включениях показывается последний кадр). Применится при следующем включении экрана.</string>
+    <string name="loc_0528" formatted="false">Всё выглядит на </string>
+    <string name="loc_0529" formatted="false">Экспериментально, сравните до и после: Game Assist запускает около 30 помощников в момент старта игры. Этот параметр запускает тяжёлые из них (ИИ-распознавание, боевую мощь, прогноз игры, помощь с картами, счётчик, захват экрана и монитор производительности) на 8 секунд позже, чтобы они не мешали загрузке; Super Resolution, соотношение сторон, режим производительности и частота обновления по-прежнему запускаются сразу. Эти плитки могут показывать своё состояние с задержкой в несколько секунд. Перезапустите Game Assist.</string>
+    <string name="loc_0530" formatted="false">Экспериментально, сравните до и после: держит ускорение CPU при запуске до 20 секунд после старта игры, что может сократить загрузку. Во время загрузки расходует больше энергии и сильнее греется. Действует для всех игр Game Space или только для выбранных ниже. Применяется при следующем запуске игры; после установки обновления RM Tweaks нужна перезагрузка.</string>
+    <string name="loc_0531" formatted="false">Экспорт значков приложений (для темы)</string>
+    <string name="loc_0532" formatted="false">Ошибка экспорта: </string>
+    <string name="loc_0533" formatted="false">Экспорт в файл</string>
+    <string name="loc_0534" formatted="false">Экспортировано &quot;</string>
+    <string name="loc_0535" formatted="false">Экспорт значков приложений…</string>
+    <string name="loc_0536" formatted="false">Доп. ускорение при загрузке игры (экспериментально)</string>
+    <string name="loc_0537" formatted="false">Очень крупный (115 %, края обрезаны)</string>
+    <string name="loc_0538" formatted="false">Защита зрения</string>
+    <string name="loc_0539" formatted="false">Появление и исчезновение</string>
+    <string name="loc_0540" formatted="false">Семья</string>
+    <string name="loc_0541" formatted="false">Быстрая и тихая установка APK</string>
+    <string name="loc_0542" formatted="false">Загружать файлы пакетов других моделей с сервера</string>
+    <string name="loc_0543" formatted="false">Издание Fighting Buddha</string>
+    <string name="loc_0544" formatted="false">Передача файлов (MTP)</string>
+    <string name="loc_0545" formatted="false">Заполнить экран (края обрезаются)</string>
+    <string name="loc_0546" formatted="false">Заполнить экран с обрезкой лишнего или показать видео целиком с чёрными полосами. Применится при следующем включении экрана.</string>
+    <string name="loc_0547" formatted="false">Отпечаток пальца</string>
+    <string name="loc_0548" formatted="false">Значок отпечатка</string>
+    <string name="loc_0549" formatted="false">Значок и анимация отпечатка</string>
+    <string name="loc_0550" formatted="false">Отделка на светлой и тёмной плитке</string>
+    <string name="loc_0551" formatted="false">Отделка на двух примерах карточек</string>
+    <string name="loc_0552" formatted="false">Фейерверк</string>
+    <string name="loc_0553" formatted="false">Первый кадр набора анимации</string>
+    <string name="loc_0554" formatted="false">Фиксированный цвет часов вместо автоматического светлого / тёмного оттенка. Применится при следующем обновлении часов.</string>
+    <string name="loc_0555" formatted="false">Фиксированный цвет системных значков состояния (Wi-Fi, сигнал, Bluetooth, будильник…) вместо автоматического светлого / тёмного оттенка. У часов есть собственная настройка цвета. Применится при следующей смене оттенка или в течение минуты.</string>
+    <string name="loc_0556" formatted="false">Фиксированные ячейки меню (One UI)</string>
+    <string name="loc_0557" formatted="false">Фиксирует яркость Always On Display вместо подстройки по датчику освещённости. Низкая экономит больше всего энергии; Высокая лучше читается при дневном свете. Своё значение от 1 до 100 % выбирает ближайший уровень AOD панели и затемняет содержимое соответственно.</string>
+    <string name="loc_0558" formatted="false">Фонарик</string>
+    <string name="loc_0559" formatted="false">Как на экране блокировки (стандарт)</string>
+    <string name="loc_0560" formatted="false">Как в теме (CAMELLYA Chun → розовый лотос, Black Myth Victorious Fighting Buddha → золотой посох)</string>
+    <string name="loc_0561" formatted="false">Шрифт импортирован</string>
+    <string name="loc_0562" formatted="false">Шрифт, цвет, размер, интервал, дата и положение часов в строке состояния</string>
+    <string name="loc_0563" formatted="false">Шрифты</string>
+    <string name="loc_0564" formatted="false">Шрифты, темы и загрузка</string>
+    <string name="loc_0565" formatted="false">Для «Растягивать только игру» и «Соотношение Game Space на весь экран»: насколько растягивается картинка игры. «Полное» заполняет экран. «Не больше 16:10» сохраняет всё, что показывает более узкое соотношение, например 4:3 (обзор сверху и снизу), но растягивает только как 16:10, поэтому всё выглядит менее вытянутым; слева и справа остаются тонкие чёрные полосы. Введённое значение — доля полного растяжения (0 = нет, 100 = полное). Применяется при следующем открытии игры.</string>
+    <string name="loc_0566" formatted="false">3 дня после первого просмотра</string>
+    <string name="loc_0567" formatted="false">30 дней после первого просмотра</string>
+    <string name="loc_0568" formatted="false">7 дней после первого просмотра</string>
+    <string name="loc_0569" formatted="false">Для растянутых видов (вид iPad и другие): более узкие пропорции получает не весь экран, а только игра. Игра рисует узкую картинку в окне этих пропорций, и только эта картинка растягивается на весь экран; боковая панель и панели Game Space, уведомления, клавиатура и всплывающие окна остаются в обычных пропорциях. Касания и плечевые триггеры следуют за картинкой. Пока включено, заменяет соотношение Game Space для этой игры. Экспериментально: если касания попадают не туда или игра показывает полосы, выключите. Применяется при следующем открытии игры (сначала смахните её из недавних).</string>
+    <string name="loc_0570" formatted="false">Принудительная частота во всех приложениях</string>
+    <string name="loc_0571" formatted="false">Принудительно включает COLORFULLIGHT_SUPPORT_DAZZLING, ZTE_FEATURE_GAME_FAN и ZTE_FEATURE_FAN_COLORFUL_LIGHT, чтобы приложение «Подсветка» показывало сцены и цвета подсветки вентилятора. Работает, только если у вентилятора есть RGB-светодиод. Перезапустите приложение «Подсветка».</string>
+    <string name="loc_0572" formatted="false">Принудительно включает MOTIONANSWER, MOTIONALARM и SWITCHSPEAKER — поднесите для ответа, переверните для отключения будильника, поднесите к уху для отключения динамика. Перезапустите приложение «Жесты».</string>
+    <string name="loc_0573" formatted="false">Принудительно включает ZTE_FEATURE_BLACKCHAR — рисуйте буквы на выключенном экране для запуска приложений. Перезапустите приложение «Жесты».</string>
+    <string name="loc_0574" formatted="false">Принудительно включает ZTE_FEATURE_COLORFUL_USE_NEW_PROTOCOL (новый формат настроек светодиодной ленты). Экспериментально — отключите, если подсветка перестанет реагировать. Перезапустите приложение «Подсветка».</string>
+    <string name="loc_0575" formatted="false">Принудительно включает ZTE_FEATURE_KEYMAP_CONTINUOUS_CLICK в центре назначения клавиш, чтобы триггер повторял нажатия при удержании. Перезапустите Game Space.</string>
+    <string name="loc_0576" formatted="false">Принудительно включает ZTE_FEATURE_POCKETMODE — касания игнорируются, пока датчик приближения закрыт. Перезапустите приложение «Жесты».</string>
+    <string name="loc_0577" formatted="false">Принудительно включает ZTE_FEATURE_RAISEWAKE — экран включается, когда вы берёте телефон в руку. Перезапустите приложение «Жесты».</string>
+    <string name="loc_0578" formatted="false">Принудительно включает ZTE_FEATURE_SHAKE_FLASH_LIGHT. Перезапустите приложение «Жесты».</string>
+    <string name="loc_0579" formatted="false">Принудительно включает ZTE_FEATURE_SWIPE_TO_SPLIT_SCREEN — свайп тремя пальцами вверх разделяет экран. Перезапустите приложение «Жесты».</string>
+    <string name="loc_0580" formatted="false">Принудительно включает ZTE_FEATURE_THREE_FINGER_RANGE_SHOT и FINGERSSHOT — нажмите и удерживайте тремя пальцами, затем проведите, чтобы снять область экрана. Перезапустите приложение «Жесты».</string>
+    <string name="loc_0581" formatted="false">Принудительно включает флаги ZTE_FEATURE_DOUBLE_TAP_TO_SLEEP / DOUBLETAP, чтобы приложение «Жесты» предлагало выключение экрана двойным касанием на главном экране / экране блокировки. Перезапустите приложение «Жесты» (Настройки откроют его снова).</string>
+    <string name="loc_0582" formatted="false">Включает двухстраничную шторку прошивки: уведомления на одной странице, Центр управления (яркость, громкость, медиа и плитки) на другой, как в One UI 8. То же, что системная настройка «use_control_panel»; переключение срабатывает сразу (окно панели пересоздаётся).</string>
+    <string name="loc_0583" formatted="false">Принудительно включает флаг плагина устройств управления, чтобы центр назначения клавиш показывал параметры X-Gravity / геймпада, даже если аксессуар не обнаружен. Перезапустите Game Space.</string>
+    <string name="loc_0584" formatted="false">Принудительно включает проверки поддержки touping: проводной вывод по HDMI/DP, раздельный звук, режим основного устройства, расширенный (рабочий стол) вывод, IM, многоканальную и облачную трансляцию. Перезапустите «Трансляцию экрана».</string>
+    <string name="loc_0585" formatted="false">Интерполяция кадров для всех игр</string>
+    <string name="loc_0586" formatted="false">Скорость кадров (</string>
+    <string name="loc_0587" formatted="false">Твики фреймворка загружаются при запуске Android. Мягкая перезагрузка перезапускает Android без перезагрузки телефона (около 15 секунд); полная перезагрузка занимает больше времени.</string>
+    <string name="loc_0588" formatted="false">Из zip-файла…</string>
+    <string name="loc_0589" formatted="false">Полный день и дата</string>
+    <string name="loc_0590" formatted="false">Полный месяц и число</string>
+    <string name="loc_0591" formatted="false">Полный экран для всех игр</string>
+    <string name="loc_0592" formatted="false">Полный экран, без полос</string>
+    <string name="loc_0593" formatted="false">Полный день недели</string>
+    <string name="loc_0594" formatted="false">Полное: на весь экран</string>
+    <string name="loc_0595" formatted="false">Коллаборация GOLDEN SAGA (если есть)</string>
+    <string name="loc_0596" formatted="false">Издание GOLDEN SAGA</string>
+    <string name="loc_0597" formatted="false">GOLDEN SAGA, беспроводная (если есть)</string>
+    <string name="loc_0598" formatted="false">Игра</string>
+    <string name="loc_0599" formatted="false">Game Assist в любом приложении</string>
+    <string name="loc_0600" formatted="false">Game Assist хранит список плагинов, доступных каждой игре. Этот параметр разрешает все плагины во всех играх; у каждого плагина остаётся свой переключатель. Некоторые созданы для конкретных игр (боевая мощь, прогнозы, ИИ-распознавание) и в других могут отображаться, но ничего не делать. Также входит в «Game Assist в любом приложении». После изменения перезапустите Game Assist.</string>
+    <string name="loc_0601" formatted="false">Game Assist выключает Active Mode (работа в фоне / свободное окно) при каждом первом запуске игры после загрузки. Если включено, режим меняется только вашим нажатием на плитку, а состояние сохраняется для каждой игры. Перезапустите Game Assist.</string>
+    <string name="loc_0602" formatted="false">Цели хуков Game Space: Game Assist везде, макросы, Super Resolution с Diablo, скорость комбо и AI-триггера (реализовано здесь заново)</string>
+    <string name="loc_0603" formatted="false">Game Space больше не выключает RedMagic Time сам, его элементы управления доступны в режиме Diablo (в стандарте они неактивны), а выбор для каждой игры сохраняется при повторном открытии панели. Перезапустите Game Space.</string>
+    <string name="loc_0604" formatted="false">Соотношение Game Space (здесь 16:9): </string>
+    <string name="loc_0605" formatted="false">Соотношение Game Space на весь экран</string>
+    <string name="loc_0606" formatted="false">Панель Super Resolution в Game Space предлагает интерполяцию кадров (частоты Super и Ultra) и апскейлинг только для игр из списка Qualcomm; у остальных игр оба параметра остаются «Оригинал». Этот параметр открывает их для всех игр, добавленных в Game Space. В играх не из списка возможны шлейфы или мелкие артефакты и больший нагрев. Применяется при следующем запуске игры.</string>
+    <string name="loc_0607" formatted="false">Game Space, назначение клавиш, подсветка вентилятора</string>
+    <string name="loc_0608" formatted="false">Вид игры</string>
+    <string name="loc_0609" formatted="false">Вид игры для каждой игры</string>
+    <string name="loc_0610" formatted="false">Вид для отдельных игр…</string>
+    <string name="loc_0611" formatted="false">Свечение снизу (игровой режим)</string>
+    <string name="loc_0612" formatted="false">Игры для 16:9 оставляют чёрные полосы по бокам. Этот параметр просит игру рисовать в пропорциях самого телефона: без полос, а большинство игр показывают более широкий обзор. Игры, для которых в Game Space выбрано соотношение, сохраняют его («Вид игры» ниже переопределяет его и также может растянуть картинку 4:3 или 16:9 на весь экран). Применяется при следующем запуске игры (сначала остановите её принудительно). Некоторые старые игры рисуют свои полосы или размещают кнопки под вырезом камеры.</string>
+    <string name="loc_0613" formatted="false">Игры</string>
+    <string name="loc_0614" formatted="false">Отступ между страницами меню</string>
+    <string name="loc_0615" formatted="false">Форматы для гиков с днём недели, датой или секундами (примеры для понедельника, 21 марта, 12:34:56).</string>
+    <string name="loc_0616" formatted="false">Мягко (меньшие шаги)</string>
+    <string name="loc_0617" formatted="false">Жесты</string>
+    <string name="loc_0618" formatted="false">Жесты, батарея, назначение клавиш, подсветка, Phone Manager, Magic Voice, трансляция экрана, NFC, клонирование приложений</string>
+    <string name="loc_0619" formatted="false">Жесты: двойное касание для выключения экрана</string>
+    <string name="loc_0620" formatted="false">Жесты: движения для вызовов и будильников</string>
+    <string name="loc_0621" formatted="false">Жесты: буквы на выключенном экране</string>
+    <string name="loc_0622" formatted="false">Жесты: карманный режим</string>
+    <string name="loc_0623" formatted="false">Жесты: пробуждение при подъёме</string>
+    <string name="loc_0624" formatted="false">Жесты: фонарик встряхиванием</string>
+    <string name="loc_0625" formatted="false">Жесты: разделение экрана свайпом вверх</string>
+    <string name="loc_0626" formatted="false">Жесты: снимок области тремя пальцами</string>
+    <string name="loc_0627" formatted="false">GitHub · оригинальный репозиторий</string>
+    <string name="loc_0628" formatted="false">Дайте раскладке название</string>
+    <string name="loc_0629" formatted="false">Только глобальные твики (скрыть китайские)</string>
+    <string name="loc_0630" formatted="false">Только глобальные: настройки только для Китая скрыты и отключены</string>
+    <string name="loc_0631" formatted="false">Перейти</string>
+    <string name="loc_0632" formatted="false">Золотой</string>
+    <string name="loc_0633" formatted="false">Приложения Google: международный режим (Quick Share)</string>
+    <string name="loc_0634" formatted="false">Зелёный</string>
+    <string name="loc_0635" formatted="false">Зелёный кристальный куб (файлы прошивки, если есть)</string>
+    <string name="loc_0636" formatted="false">Зелёный кристальный куб · быстрая зарядка (анимация зарядки выключенного телефона)</string>
+    <string name="loc_0637" formatted="false">Наполовину</string>
+    <string name="loc_0638" formatted="false">Почти без растяжения</string>
+    <string name="loc_0639" formatted="false">Заголовок</string>
+    <string name="loc_0640" formatted="false">Громкость наушников не ограничивается, а предупреждение о безопасности слуха не появляется. Нужна перезагрузка.</string>
+    <string name="loc_0641" formatted="false">Высота и отступы</string>
+    <string name="loc_0642" formatted="false">Высота полос яркости и громкости, если выше выбрано горизонтальное положение. Применяется при следующем открытии панели; если нет — перезапустите System UI.</string>
+    <string name="loc_0643" formatted="false">Шестиугольник</string>
+    <string name="loc_0644" formatted="false">Скрытые параметры разработчика, тайм-аут экрана, режим USB, установка через ADB, лаунчер по умолчанию</string>
+    <string name="loc_0645" formatted="false">Скрыть предложение «установить из магазина»</string>
+    <string name="loc_0646" formatted="false">Скрыть уведомление «поверх других приложений»</string>
+    <string name="loc_0647" formatted="false">Скрыть быструю прокрутку A–Z</string>
+    <string name="loc_0648" formatted="false">Скрыть значок Bluetooth</string>
+    <string name="loc_0649" formatted="false">Скрыть значок Ethernet</string>
+    <string name="loc_0650" formatted="false">Скрыть значок HD / VoLTE / VoWiFi</string>
+    <string name="loc_0651" formatted="false">Скрыть значок NFC</string>
+    <string name="loc_0652" formatted="false">Скрыть значок VPN</string>
+    <string name="loc_0653" formatted="false">Скрыть значок Wi-Fi</string>
+    <string name="loc_0654" formatted="false">Скрывать через</string>
+    <string name="loc_0655" formatted="false">Скрыть значок будильника</string>
+    <string name="loc_0656" formatted="false">Скрыть все системные значки</string>
+    <string name="loc_0657" formatted="false">Скрыть подписи приложений</string>
+    <string name="loc_0658" formatted="false">Скрыть названия в открытых папках</string>
+    <string name="loc_0659" formatted="false">Полностью скрыть батарею</string>
+    <string name="loc_0660" formatted="false">Скрыть значки камеры / микрофона / отключения датчиков</string>
+    <string name="loc_0661" formatted="false">Скрыть значок трансляции / дублирования экрана</string>
+    <string name="loc_0662" formatted="false">Скрыть значок сотовой сети</string>
+    <string name="loc_0663" formatted="false">Скрыть значок вентилятора</string>
+    <string name="loc_0664" formatted="false">Скрыть значок экономии трафика</string>
+    <string name="loc_0665" formatted="false">Скрыть значок отпечатка</string>
+    <string name="loc_0666" formatted="false">Скрыть значок гарнитуры</string>
+    <string name="loc_0667" formatted="false">Скрыть значок точки доступа</string>
+    <string name="loc_0668" formatted="false">Скрытие значков</string>
+    <string name="loc_0669" formatted="false">Скрыть в Центре управления</string>
+    <string name="loc_0670" formatted="false">Скрыть значок клавиатуры / способа ввода</string>
+    <string name="loc_0671" formatted="false">Скрыть значок жидкостного охлаждения</string>
+    <string name="loc_0672" formatted="false">Скрыть значок геолокации</string>
+    <string name="loc_0673" formatted="false">Скрыть значки уведомлений</string>
+    <string name="loc_0674" formatted="false">Скрыть подсказку режима управления одной рукой</string>
+    <string name="loc_0675" formatted="false">Скрыть переключатель чистого режима</string>
+    <string name="loc_0676" formatted="false">Скрыть значок частоты обновления</string>
+    <string name="loc_0677" formatted="false">Скрыть предупреждения о рисках и мошенничестве</string>
+    <string name="loc_0678" formatted="false">Скрыть значок блокировки поворота</string>
+    <string name="loc_0679" formatted="false">Скрыть строку состояния на экране блокировки</string>
+    <string name="loc_0680" formatted="false">Скрыть окно выбора режима USB</string>
+    <string name="loc_0681" formatted="false">Скрыть виджет будильника</string>
+    <string name="loc_0682" formatted="false">Скрыть виджет батареи</string>
+    <string name="loc_0683" formatted="false">Скрыть строку поиска в меню</string>
+    <string name="loc_0684" formatted="false">Скрыть кнопку ⋮ в меню</string>
+    <string name="loc_0685" formatted="false">Скрыть часы экрана блокировки</string>
+    <string name="loc_0686" formatted="false">Скрыть дату на экране блокировки</string>
+    <string name="loc_0687" formatted="false">Скрыть часы в строке состояния</string>
+    <string name="loc_0688" formatted="false">Скрыть значки солнца у ползунка яркости</string>
+    <string name="loc_0689" formatted="false">Скрыть подсказку разблокировки</string>
+    <string name="loc_0690" formatted="false">Скрыть виджет погоды</string>
+    <string name="loc_0691" formatted="false">Скрыть значки вибрации / «Не беспокоить»</string>
+    <string name="loc_0692" formatted="false">Скрыть значок рабочего профиля</string>
+    <string name="loc_0693" formatted="false">Скрывает только кнопку меню (⋮) рядом со строкой поиска. Перезапустите лаунчер.</string>
+    <string name="loc_0694" formatted="false">Скрывает индикатор 60 / 120 / 144 Hz рядом с часами.</string>
+    <string name="loc_0695" formatted="false">Скрывает индикатор вентилятора RedMagic, отображаемый во время его работы.</string>
+    <string name="loc_0696" formatted="false">Скрывает алфавитную прокрутку в меню (рекомендуется с постраничным меню).</string>
+    <string name="loc_0697" formatted="false">Скрывает значок ключа / состояния VPN.</string>
+    <string name="loc_0698" formatted="false">Скрывает индикатор жидкостного охлаждения.</string>
+    <string name="loc_0699" formatted="false">Скрывает полоски мобильного сигнала и тип сети (4G / 5G).</string>
+    <string name="loc_0700" formatted="false">Скрывает значки уведомлений в строке состояния (уведомления по-прежнему приходят в шторку). Применится в течение минуты.</string>
+    <string name="loc_0701" formatted="false">Скрывает индикаторы конфиденциальности в строке значков состояния (зелёная точка поверх не затрагивается).</string>
+    <string name="loc_0702" formatted="false">Скрывает переключатель чистого режима на экране установки.</string>
+    <string name="loc_0703" formatted="false">Скрывает значки режима звонка (вибрация / без звука) и «Не беспокоить».</string>
+    <string name="loc_0704" formatted="false">Скрывает всю группу значков справа (Wi-Fi, сигнал, Bluetooth, будильник…); батарея и часы остаются. Применится в течение минуты.</string>
+    <string name="loc_0705" formatted="false">Высокая</string>
+    <string name="loc_0706" formatted="false">Выше</string>
+    <string name="loc_0707" formatted="false">Выше (60 dp)</string>
+    <string name="loc_0708" formatted="false">Выше (80 dp)</string>
+    <string name="loc_0709" formatted="false">Максимум панели (165 Hz с модом DTBO)</string>
+    <string name="loc_0710" formatted="false">Удержание кнопки питания запускает ассистент по умолчанию вместо меню питания (меню питания остаётся на удержании «Громкость вниз» + питание). Нужна перезагрузка.</string>
+    <string name="loc_0711" formatted="false">Столбцы папок на главном экране</string>
+    <string name="loc_0712" formatted="false">Ряды папок на главном экране</string>
+    <string name="loc_0713" formatted="false">Столбцы сетки главного экрана</string>
+    <string name="loc_0714" formatted="false">Ряды сетки главного экрана</string>
+    <string name="loc_0715" formatted="false">Главный экран</string>
+    <string name="loc_0716" formatted="false">Главный экран и меню приложений поворачиваются вместе с телефоном.</string>
+    <string name="loc_0717" formatted="false">Главный экран, меню и недавние</string>
+    <string name="loc_0718" formatted="false">Хуки</string>
+    <string name="loc_0719" formatted="false">Горизонтальные полосы над большими плитками</string>
+    <string name="loc_0720" formatted="false">Горизонтальные полосы внизу панели</string>
+    <string name="loc_0721" formatted="false">Горизонтальные полосы под большими плитками (One UI)</string>
+    <string name="loc_0722" formatted="false">Горизонтальное постраничное меню приложений</string>
+    <string name="loc_0723" formatted="false">Горизонтальное постраничное меню с фиксированными ячейками и точками страниц (стандартный интервал страниц), строка поиска с ⋮ внизу под точками (⋮ открывает «Сортировка» / «Изменить» / «Скрытые приложения»), своя раскладка с папками (форма папок One UI, полноэкранный вид папки One UI), мелкие подписи. Затем перезапустите лаунчер.</string>
+    <string name="loc_0724" formatted="false">Точка доступа</string>
+    <string name="loc_0725" formatted="false">Кольцо часов</string>
+    <string name="loc_0726" formatted="false">Как игры из Game Space заполняют экран. Полный экран: игра рисует в пропорциях телефона, без полос, даже если в Game Space выбрано соотношение. Вид iPad и другие растянутые виды: игра рисует более узкую картинку (4:3 показывает больше всего вокруг в играх вроде PUBG), а экран растягивает её на всю ширину, поэтому ничего не обрезается и полос нет, но всё выглядит шире. Пока растянутая игра на переднем плане, весь экран использует эти пропорции (включая боковую панель Game Space и уведомления); всё возвращается, как только вы выходите из игры, выключаете экран или игра закрывается, и никогда не сохраняется после перезапуска. Выбор для отдельных игр ниже важнее этого. Применяется при следующем открытии игры (сначала смахните её из недавних); перезагрузка не нужна, она нужна только после установки обновления RM Tweaks.</string>
+    <string name="loc_0727" formatted="false">Размер часов One UI на AOD: как на экране блокировки или собственный.</string>
+    <string name="loc_0728" formatted="false">Размер отображения часов. Перезапустите System UI.</string>
+    <string name="loc_0729" formatted="false">Насколько темнеет экран за меню питания: от отсутствия затемнения до почти чёрного. Размытие RedMagic сохраняется. Применится при следующем открытии меню.</string>
+    <string name="loc_0730" formatted="false">Скорость воспроизведения импортированных кадров; наборы RisingOS всегда растягиваются на всё стандартное сканирование. «По длительности стандартной анимации» делает то же для ваших кадров.</string>
+    <string name="loc_0731" formatted="false">С какой частотой работает экран при включённой интерполяции кадров. В стандарте Super работает на 120 Hz, поэтому игра в Super никогда не показывает больше 120 fps, а Ultra — на максимальной частоте панели. Интерполяция Qualcomm (gppservice) добавляет один сгенерированный кадр после каждого кадра игры, поэтому экран показывает вдвое больше кадров, чем сама игра, но не выше выбранной здесь частоты: игра с 60 fps показывает 120, игра с 82 fps и выше заполняет 165 Hz. «Всегда максимум» держит экран на максимальной частоте для Super и Ultra. «По интерполяции» держит частоту экрана не выше частоты кадров: 120 Hz для Super (удвоенные 60 fps) и 144 Hz для Ultra (60 fps, превращённые в 144 модулем Enable 144 via Frame Interpolation), и ничто не поднимает её до 165, пока работает интерполяция. Пока интерполяция включена, ничто другое не может опустить частоту экрана ниже выбранной. Через несколько секунд после включения в журнале появляется строка «interpolation check». Если экран работает быстрее, чем выдают игра и интерполяция, движение может дёргаться, поэтому проверяйте для каждой игры. Применяется при следующем включении интерполяции.</string>
+    <string name="loc_0732" formatted="false">Сколько длится плавное появление AOD при выключении экрана и исчезновение при скрытии.</string>
+    <string name="loc_0733" formatted="false">Сколько панель громкости остаётся на экране после последнего нажатия кнопки или касания (стандартно: около 3 секунд). Работает на панели One UI 8 и на шкале RedMagic. Применится при следующем открытии панели.</string>
+    <string name="loc_0734" formatted="false">Сколько значков приложений AOD показывает до значка «ещё». Перезапустите System UI.</string>
+    <string name="loc_0735" formatted="false">Число значков уведомлений</string>
+    <string name="loc_0736" formatted="false">Сколько значков уведомлений показывать до точки / счётчика переполнения. «Сколько поместится» заполняет всё свободное место.</string>
+    <string name="loc_0737" formatted="false">Сколько широких плиток находится над ползунком яркости и как они расположены. Остальные плитки переходят в сетку малых; ничего не удаляется. Только в портретной ориентации. Применяется сразу; высота компактной шторки подстраивается.</string>
+    <string name="loc_0738" formatted="false">Насколько панель выше, чем у RedMagic (по умолчанию: +80 dp на панели One UI, стандартная у RedMagic). Панель никогда не выходит за пределы экрана (в альбомной ориентации она ниже). Работает на панели One UI 8 и на шкале RedMagic. Применится при следующем открытии панели.</string>
+    <string name="loc_0739" formatted="false">Как часто обновляются данные на экране блокировки.</string>
+    <string name="loc_0740" formatted="false">Как часто обновляются данные в строке состояния.</string>
+    <string name="loc_0741" formatted="false">Насколько плотный цвет плитки папки.</string>
+    <string name="loc_0742" formatted="false">Толщина шкалы. По умолчанию: 40 dp на панели One UI (размытая подложка вокруг на 4 dp шире, кнопка режима звонка подстраивается), 20 dp на собственной шкале RedMagic. Работает на панели One UI 8 и на шкале RedMagic. Применится при следующем открытии панели.</string>
+    <string name="loc_0743" formatted="false">Оттенок</string>
+    <string name="loc_0744" formatted="false">Я использую One UI Home (скрыть стандартный лаунчер и недавние)</string>
+    <string name="loc_0745" formatted="false">Дата ISO</string>
+    <string name="loc_0746" formatted="false">Значок и название над карточками</string>
+    <string name="loc_0747" formatted="false">Цвет значка</string>
+    <string name="loc_0748" formatted="false">Ошибка экспорта значков: </string>
+    <string name="loc_0749" formatted="false">Сдвиг значка влево / вправо</string>
+    <string name="loc_0750" formatted="false">Сдвиг значка вверх / вниз</string>
+    <string name="loc_0751" formatted="false">Только значок</string>
+    <string name="loc_0752" formatted="false">Непрозрачность значка</string>
+    <string name="loc_0753" formatted="false">Набор значков</string>
+    <string name="loc_0754" formatted="false">Авторы наборов значков</string>
+    <string name="loc_0755" formatted="false">Наборы значков, вид Wi-Fi / сигнала, цвет, размер, непрозрачность и положение значков строки состояния</string>
+    <string name="loc_0756" formatted="false">Значок из набора анимации (icon.webp)</string>
+    <string name="loc_0757" formatted="false">Размер значка</string>
+    <string name="loc_0758" formatted="false">Стиль значка</string>
+    <string name="loc_0759" formatted="false">Zip со значками</string>
+    <string name="loc_0760" formatted="false">Iconify от Mahmud0808</string>
+    <string name="loc_0761" formatted="false">Значки</string>
+    <string name="loc_0762" formatted="false">Только значки (без подписей)</string>
+    <string name="loc_0763" formatted="false">Значков в ряду в открытой папке.</string>
+    <string name="loc_0764" formatted="false">Символ в покое на экране блокировки · изображения «Rising» — графика UDFPS из RisingOS (Apache 2.0) через nubia-ly</string>
+    <string name="loc_0765" formatted="false">Игнорировать фиксированную ориентацию</string>
+    <string name="loc_0766" formatted="false">Импорт своих кадров зарядки…</string>
+    <string name="loc_0767" formatted="false">Импорт своих кадров отпечатка…</string>
+    <string name="loc_0768" formatted="false">Ошибка импорта</string>
+    <string name="loc_0769" formatted="false">Ошибка импорта: </string>
+    <string name="loc_0770" formatted="false">Импортировать свою загрузочную анимацию…</string>
+    <string name="loc_0771" formatted="false">Импортировано</string>
+    <string name="loc_0772" formatted="false">Импортировано &quot;</string>
+    <string name="loc_0773" formatted="false">Импортированный (папка выбирается ниже)</string>
+    <string name="loc_0774" formatted="false">Импортированная раскладка</string>
+    <string name="loc_0775" formatted="false">Импорт значков…</string>
+    <string name="loc_0776" formatted="false">Импорт…</string>
+    <string name="loc_0777" formatted="false">Импорт…</string>
+    <string name="loc_0778" formatted="false">В Game Space</string>
+    <string name="loc_0779" formatted="false">В автоматическом (умном) режиме частоты обновления ZTE ограничивает верхнюю ступень 120 Hz. Если включено, авторежим переключается между 60 Hz и максимальной частотой панели (165 Hz с модом DTBO) точно так же, как стандартно между 60 и 120: приложения, прокрутка и игры получают 165, в простое частота по-прежнему снижается. Настройки продолжают работать. Вступает в силу после перезагрузки или однократного изменения частоты обновления в настройках.</string>
+    <string name="loc_0780" formatted="false">В своей раскладке меню значки сохраняют свою ячейку: при перемещении значка остаётся пустое место, пустые ячейки допустимы где угодно, на странице может быть одно приложение, а если удержать значок у правого края последней страницы, добавится новая. Выкл. = значки идут плотно (пустоты закрываются). Откройте меню заново.</string>
+    <string name="loc_0781" formatted="false">Бесконечная прокрутка главного экрана</string>
+    <string name="loc_0782" formatted="false">Добавляет отступы с обеих сторон каждой страницы постраничного меню, чтобы соседние страницы не обрезались по краям экрана при листании (как в One UI). Только с горизонтальным постраничным меню. После изменения перезапустите лаунчер.</string>
+    <string name="loc_0783" formatted="false">Внутри шкалы внизу (по умолчанию в One UI) или под шкалой (по умолчанию в RedMagic). Для размещения внутри шкала должна быть толщиной не менее 24 dp. В любом случае нажатие на значок отключает звук. Работает на панели One UI 8 и на шкале RedMagic. Применится при следующем открытии панели.</string>
+    <string name="loc_0784" formatted="false">Вдохновение для упорядоченного приложения настройки</string>
+    <string name="loc_0785" formatted="false">Мгновенно</string>
+    <string name="loc_0786" formatted="false">Inter (Rasmus Andersson) и Poppins (Indian Type Foundry)</string>
+    <string name="loc_0787" formatted="false">Доставка завтра</string>
+    <string name="loc_0788" formatted="false">Курсивные часы</string>
+    <string name="loc_0789" formatted="false">Его процесс продолжил работу, поэтому изменения пока не видны. Мягкая перезагрузка гарантированно перезапустит его (около 15 секунд).</string>
+    <string name="loc_0790" formatted="false">Просто задать</string>
+    <string name="loc_0791" formatted="false">Сохранять уведомления после разблокировки</string>
+    <string name="loc_0792" formatted="false">AOD в режиме сверхэкономии</string>
+    <string name="loc_0793" formatted="false">Оставляет большие часы RedMagic и дату вверху Центра управления. Выкл. = маленькие часы в строке значков, как в One UI. Перезапустите System UI.</string>
+    <string name="loc_0794" formatted="false">Назначение клавиш: параметры геймпада X-Gravity</string>
+    <string name="loc_0795" formatted="false">Назначение клавиш: непрерывное нажатие триггеров</string>
+    <string name="loc_0796" formatted="false">Область действия LSPosed</string>
+    <string name="loc_0797" formatted="false">Подпись над значком</string>
+    <string name="loc_0798" formatted="false">Число строк подписи</string>
+    <string name="loc_0799" formatted="false">Крупный (85 %)</string>
+    <string name="loc_0800" formatted="false">Большой отступ</string>
+    <string name="loc_0801" formatted="false">Раскладка больших плиток</string>
+    <string name="loc_0802" formatted="false">Форма больших плиток</string>
+    <string name="loc_0803" formatted="false">С последней страницы переход на первую.</string>
+    <string name="loc_0804" formatted="false">Оставляет кнопки заголовка как в RedMagic (шестерёнка и меню ⋮) вместо кнопок One UI Изменить, Питание и Настройки. Перезапустите System UI.</string>
+    <string name="loc_0805" formatted="false">Влево на 2 dp</string>
+    <string name="loc_0806" formatted="false">Влево на 4 dp</string>
+    <string name="loc_0807" formatted="false">Влево на 8 dp</string>
+    <string name="loc_0808" formatted="false">Слева в столбик</string>
+    <string name="loc_0809" formatted="false">Позволяет включать Super Resolution / повышенное качество изображения в режиме «Баланс» или энергосбережения, а не только в режиме Rise.</string>
+    <string name="loc_0810" formatted="false">Super Resolution остаётся включённым в режиме производительности Diablo (экстремальном) и больше не отключается автоматически.</string>
+    <string name="loc_0811" formatted="false">Позволяет открыть любое приложение в плавающем мини-окне (WindowReply) из недавних / Game Space, а не только приложения из белого списка. Нужна перезагрузка.</string>
+    <string name="loc_0812" formatted="false">Межбуквенный интервал</string>
+    <string name="loc_0813" formatted="false">Слабое (30 %)</string>
+    <string name="loc_0814" formatted="false">Режим подсветки</string>
+    <string name="loc_0815" formatted="false">Подсветка</string>
+    <string name="loc_0816" formatted="false">Облегчённый Game Assist при запуске игры (экспериментально)</string>
+    <string name="loc_0817" formatted="false">Подсветка: настройки подсветки вентилятора</string>
+    <string name="loc_0818" formatted="false">Подсветка: новый протокол</string>
+    <string name="loc_0819" formatted="false">Загрузка значков…</string>
+    <string name="loc_0820" formatted="false">Экран блокировки</string>
+    <string name="loc_0821" formatted="false">Экран блокировки и AOD</string>
+    <string name="loc_0822" formatted="false">Цвет часов экрана блокировки</string>
+    <string name="loc_0823" formatted="false">Непрозрачность часов экрана блокировки</string>
+    <string name="loc_0824" formatted="false">Размер часов экрана блокировки</string>
+    <string name="loc_0825" formatted="false">Цвет даты экрана блокировки</string>
+    <string name="loc_0826" formatted="false">Непрозрачность даты экрана блокировки</string>
+    <string name="loc_0827" formatted="false">Размер даты экрана блокировки</string>
+    <string name="loc_0828" formatted="false">Показатели на экране блокировки</string>
+    <string name="loc_0829" formatted="false">Видео на экране блокировки</string>
+    <string name="loc_0830" formatted="false">Видео на экране блокировки установлено (%.1f s). Заблокируйте телефон, чтобы увидеть его.</string>
+    <string name="loc_0831" formatted="false">Видео на экране блокировки…</string>
+    <string name="loc_0832" formatted="false">Журналирование выключено. Включите «Запись журнала» выше, затем выполните то, что хотите проверить.</string>
+    <string name="loc_0833" formatted="false">Журналирование выключено</string>
+    <string name="loc_0834" formatted="false">Журналирование включено</string>
+    <string name="loc_0835" formatted="false">Ассистент по удержанию питания</string>
+    <string name="loc_0836" formatted="false">Вид ползунка громкости в Центре управления. «One UI 8» — полоса Samsung: серая скруглённая дорожка, светлая скруглённая заливка, начинающаяся кругом вокруг значка динамика (значок темнеет для читаемости). «One UI» соответствует старому стилю яркости One UI.</string>
+    <string name="loc_0837" formatted="false">Стили (пресеты)</string>
+    <string name="loc_0838" formatted="false">По кругу (больше расход батареи)</string>
+    <string name="loc_0839" formatted="false">Повторять, пока виден экран блокировки</string>
+    <string name="loc_0840" formatted="false">Отключение при низком заряде</string>
+    <string name="loc_0841" formatted="false">Ниже (60 dp)</string>
+    <string name="loc_0842" formatted="false">Ниже (80 dp)</string>
+    <string name="loc_0843" formatted="false">Лунная дата на AOD</string>
+    <string name="loc_0844" formatted="false">Коллаборация Luo Tianyi (если есть)</string>
+    <string name="loc_0845" formatted="false">Издание Luo Tianyi</string>
+    <string name="loc_0846" formatted="false">Макросы и комбо в любой игре</string>
+    <string name="loc_0847" formatted="false">Создано и протестировано на REDMAGIC 10S Pro (NX789J) с китайской прошивкой RedMagic OS 11.0.11 (Android 16). </string>
+    <string name="loc_0848" formatted="false">Магия</string>
+    <string name="loc_0849" formatted="false">Magic Voice: во время звонков</string>
+    <string name="loc_0850" formatted="false">Уменьшает или увеличивает часы AOD (вместе с датой и батареей).</string>
+    <string name="loc_0851" formatted="false">Уменьшает или увеличивает значки уведомлений на AOD. Перезапустите System UI.</string>
+    <string name="loc_0852" formatted="false">Магазин тем считает телефон выбранным коллаборационным изданием, чтобы можно было применить его фирменную тему, AOD и обои.</string>
+    <string name="loc_0853" formatted="false">Делает фон карточек частично прозрачным (текст и значки остаются непрозрачными). Применяется сразу.</string>
+    <string name="loc_0854" formatted="false">Делает строку даты частично прозрачной.</string>
+    <string name="loc_0855" formatted="false">Делает символ отпечатка в покое (стандартный или свой) полупрозрачным на экране блокировки и экране PIN-кода. Применяется при следующем появлении значка.</string>
+    <string name="loc_0856" formatted="false">Немного уменьшает круглые плитки внутри ячеек, чтобы между ними было свободное место (как в One UI), и слегка увеличивает отступ между рядами. Размер подписей не меняется. Применяется при следующем открытии панели; если нет — перезапустите System UI.</string>
+    <string name="loc_0857" formatted="false">Делает системные значки состояния частично прозрачными. Применится в течение минуты.</string>
+    <string name="loc_0858" formatted="false">Делает время частично прозрачным.</string>
+    <string name="loc_0859" formatted="false">Делает всю строку состояния выше или ниже; приложения и экран блокировки подстраиваются. Если значки обрезаются, оставьте 95 % или больше. После изменения перезапустите System UI.</string>
+    <string name="loc_0860" formatted="false">Отметить всё как просмотренное</string>
+    <string name="loc_0861" formatted="false">По интерполяции: Super 120 Hz, Ultra 144 Hz</string>
+    <string name="loc_0862" formatted="false">По длительности стандартной анимации</string>
+    <string name="loc_0863" formatted="false">Максимум строк в подписях малых плиток (длинные названия обрезаются с …). Портретная панель и Центр управления.</string>
+    <string name="loc_0864" formatted="false">Максимум рядов на странице (ландшафт)</string>
+    <string name="loc_0865" formatted="false">Максимум рядов на странице (портрет)</string>
+    <string name="loc_0866" formatted="false">Максимум рядов; если не помещаются, показывается меньше</string>
+    <string name="loc_0867" formatted="false">Вывод звука</string>
+    <string name="loc_0868" formatted="false">Среднее (50 %)</string>
+    <string name="loc_0869" formatted="false">Средний (70 %)</string>
+    <string name="loc_0870" formatted="false">Средний отступ</string>
+    <string name="loc_0871" formatted="false">Сообщения</string>
+    <string name="loc_0872" formatted="false">Мини-значки в папках меню</string>
+    <string name="loc_0873" formatted="false">Мобильные данные</string>
+    <string name="loc_0874" formatted="false">Стиль мобильного сигнала</string>
+    <string name="loc_0875" formatted="false">Режимы</string>
+    <string name="loc_0876" formatted="false">Модуль активен</string>
+    <string name="loc_0877" formatted="false">Модуль активен</string>
+    <string name="loc_0878" formatted="false">Модуль не активен — включите его в LSPosed и перезагрузите телефон</string>
+    <string name="loc_0879" formatted="false">Пн 03-21 12:34</string>
+    <string name="loc_0880" formatted="false">Пн 12:34</string>
+    <string name="loc_0881" formatted="false">Пн 12:34:56</string>
+    <string name="loc_0882" formatted="false">Месяц и число</string>
+    <string name="loc_0883" formatted="false">Месяц/день/год</string>
+    <string name="loc_0884" formatted="false">Ещё</string>
+    <string name="loc_0885" formatted="false">Больше (или чуть меньше) места между карточками в шторке и на экране блокировки. После изменения перезапустите System UI.</string>
+    <string name="loc_0886" formatted="false">Другие приложения</string>
+    <string name="loc_0887" formatted="false">Сдвигает часы AOD (вместе с датой и батареей) вверх или вниз по экрану. Защита от выгорания по-прежнему немного сдвигает их вокруг нового места.</string>
+    <string name="loc_0888" formatted="false">Перемещает ползунок яркости над большими плитками или под сетку малых плиток. Только портретная панель.</string>
+    <string name="loc_0889" formatted="false">Отодвигает часы и батарею дальше от краёв экрана или немного ближе. После изменения перезапустите System UI.</string>
+    <string name="loc_0890" formatted="false">Сдвигает дату влево или вправо: на несколько dp или на любое расстояние до 120 dp при вводе значения.</string>
+    <string name="loc_0891" formatted="false">Сдвигает дату вверх или вниз: на несколько dp или на любое расстояние до 120 dp при вводе значения.</string>
+    <string name="loc_0892" formatted="false">Сдвигает символ отпечатка в покое вбок — для своего значка, который не совпадает с сенсором. Разблокировка по-прежнему по касанию настоящего сенсора. Применяется при следующем появлении значка.</string>
+    <string name="loc_0893" formatted="false">Сдвигает символ отпечатка в покое вверх или вниз — для своего значка, который не совпадает с сенсором. Разблокировка по-прежнему по касанию настоящего сенсора. Применяется при следующем появлении значка.</string>
+    <string name="loc_0894" formatted="false">Сдвигает индикатор скорости сети в сторону в строке состояния. Применяется при следующем обновлении скорости.</string>
+    <string name="loc_0895" formatted="false">Сдвигает индикатор скорости сети вверх или вниз в строке состояния. Применяется при следующем обновлении скорости.</string>
+    <string name="loc_0896" formatted="false">Сдвигает кнопки меню питания вверх или вниз по экрану. Любое значение от 400 dp вверх до 400 dp вниз. Работает с кнопками RedMagic и One UI 8. Применится при следующем открытии меню.</string>
+    <string name="loc_0897" formatted="false">Сдвигает время влево или вправо: на несколько dp или на любое расстояние до 120 dp при вводе значения.</string>
+    <string name="loc_0898" formatted="false">Сдвигает время вверх или вниз: на несколько dp или на любое расстояние до 120 dp при вводе значения.</string>
+    <string name="loc_0899" formatted="false">Отодвигает панель громкости от края экрана (стандартно: у самого края, за вырезом камеры). Любое значение до 160 dp. Работает на панели One UI 8 и на шкале RedMagic. Применится при следующем открытии панели.</string>
+    <string name="loc_0900" formatted="false">Сдвигает панель громкости вверх или вниз вдоль края экрана (RedMagic располагает её по центру). Любое значение от 400 dp вверх до 400 dp вниз. Работает на панели One UI 8 и на шкале RedMagic. Применится при следующем открытии панели.</string>
+    <string name="loc_0901" formatted="false">Намного выше (120 dp)</string>
+    <string name="loc_0902" formatted="false">Намного выше (160 dp)</string>
+    <string name="loc_0903" formatted="false">Намного ниже (120 dp)</string>
+    <string name="loc_0904" formatted="false">Намного ниже (160 dp)</string>
+    <string name="loc_0905" formatted="false">Значки NEW</string>
+    <string name="loc_0906" formatted="false">Метки «НОВОЕ»…</string>
+    <string name="loc_0907" formatted="false">NFC: без звука касания</string>
+    <string name="loc_0908" formatted="false">NFC: чтение меток при выключенном / заблокированном экране</string>
+    <string name="loc_0909" formatted="false">Уже (отступ на 16 dp больше)</string>
+    <string name="loc_0910" formatted="false">Уже (отступ на 4 dp больше)</string>
+    <string name="loc_0911" formatted="false">Уже (отступ на 8 dp больше)</string>
+    <string name="loc_0912" formatted="false">Более узкие карточки с отступами по бокам или более широкие, ближе к краям экрана. После изменения перезапустите System UI.</string>
+    <string name="loc_0913" formatted="false">Для применения нужен перезапуск: </string>
+    <string name="loc_0914" formatted="false">Для применения нужен перезапуск System UI.</string>
+    <string name="loc_0915" formatted="false">Для применения нужна перезагрузка.</string>
+    <string name="loc_0916" formatted="false">Сначала включите “</string>
+    <string name="loc_0917" formatted="false">Скорость сети</string>
+    <string name="loc_0918" formatted="false">Цвет скорости сети</string>
+    <string name="loc_0919" formatted="false">Сдвиг скорости сети влево / вправо</string>
+    <string name="loc_0920" formatted="false">Сдвиг скорости сети вверх / вниз</string>
+    <string name="loc_0921" formatted="false">Обновление скорости сети каждую секунду</string>
+    <string name="loc_0922" formatted="false">Стиль скорости сети</string>
+    <string name="loc_0923" formatted="false">Размер текста скорости сети</string>
+    <string name="loc_0924" formatted="false">Никогда не отключать</string>
+    <string name="loc_0925" formatted="false">Новая настройка.</string>
+    <string name="loc_0926" formatted="false">Новое: помимо пресетов принимает любой цвет (Свой цвет…).</string>
+    <string name="loc_0927" formatted="false">Новое: помимо пресетов принимает любое значение (ползунок или ввод).</string>
+    <string name="loc_0928" formatted="false">Рядом с часами (слева)</string>
+    <string name="loc_0929" formatted="false">При подключении кабеля не появляется диалог «Режим работы USB». Уведомление USB по-прежнему открывает выбор по нажатию.</string>
+    <string name="loc_0930" formatted="false">Без предупреждения о громкости</string>
+    <string name="loc_0931" formatted="false">Без 2-секундной заставки «Сканирование» и онлайн-проверки на рекламу и вирусы перед экраном установки.</string>
+    <string name="loc_0932" formatted="false">Без ограничения в 3 окна</string>
+    <string name="loc_0933" formatted="false">Без запроса пароля через 72 часа</string>
+    <string name="loc_0934" formatted="false">В этом zip не найдено значков приложений. Нужен appfilter.xml с изображениями или изображения с именами приложений (например, com.whatsapp.png).</string>
+    <string name="loc_0935" formatted="false">Нет подходящих приложений.</string>
+    <string name="loc_0936" formatted="false">Без всплывающих уведомлений</string>
+    <string name="loc_0937" formatted="false">Игры не найдены. Добавьте игру в Game Space или отметьте «Все приложения».</string>
+    <string name="loc_0938" formatted="false">Без предупреждения о высокой громкости</string>
+    <string name="loc_0939" formatted="false">Приложение с набором значков не установлено. Выберите zip со значками (appfilter.xml набора с изображениями, изображения с именами приложений, например com.whatsapp.png, или тема Xiaomi .mtz) или установите набор из Play Store.</string>
+    <string name="loc_0940" formatted="false">Набор значков не установлен. Установите любой из Play Store (с поддержкой Nova, ADW или Apex) и вернитесь сюда.</string>
+    <string name="loc_0941" formatted="false">В этой папке не найдено кадров</string>
+    <string name="loc_0942" formatted="false">Видео для экрана блокировки пока нет.</string>
+    <string name="loc_0943" formatted="false">Записей в журнале пока нет. Откройте перехваченное приложение (Game Space, лаунчер…) и вернитесь.</string>
+    <string name="loc_0944" formatted="false">Нет звука и вибрации уведомлений, пока экран включён и разблокирован; индикатор и шторка работают. Нужна перезагрузка.</string>
+    <string name="loc_0945" formatted="false">Нет постоянного уведомления для приложений, показывающих наложения. Нужна перезагрузка.</string>
+    <string name="loc_0946" formatted="false">Без термотроттлинга частоты и эффектов</string>
+    <string name="loc_0947" formatted="false">Без вибрации при удержании клавиш громкости</string>
+    <string name="loc_0948" formatted="false">Нет</string>
+    <string name="loc_0949" formatted="false">Нет (скрыть стандартный эффект)</string>
+    <string name="loc_0950" formatted="false">Пока нет</string>
+    <string name="loc_0951" formatted="false">Нет: чёрные полосы, без растяжения</string>
+    <string name="loc_0952" formatted="false">Не активен</string>
+    <string name="loc_0953" formatted="false">Пока не активен</string>
+    <string name="loc_0954" formatted="false">Не связано с nubia, ZTE или REDMAGIC. REDMAGIC — их товарный знак.</string>
+    <string name="loc_0955" formatted="false">Не ускорено</string>
+    <string name="loc_0956" formatted="false">Ничего не изменится, пока вы не примените.</string>
+    <string name="loc_0957" formatted="false">Без растяжения: эталон для режимов ниже</string>
+    <string name="loc_0958" formatted="false">Нечего сохранить</string>
+    <string name="loc_0959" formatted="false">Нечего отправить</string>
+    <string name="loc_0960" formatted="false">Углы карточек уведомлений</string>
+    <string name="loc_0961" formatted="false">Отделка карточек уведомлений</string>
+    <string name="loc_0962" formatted="false">Вид и поведение карточек уведомлений, значки уведомлений в строке состояния, стили ползунка громкости и меню питания</string>
+    <string name="loc_0963" formatted="false">Непрозрачность карточек уведомлений</string>
+    <string name="loc_0964" formatted="false">Боковой отступ карточек уведомлений</string>
+    <string name="loc_0965" formatted="false">Оттенок карточек уведомлений</string>
+    <string name="loc_0966" formatted="false">Непрозрачность значков уведомлений</string>
+    <string name="loc_0967" formatted="false">Размер значков уведомлений</string>
+    <string name="loc_0968" formatted="false">Значки уведомлений</string>
+    <string name="loc_0969" formatted="false">Значки уведомлений в строке состояния</string>
+    <string name="loc_0970" formatted="false">Значки уведомлений на AOD</string>
+    <string name="loc_0971" formatted="false">Уведомления</string>
+    <string name="loc_0972" formatted="false">Уведомления и строка состояния показывают маленький значок, созданный приложением, вместо значка приложения из лаунчера.</string>
+    <string name="loc_0973" formatted="false">Уведомления больше не появляются плавающим баннером поверх текущего экрана, а сразу попадают в шторку. Закреплённые вами баннеры (и полноэкранные будильники / звонки) по-прежнему показываются.</string>
+    <string name="loc_0974" formatted="false">Уведомления, уже просмотренные на экране блокировки, остаются там, пока вы их не смахнёте, а не исчезают после первой разблокировки.</string>
+    <string name="loc_0975" formatted="false">Уведомления, громкость и меню питания</string>
+    <string name="loc_0976" formatted="false">Сдвиг по горизонтали</string>
+    <string name="loc_0977" formatted="false">Сдвиг системных значков по горизонтали</string>
+    <string name="loc_0978" formatted="false">Сдвиг системных значков вверх / вниз</string>
+    <string name="loc_0979" formatted="false">Сдвиг вверх / вниз</string>
+    <string name="loc_0980" formatted="false">Дата цифрами</string>
+    <string name="loc_0981" formatted="false">Градиент «Океан»</string>
+    <string name="loc_0982" formatted="false">Выкл.</string>
+    <string name="loc_0983" formatted="false">Выкл. (авто ZTE / Настройки)</string>
+    <string name="loc_0984" formatted="false">Выкл. (без сдвига)</string>
+    <string name="loc_0985" formatted="false">Выкл. (стандарт)</string>
+    <string name="loc_0986" formatted="false">Выкл.: ничего не записывается (ошибки по-прежнему попадают в журнал LSPosed)</string>
+    <string name="loc_0987" formatted="false">Выкл.: клип воспроизводится без звука. Вкл.: звук играет при каждом запуске. Применится при следующем включении экрана.</string>
+    <string name="loc_0988" formatted="false">Вкл.</string>
+    <string name="loc_0989" formatted="false">Вкл.: твики записывают сюда свои действия</string>
+    <string name="loc_0990" formatted="false">One UI (верхняя треть)</string>
+    <string name="loc_0991" formatted="false">One UI 8 = вид Samsung: значок приложения по центру над каждой карточкой, без названия и кнопок (нажмите на значок для меню), более круглые и немного меньшие карточки, кнопка «Закрыть все» внизу. </string>
+    <string name="loc_0992" formatted="false">Меню приложений One UI 8</string>
+    <string name="loc_0993" formatted="false">Раскладка One UI 8</string>
+    <string name="loc_0994" formatted="false">Раскладка One UI 8: скрыть медиакарточку</string>
+    <string name="loc_0995" formatted="false">Раскладка One UI 8: скрыть капсулы-ярлыки</string>
+    <string name="loc_0996" formatted="false">Раскладка One UI 8: оставить большие часы и дату</string>
+    <string name="loc_0997" formatted="false">Раскладка One UI 8: стандартные кнопки заголовка</string>
+    <string name="loc_0998" formatted="false">Стиль One UI 8</string>
+    <string name="loc_0999" formatted="false">Стиль One UI 8 и твики для телефонов REDMAGIC (NX789J, RedMagic OS 11): строка состояния, Центр управления, экран блокировки, лаунчер и недавние приложения, Game Space, анимации зарядки и отпечатка пальца.</string>
+    <string name="loc_1000" formatted="false">Вид One UI 8, стандартный вид и сохранённые раскладки</string>
+    <string name="loc_1001" formatted="false">Меню питания One UI 8</string>
+    <string name="loc_1002" formatted="false">Как в One UI 8</string>
+    <string name="loc_1003" formatted="false">Размер One UI 8 (88 dp)</string>
+    <string name="loc_1004" formatted="false">Панель громкости One UI 8</string>
+    <string name="loc_1005" formatted="false">One UI 8 · в столбик</string>
+    <string name="loc_1006" formatted="false">Многоярусные часы One UI 8 или один из циферблатов в стиле ClockFace: текстовые, словами, LCD, точечная матрица, кольца и аналоговые. Перезапустите System UI.</string>
+    <string name="loc_1007" formatted="false">Циферблат часов One UI на AOD</string>
+    <string name="loc_1008" formatted="false">Размер часов One UI на AOD</string>
+    <string name="loc_1009" formatted="false">Часы One UI</string>
+    <string name="loc_1010" formatted="false">Циферблат часов One UI</string>
+    <string name="loc_1011" formatted="false">Часы One UI на AOD</string>
+    <string name="loc_1012" formatted="false">Положение часов One UI</string>
+    <string name="loc_1013" formatted="false">Размер часов One UI</string>
+    <string name="loc_1014" formatted="false">Часы One UI, виджеты и AOD</string>
+    <string name="loc_1015" formatted="false">Капсула One UI</string>
+    <string name="loc_1016" formatted="false">Кнопки быстрого доступа One UI</string>
+    <string name="loc_1017" formatted="false">Плитки виджетов One UI</string>
+    <string name="loc_1018" formatted="false">Красный, зелёный и серый как в One UI, цвет обоев, красный RedMagic, все серые, полупрозрачное стекло или белые с тёмными значками. Применится при следующем открытии меню.</string>
+    <string name="loc_1019" formatted="false">Один ряд</string>
+    <string name="loc_1020" formatted="false">Одно нажатие задаёт целую группу твиков для быстрых настроек, строки состояния, уведомлений и батареи</string>
+    <string name="loc_1021" formatted="false">Только значки на главном экране, без названий. Перезапустите лаунчер.</string>
+    <string name="loc_1022" formatted="false">Только первый раз после разблокировки</string>
+    <string name="loc_1023" formatted="false">Только для программно нарисованных стилей (Кольца, Рамка сканирования, Шестиугольник, Ромб, Точка).</string>
+    <string name="loc_1024" formatted="false">Только для постраничного меню; «Авто» вмещает столько рядов, сколько позволяет экран. После изменения перезапустите лаунчер.</string>
+    <string name="loc_1025" formatted="false">Непрозрачность</string>
+    <string name="loc_1026" formatted="false">Открыть</string>
+    <string name="loc_1027" formatted="false">Откройте LSPosed › Модули › </string>
+    <string name="loc_1028" formatted="false">Лицензии открытого ПО</string>
+    <string name="loc_1029" formatted="false">Фон открытой папки</string>
+    <string name="loc_1030" formatted="false">Столбцы открытой папки</string>
+    <string name="loc_1031" formatted="false">Углы открытой папки</string>
+    <string name="loc_1032" formatted="false">Стиль открытой папки</string>
+    <string name="loc_1033" formatted="false">Оранжевый</string>
+    <string name="loc_1034" formatted="false">Оригинальные значки уведомлений</string>
+    <string name="loc_1035" formatted="false">Контур, фаска, тонкая линия или вид One UI для ползунка яркости в Быстрых настройках и Центре управления. «One UI» окрашивает толстую дорожку в цвета Samsung с маленьким солнцем в начале; «One UI 8» также скругляет заливку и сохраняет её не меньше круга вокруг значка, как в панели Samsung. Сочетайте любой из них с «Скрыть значки солнца у ползунка яркости» для полного вида One UI.</string>
+    <string name="loc_1036" formatted="false">Контурный, градиентный, неоморфный или многослойный вид собственных ползунков RedMagic, если ни один из параметров шкалы выше не изменён. Применится при следующем открытии панели.</string>
+    <string name="loc_1037" formatted="false">Заменяет умный механизм частоты обновления ZTE: любое решение о частоте при включённом экране (списки приложений, прокрутка, простой, яркость, запросы Game Space) заменяется этой частотой — как утилита OnePlus Force165, но для всей системы. Частоты при выключенном экране / AOD не меняются. Применяется в течение секунды, без перезагрузки.</string>
+    <string name="loc_1038" formatted="false">Заменяет тайм-аут экрана на «никогда» (~24 дня) независимо от настроек. Нужна перезагрузка.</string>
+    <string name="loc_1039" formatted="false">Установщик пакетов</string>
+    <string name="loc_1040" formatted="false">У пакетов других моделей RedMagic обычно нет файлов на этом телефоне, поэтому они пропускаются автоматически.</string>
+    <string name="loc_1041" formatted="false">Индикатор страниц в меню приложений</string>
+    <string name="loc_1042" formatted="false">Высота панели</string>
+    <string name="loc_1043" formatted="false">Положение панели</string>
+    <string name="loc_1044" formatted="false">Сторона панели</string>
+    <string name="loc_1045" formatted="false">Ширина панели</string>
+    <string name="loc_1046" formatted="false">Приостанавливает все настройки, сохраняя их значения</string>
+    <string name="loc_1047" formatted="false">Процент внутри значка</string>
+    <string name="loc_1048" formatted="false">Процент рядом со значком</string>
+    <string name="loc_1049" formatted="false">Только процент (без значка)</string>
+    <string name="loc_1050" formatted="false">Точка доступа</string>
+    <string name="loc_1051" formatted="false">Отключить лимит фантомных процессов</string>
+    <string name="loc_1052" formatted="false">Телефон (слева) и камера (справа) в круглых полупрозрачных кнопках в нижних углах, подсказка RedMagic о свайпе скрыта. Проводите от угла, как раньше. Перезапустите System UI.</string>
+    <string name="loc_1053" formatted="false">Phone Manager (heartyservice) никогда не показывает рекламу: проверка advertising_control и переключатель рекламы в блокировке приложений всегда считаются выключенными. Перезапустите Phone Manager.</string>
+    <string name="loc_1054" formatted="false">Phone Manager сообщает о поддержке альбомной ориентации (ro.build.supportLandscape), поэтому его страницы поворачиваются. Перезапустите Phone Manager.</string>
+    <string name="loc_1055" formatted="false">Phone Manager: альбомная ориентация</string>
+    <string name="loc_1056" formatted="false">Phone Manager: без рекламы</string>
+    <string name="loc_1057" formatted="false">Передача фото (PTP)</string>
+    <string name="loc_1058" formatted="false">Выберите .zip</string>
+    <string name="loc_1059" formatted="false">Выберите bootanimation.zip (desc.txt + кадры part0/, part1/…, без сжатия). Затем выберите «Своя» выше.</string>
+    <string name="loc_1060" formatted="false">Выберите файл</string>
+    <string name="loc_1061" formatted="false">Выберите папку</string>
+    <string name="loc_1062" formatted="false">Выберите папку с кадрами PNG/WEBP/JPG (по порядку имён файлов). Они копируются в </string>
+    <string name="loc_1063" formatted="false">Выберите папку с кадрами PNG/WEBP/JPG (сортировка по имени файла, рекомендуются квадратные с прозрачным фоном, до 400 кадров; используются первые 120). Файл icon.png / icon.webp в той же папке станет значком в покое для стиля «Значок из набора анимации».</string>
+    <string name="loc_1064" formatted="false">Выберите короткое видео (до 60 с, 100 МБ) для воспроизведения за часами AOD при выключении экрана: любой свой ролик или анимации AOD из китайской прошивки (сначала скопируйте их из aodfiles на телефон). Воспроизводится без звука.</string>
+    <string name="loc_1065" formatted="false">Выберите начальный стиль</string>
+    <string name="loc_1066" formatted="false">Выберите видео</string>
+    <string name="loc_1067" formatted="false">Выберите видео (или отправьте его сюда из галереи через «Установить как» / «Поделиться» › «Видео на экране блокировки») и укажите фрагмент до 20 секунд. Как видео на экране блокировки у Samsung: оно воспроизводится при включении экрана, пока телефон заблокирован; на главном экране остаются обои.</string>
+    <string name="loc_1068" formatted="false">Выберите видео и отрезок до 20 секунд. Оно воспроизводится при включении экрана на заблокированном телефоне, </string>
+    <string name="loc_1069" formatted="false">Выберите вид для отдельных игр (например, вид iPad только для PUBG). Игры без своего выбора используют «Вид игры» выше. Для каждого варианта показано, как будет выглядеть игра. Применяется при следующем открытии игры, без перезагрузки.</string>
+    <string name="loc_1070" formatted="false">Выбрать другое</string>
+    <string name="loc_1071" formatted="false">Выбрать другое видео</string>
+    <string name="loc_1072" formatted="false">Выберите игры, которые получат доп. ускорение (например, только PUBG). Если ничего не выбрано, ускорение получают все игры Game Space. Применяется при следующем запуске игры, без перезагрузки.</string>
+    <string name="loc_1073" formatted="false">При выборе она сразу подготавливается с root; воспроизводится со следующей загрузки. Небольшой вспомогательный модуль (</string>
+    <string name="loc_1074" formatted="false">Розовый</string>
+    <string name="loc_1075" formatted="false">Платформа и UI-библиотека, Apache License 2.0</string>
+    <string name="loc_1076" formatted="false">Анимация зарядки при каждом включении экрана</string>
+    <string name="loc_1077" formatted="false">Воспроизвести музыку</string>
+    <string name="loc_1078" formatted="false">Воспроизвести один раз и плавно вернуться к обычному AOD (меньше всего расход батареи, без выгорания), оставить последний кадр на экране (статичная картинка на весь экран: помните о выгорании OLED) или повторять по кругу, пока показан AOD (не даёт телефону уснуть: заметно больше расход батареи).</string>
+    <string name="loc_1079" formatted="false">Воспроизвести один раз, затем обычный AOD</string>
+    <string name="loc_1080" formatted="false">Воспроизводить видео AOD</string>
+    <string name="loc_1081" formatted="false">Воспроизводить видео на экране блокировки</string>
+    <string name="loc_1082" formatted="false">Воспроизводить звук видео</string>
+    <string name="loc_1083" formatted="false">Мощность</string>
+    <string name="loc_1084" formatted="false">Меню питания</string>
+    <string name="loc_1085" formatted="false">Затемнение фона меню питания</string>
+    <string name="loc_1086" formatted="false">Отделка кнопок меню питания</string>
+    <string name="loc_1087" formatted="false">Расположение меню питания</string>
+    <string name="loc_1088" formatted="false">Положение меню питания</string>
+    <string name="loc_1089" formatted="false">Выключить</string>
+    <string name="loc_1090" formatted="false">Энергосбережение</string>
+    <string name="loc_1091" formatted="false">Подготовка анимации загрузки…</string>
+    <string name="loc_1092" formatted="false">Предпросмотр</string>
+    <string name="loc_1093" formatted="false">Превью, нажмите для прокрутки вверх</string>
+    <string name="loc_1094" formatted="false">Конфиденциальность и система</string>
+    <string name="loc_1095" formatted="false">Фиолетовый</string>
+    <string name="loc_1096" formatted="false">Быстро (0,3 с)</string>
+    <string name="loc_1097" formatted="false">Быстрые настройки</string>
+    <string name="loc_1098" formatted="false">Бэкенды Быстрых настроек, строки состояния, часов, значков, уведомлений, громкости и меню питания; каталог отпечатков и зарядки; набор загрузочных анимаций. Используется с разрешения</string>
+    <string name="loc_1099" formatted="false">Шторка</string>
+    <string name="loc_1100" formatted="false">Настоящий скриншот PUBG, показанный так, как его растягивает экран</string>
+    <string name="loc_1101" formatted="false">Перезагрузка</string>
+    <string name="loc_1102" formatted="false">Нужна перезагрузка</string>
+    <string name="loc_1103" formatted="false">Перезагрузить</string>
+    <string name="loc_1104" formatted="false">Перезагрузить сейчас?</string>
+    <string name="loc_1105" formatted="false">Перезагрузите один раз</string>
+    <string name="loc_1106" formatted="false">Недавние приложения</string>
+    <string name="loc_1107" formatted="false">Стиль недавних приложений</string>
+    <string name="loc_1108" formatted="false">Стили недавних приложений, постраничное меню, папки и сетка</string>
+    <string name="loc_1109" formatted="false">Недавний цвет </string>
+    <string name="loc_1110" formatted="false">Запись Red Magic Moments везде</string>
+    <string name="loc_1111" formatted="false">Запись журнала</string>
+    <string name="loc_1112" formatted="false">Запись экрана</string>
+    <string name="loc_1113" formatted="false">Красный</string>
+    <string name="loc_1114" formatted="false">Только пакеты RedMagic 10 / 10S Pro</string>
+    <string name="loc_1115" formatted="false">RedMagic CN · синее кольцо</string>
+    <string name="loc_1116" formatted="false">RedMagic CN · синее кольцо, быстрая зарядка</string>
+    <string name="loc_1117" formatted="false">RedMagic Helper от 酷安@卒迹</string>
+    <string name="loc_1118" formatted="false">RedMagic Time в режиме Diablo</string>
+    <string name="loc_1119" formatted="false">Градиент RedMagic</string>
+    <string name="loc_1120" formatted="false">Красный RedMagic</string>
+    <string name="loc_1121" formatted="false">RedMagic, проводная</string>
+    <string name="loc_1122" formatted="false">RedMagic, беспроводная</string>
+    <string name="loc_1123" formatted="false">Перерисовывает системные значки состояния и значки плиток быстрых настроек (Wi-Fi, сигнал, Bluetooth, фонарик, поворот, режим звонка, местоположение…) единым набором. «One UI 8» — скруглённый залитый набор, созданный для </string>
+    <string name="loc_1124" formatted="false">Частота обновления</string>
+    <string name="loc_1125" formatted="false">Частота обновления при интерполяции кадров</string>
+    <string name="loc_1126" formatted="false">Частота обновления, тайм-аут экрана и маленькие окна</string>
+    <string name="loc_1127" formatted="false">Запоминать Active Mode для каждой игры</string>
+    <string name="loc_1128" formatted="false">Удалить</string>
+    <string name="loc_1129" formatted="false">Удалить zip со значками</string>
+    <string name="loc_1130" formatted="false">Удалить видео с экрана блокировки?</string>
+    <string name="loc_1131" formatted="false">Удалить видео</string>
+    <string name="loc_1132" formatted="false">Убирает карточку «Воспроизвести музыку / Вывод звука». Тогда вверху остаётся собственный медиаплеер RedMagic (⋮ → показать медиаплеер). Перезапустите System UI.</string>
+    <string name="loc_1133" formatted="false">Убирает обучающую панель «проведите вниз для выхода» в пустой области режима управления одной рукой.</string>
+    <string name="loc_1134" formatted="false">Убирает подсказку вроде «Проведите вверх для разблокировки» под часами экрана блокировки.</string>
+    <string name="loc_1135" formatted="false">Убирает капсулы Device Center / Трансляция экрана / Режимы / Поделиться внизу. Перезапустите System UI.</string>
+    <string name="loc_1136" formatted="false">Убирает шестерёнку настроек из заголовка Центра управления.</string>
+    <string name="loc_1137" formatted="false">Убирает прерывание при нештатном состоянии, запись работает в любом режиме.</string>
+    <string name="loc_1138" formatted="false">Убирает виджет батареи под часами экрана блокировки. После изменения заблокируйте и разблокируйте телефон.</string>
+    <string name="loc_1139" formatted="false">Снимает ограничение на число одновременно открытых мини-окон и соответствующее предупреждение. Нужна перезагрузка.</string>
+    <string name="loc_1140" formatted="false">Убирает часы из строки состояния (часы в заголовке шторки остаются). Применится в течение минуты.</string>
+    <string name="loc_1141" formatted="false">Убирает строку даты под часами в заголовке Центра управления.</string>
+    <string name="loc_1142" formatted="false">Убирает телефон / контакты / экран вызова из списка блокировки Magic Voice, чтобы глобальное изменение голоса работало и во время звонков. Перезапустите Magic Voice.</string>
+    <string name="loc_1143" formatted="false">Убирает тактильный отклик при удержании клавиши громкости.</string>
+    <string name="loc_1144" formatted="false">Убирает чёрный список макросов и комбо в одно нажатие.</string>
+    <string name="loc_1145" formatted="false">Снимает зависящее от объёма памяти ограничение на число клонируемых приложений (showLimitedApps). Перезапустите App cloner.</string>
+    <string name="loc_1146" formatted="false">Убирает аватар многопользовательского режима из заголовка Центра управления.</string>
+    <string name="loc_1147" formatted="false">Убирает виджет следующего будильника под часами экрана блокировки. После изменения заблокируйте и разблокируйте телефон.</string>
+    <string name="loc_1148" formatted="false">Убирает рекомендацию официального магазина при установке из браузера или файлового менеджера.</string>
+    <string name="loc_1149" formatted="false">Убирает кнопку меню питания из заголовка Центра управления.</string>
+    <string name="loc_1150" formatted="false">Убирает строку поиска (и кнопку ⋮ в ней) вверху меню приложений; приложения поднимаются на её место. Перезапустите лаунчер.</string>
+    <string name="loc_1151" formatted="false">Убирает кнопку поиска из заголовка Центра управления / уведомлений.</string>
+    <string name="loc_1152" formatted="false">Убирает малый и большой значки солнца по краям ползунка; автояркость остаётся.</string>
+    <string name="loc_1153" formatted="false">Убирает кнопку изменения плиток (карандаш / меню) из заголовка Центра управления.</string>
+    <string name="loc_1154" formatted="false">Убирает виджет погоды под часами экрана блокировки (во всех трёх макетах). После изменения заблокируйте и разблокируйте телефон.</string>
+    <string name="loc_1155" formatted="false">Переименовать</string>
+    <string name="loc_1156" formatted="false">Ошибка переименования: </string>
+    <string name="loc_1157" formatted="false">Переименовать раскладку</string>
+    <string name="loc_1158" formatted="false">Отрисовка в </string>
+    <string name="loc_1159" formatted="false">Заменяет символ отпечатка на экране блокировки (и экране PIN-кода) выбранным ниже стилем. При регистрации отпечатка, в запросах приложений и на Always-on display остаётся стандартный символ. После изменения заблокируйте и разблокируйте телефон.</string>
+    <string name="loc_1160" formatted="false">Заменяет изображение стандартного эффекта, пока палец лежит на сенсоре, выбранным ниже набором. Положение и длительность сканирования берутся из анимации телефона, поэтому оставьте в Настройках любой стандартный стиль анимации (не «нет»). Применяется при следующем касании.</string>
+    <string name="loc_1161" formatted="false">Заменяет точку переполнения в строке состояния на «+N» — число значков уведомлений, которые не поместились.</string>
+    <string name="loc_1162" formatted="false">Сообщить о проблеме</string>
+    <string name="loc_1163" formatted="false">Сообщает стеку NFC, что экран включён и разблокирован, чтобы чтение меток и эмуляция карт работали при заблокированном или выключенном экране (подмена MSG_APPLY_SCREEN_STATE). Выключите и включите NFC.</string>
+    <string name="loc_1164" formatted="false">Сбросить</string>
+    <string name="loc_1165" formatted="false">Сбросить «</string>
+    <string name="loc_1166" formatted="false">Сбросить все настройки?</string>
+    <string name="loc_1167" formatted="false">Сбросить все настройки…</string>
+    <string name="loc_1168" formatted="false">Ошибка сброса: </string>
+    <string name="loc_1169" formatted="false">Сбросить эту страницу к стандартным…</string>
+    <string name="loc_1170" formatted="false">Сбросить к стандартным</string>
+    <string name="loc_1171" formatted="false">Сброс · сохранено «</string>
+    <string name="loc_1172" formatted="false">Сбрасывает все настройки лаунчера, изменённые пресетом меню One UI. Перезапустите лаунчер.</string>
+    <string name="loc_1173" formatted="false">Возвращает к стандартным все настройки, изменённые пресетом One UI. Остальные твики не затрагиваются. Перезапустите System UI.</string>
+    <string name="loc_1174" formatted="false">Перезагрузить</string>
+    <string name="loc_1175" formatted="false">Перезапустить System UI</string>
+    <string name="loc_1176" formatted="false">После изменения перезапустите System UI.</string>
+    <string name="loc_1177" formatted="false">Перезапустить System UI?</string>
+    <string name="loc_1178" formatted="false">Перезапустить все изменённые приложения</string>
+    <string name="loc_1179" formatted="false">Перезапустить все изменённые приложения?</string>
+    <string name="loc_1180" formatted="false">Перезапуск лаунчера: </string>
+    <string name="loc_1181" formatted="false">Перезапуск…</string>
+    <string name="loc_1182" formatted="false">Перезапускает Android без перезагрузки телефона (около 15 секунд). Достаточно для твиков фреймворка.</string>
+    <string name="loc_1183" formatted="false">Возвращает два самых долгих варианта тайм-аута экрана, убранных ZTE (30 минут и «никогда»), и не даёт Настройкам сбрасывать долгий тайм-аут на 1 минуту. После изменения снова откройте страницу тайм-аута.</string>
+    <string name="loc_1184" formatted="false">Ретро LCD</string>
+    <string name="loc_1185" formatted="false">Вправо на 2 dp</string>
+    <string name="loc_1186" formatted="false">Вправо на 4 dp</string>
+    <string name="loc_1187" formatted="false">Вправо на 8 dp</string>
+    <string name="loc_1188" formatted="false">Звук</string>
+    <string name="loc_1189" formatted="false">Кольца</string>
+    <string name="loc_1190" formatted="false">Rising · Стандартный</string>
+    <string name="loc_1191" formatted="false">Rising · Стандартный 1</string>
+    <string name="loc_1192" formatted="false">Rising · Стандартный 2</string>
+    <string name="loc_1193" formatted="false">Rising · Стандартный 3</string>
+    <string name="loc_1194" formatted="false">Rising · Стандартный 4</string>
+    <string name="loc_1195" formatted="false">Rising · Стандартный 5</string>
+    <string name="loc_1196" formatted="false">Rising · Прозрачный</string>
+    <string name="loc_1197" formatted="false">Rising, Cyberpunk, Valorant, Google и Google Monet (из nubia-ly / RisingOS), стандартная или ваш собственный архив. </string>
+    <string name="loc_1198" formatted="false">Эффекты RisingOS (MIUI, OnePlus, PureView, ROG…), перенесённые из nubia-ly, два набора «</string>
+    <string name="loc_1199" formatted="false">Значки и эффекты сканирования RisingOS из nubia-ly, свои кадры, скрытие значка</string>
+    <string name="loc_1200" formatted="false">Ошибка root-команды: </string>
+    <string name="loc_1201" formatted="false">Круглый</string>
+    <string name="loc_1202" formatted="false">Круглые плитки Центра управления, 5 в ряду</string>
+    <string name="loc_1203" formatted="false">Скруглённые полупрозрачные плитки под часами One UI: кольцо с уровнем заряда, сегодняшняя дата и следующий будильник («Выкл.», если его нет) — вместо виджетов экрана блокировки RedMagic. Требуются часы One UI. Перезапустите System UI.</string>
+    <string name="loc_1204" formatted="false">Скругляет углы фона карточек сильнее стандартного (26 dp — как в One UI 7/8). Применяется сразу.</string>
+    <string name="loc_1205" formatted="false">Число рядов малых плиток на странице. Дополнительные ряды появляются, только если помещаются на экране; анимация раскрытия удлиняется соответственно. Применяется при следующем открытии панели.</string>
+    <string name="loc_1206" formatted="false">Рядов на странице меню</string>
+    <string name="loc_1207" formatted="false">Рядов на странице в открытых папках главного экрана. Перезапустите лаунчер.</string>
+    <string name="loc_1208" formatted="false">Число рядов на странице в горизонтальной ориентации.</string>
+    <string name="loc_1209" formatted="false">Безопасный режим</string>
+    <string name="loc_1210" formatted="false">Безопасный режим включён</string>
+    <string name="loc_1211" formatted="false">Безопасный режим включён: все твики приостановлены. Настройки сохранены и вернутся, когда вы его выключите.</string>
+    <string name="loc_1212" formatted="false">Безопасный режим выключен: перезапуск изменённых приложений…</string>
+    <string name="loc_1213" formatted="false">Безопасный режим включён: перезапуск изменённых приложений…</string>
+    <string name="loc_1214" formatted="false">Как в «Виде игры»</string>
+    <string name="loc_1215" formatted="false">Как у часов</string>
+    <string name="loc_1216" formatted="false">Как на экране блокировки</string>
+    <string name="loc_1217" formatted="false">Та же высота</string>
+    <string name="loc_1218" formatted="false">Так же, как «Во весь экран»</string>
+    <string name="loc_1219" formatted="false">Кнопки меню питания в стиле Samsung: «Выключение» — красный круг, «Перезагрузка» — зелёный, остальные — серые, все чуть крупнее (72 dp), с жирными белыми подписями под ними. Размер, форму, цвета и подписи можно изменить ниже. Размытый фон RedMagic и подтверждение двойным нажатием сохраняются. Заменяет отделку кнопок. Применится при следующем открытии меню.</string>
+    <string name="loc_1220" formatted="false">Сохранить</string>
+    <string name="loc_1221" formatted="false">Сохранить .txt в Download</string>
+    <string name="loc_1222" formatted="false">Сохранить текущие</string>
+    <string name="loc_1223" formatted="false">Сохранить текущую раскладку</string>
+    <string name="loc_1224" formatted="false">Сохранить текущую…</string>
+    <string name="loc_1225" formatted="false">Сохраните все свои настройки как именованную раскладку, переключайтесь между раскладками, экспортируйте и импортируйте их файлами.</string>
+    <string name="loc_1226" formatted="false">Сохраните всё, что вы настроили (Центр управления, строку состояния, лаунчер, стили…), как именованную раскладку, а затем переключайтесь между раскладками или возвращайтесь к любой из них в любой момент. Раскладки также можно экспортировать в файл, чтобы сохранить или поделиться.</string>
+    <string name="loc_1227" formatted="false">Ошибка сохранения: </string>
+    <string name="loc_1228" formatted="false">Сохраните настройки как профиль, экспортируйте или импортируйте его</string>
+    <string name="loc_1229" formatted="false">Сохранено </string>
+    <string name="loc_1230" formatted="false">Сохранено &quot;</string>
+    <string name="loc_1231" formatted="false">Сохранено в Download/</string>
+    <string name="loc_1232" formatted="false">Сохранённые раскладки</string>
+    <string name="loc_1233" formatted="false">Сохранённые раскладки…</string>
+    <string name="loc_1234" formatted="false">Масштабирует строку даты относительно центра.</string>
+    <string name="loc_1235" formatted="false">Масштабирует эффект внутри стандартной области анимации вокруг сенсора.</string>
+    <string name="loc_1236" formatted="false">Масштабирует группу системных значков справа (кроме батареи и часов). Применится в течение минуты.</string>
+    <string name="loc_1237" formatted="false">Масштабирует значок в покое относительно стандартного размера.</string>
+    <string name="loc_1238" formatted="false">Масштабирует значки уведомлений слева в строке состояния.</string>
+    <string name="loc_1239" formatted="false">Масштабирует время на экране блокировки относительно центра. После изменения заблокируйте и разблокируйте телефон.</string>
+    <string name="loc_1240" formatted="false">Сканирование</string>
+    <string name="loc_1241" formatted="false">Рамка сканирования</string>
+    <string name="loc_1242" formatted="false">Схема страницы Центра управления</string>
+    <string name="loc_1243" formatted="false">Схема шторки</string>
+    <string name="loc_1244" formatted="false">Схема верхней части страницы Центра управления</string>
+    <string name="loc_1245" formatted="false">Список области действия скопирован</string>
+    <string name="loc_1246" formatted="false">Область действия: отметьте все приложения из списка в LSPosed, затем перезапустите их (или перезагрузите телефон).</string>
+    <string name="loc_1247" formatted="false">Экран</string>
+    <string name="loc_1248" formatted="false">Трансляция экрана</string>
+    <string name="loc_1249" formatted="false">Трансляция экрана: высокий FPS при выводе на ПК</string>
+    <string name="loc_1250" formatted="false">Трансляция экрана: все варианты вывода</string>
+    <string name="loc_1251" formatted="false">Трансляция экрана</string>
+    <string name="loc_1252" formatted="false">Экран никогда не гаснет</string>
+    <string name="loc_1253" formatted="false">Тайм-аут экрана 30 минут / никогда</string>
+    <string name="loc_1254" formatted="false">Скриншот</string>
+    <string name="loc_1255" formatted="false">Скриншоты в защищённых приложениях</string>
+    <string name="loc_1256" formatted="false">Поиск</string>
+    <string name="loc_1257" formatted="false">Кнопка поиска</string>
+    <string name="loc_1258" formatted="false">Кнопка поиска в Быстрых настройках</string>
+    <string name="loc_1259" formatted="false">Поиск по всем настройкам</string>
+    <string name="loc_1260" formatted="false">Секунды в часах строки состояния</string>
+    <string name="loc_1261" formatted="false">Секунды на Always-on display</string>
+    <string name="loc_1262" formatted="false">До встречи в 8!</string>
+    <string name="loc_1263" formatted="false">Выбрано</string>
+    <string name="loc_1264" formatted="false">Настройки</string>
+    <string name="loc_1265" formatted="false">Приложение «Настройки»</string>
+    <string name="loc_1266" formatted="false">Настройки, жесты, подключения и дополнения приложений</string>
+    <string name="loc_1267" formatted="false">Руководство по настройке</string>
+    <string name="loc_1268" formatted="false">Форма значков приложений (круг, сквиркл, скруглённый квадрат, квадрат, капля, One UI, ромб). Работает с адаптивными значками; тема или набор с фиксированными значками сохраняет свою форму. Перезапустите лаунчер.</string>
+    <string name="loc_1269" formatted="false">Форма плиток папок в постраничном меню: скруглённый квадрат, круг, сквиркл, квадрат, лист или One UI (скруглённый квадрат со скруглёнными мини-значками). Только для наших папок меню (своя раскладка). Откройте меню заново.</string>
+    <string name="loc_1270" formatted="false">Поделиться</string>
+    <string name="loc_1271" formatted="false">Отправить </string>
+    <string name="loc_1272" formatted="false">Отправить как файл .txt</string>
+    <string name="loc_1273" formatted="false">Острый</string>
+    <string name="loc_1274" formatted="false">Сдвигает часы влево или вправо.</string>
+    <string name="loc_1275" formatted="false">Сдвигает часы вверх или вниз.</string>
+    <string name="loc_1276" formatted="false">Сокращает задержки сканирования шаблона, нажатия и перезарядки ИИ-триггеров Game Lab. Введённое значение — во сколько раз быстрее (1 = стандарт).</string>
+    <string name="loc_1277" formatted="false">Плечевые кнопки, плагины и игровая панель работают в любом приложении, а не только в играх из белого списка. После изменения перезапустите Game Assist.</string>
+    <string name="loc_1278" formatted="false">Назначение плечевых триггеров никогда не отключается для отдельных игр.</string>
+    <string name="loc_1279" formatted="false">Показать расширенные настройки</string>
+    <string name="loc_1280" formatted="false">Показывать все пакеты коллабораций</string>
+    <string name="loc_1281" formatted="false">Показывать окно буфера обмена</string>
+    <string name="loc_1282" formatted="false">Показать скрытые параметры разработчика</string>
+    <string name="loc_1283" formatted="false">Показывать в Быстрых настройках</string>
+    <string name="loc_1284" formatted="false">Подписи в доке</string>
+    <string name="loc_1285" formatted="false">Показать предпочтительный тип сети</string>
+    <string name="loc_1286" formatted="false">Показывать название папки под плиткой цветом подписей приложений, белым или чёрным, либо скрыть его.</string>
+    <string name="loc_1287" formatted="false">Показывать число скрытых уведомлений</string>
+    <string name="loc_1288" formatted="false">Показывать уровень громкости</string>
+    <string name="loc_1289" formatted="false">Показать всё видео (полосы чёрные, как AOD, поэтому незаметны) или заполнить экран, обрезав то, что не помещается.</string>
+    <string name="loc_1290" formatted="false">Показано в 9:18 · уведомления располагаются под часами</string>
+    <string name="loc_1291" formatted="false">Показывает текстом в строке состояния текущую температуру батареи, ток заряда / разряда и мощность (данные из ядра).</string>
+    <string name="loc_1292" formatted="false">Символ отпечатка в покое не показывается на экране блокировки и экране PIN-кода; касание места сенсора по-прежнему разблокирует. Имеет приоритет над своим значком. После изменения заблокируйте и разблокируйте телефон.</string>
+    <string name="loc_1293" formatted="false">Показывает в открытой папке только значки.</string>
+    <string name="loc_1294" formatted="false">Показывает или скрывает китайскую лунную дату в стилях, где она есть.</string>
+    <string name="loc_1295" formatted="false">Показывает или скрывает строку батареи во всех стилях AOD, в том числе без отдельного переключателя.</string>
+    <string name="loc_1296" formatted="false">Показывает или скрывает значки ожидающих уведомлений во всех стилях AOD.</string>
+    <string name="loc_1297" formatted="false">Показывает точки-индикаторы страниц под постраничным меню, текущая страница — длинная яркая (как в One UI). Нажмите на полосу с точками, чтобы показать кнопку «Изменить». Только с горизонтальным постраничным меню; работает со своей раскладкой и без неё. Откройте меню заново.</string>
+    <string name="loc_1298" formatted="false">Показывает переключатель «Напоминать о долгой зарядке» (ZTE_FEATURE_SHOW_LONG_CHARGE_NOTIFY). Перезапустите приложение «Батарея».</string>
+    <string name="loc_1299" formatted="false">Показывает меню энергосбережения 5G и настройку 5G для каждого приложения. Перезапустите приложение «Батарея».</string>
+    <string name="loc_1300" formatted="false">Показывает пункт режима сверхэкономии энергии, если ZTE его убрала (ZTE_FEATURE_REMOVE_SUPER_MODE). Перезапустите приложение «Батарея».</string>
+    <string name="loc_1301" formatted="false">Показывает анимацию каждый раз, когда появляется экран блокировки во время зарядки, а не только при подключении зарядки.</string>
+    <string name="loc_1302" formatted="false">Показывает переключатель прямого питания / разделения заряда в приложении «Батарея» вне Game Space (ZTE_FEATURE_BYPASS_CHARGE_SEPARATION). Перезапустите приложение «Батарея».</string>
+    <string name="loc_1303" formatted="false">Показывает название оператора / SIM в заголовке шторки. После изменения перезапустите System UI.</string>
+    <string name="loc_1304" formatted="false">Показывает выбранный клип за часами и уведомлениями экрана блокировки вместо обоев. Разблокировка, ввод PIN-кода и Always-on display работают как раньше. Применится при следующем включении экрана.</string>
+    <string name="loc_1305" formatted="false">Показывает выбранный ролик на весь экран за часами, датой и значками уведомлений AOD при каждом его появлении. Используйте со стилем часов: собственные видео- и анимированные стили RedMagic его перекрывают.</string>
+    <string name="loc_1306" formatted="false">Показывает пункты для разработчиков, скрытые ZTE на этой модели: показ / фиксация частоты обновления, отладочные сообщения 5G и выбор режима запуска Game Space. После изменения снова откройте «Для разработчиков».</string>
+    <string name="loc_1307" formatted="false">Показывает выбор типа мобильной сети (5G/4G/3G/2G) в настройках SIM, даже если ZTE скрывает его для оператора или SIM-карты.</string>
+    <string name="loc_1308" formatted="false">Показывает пункты частоты обновления, скрытые на страницах энергосбережения (ZTE_FEATURE_POWER_SAVER_REMOVE_REFRESH_RATE и фильтр пунктов режима экономии). Перезапустите приложение «Батарея».</string>
+    <string name="loc_1309" formatted="false">Показывает кнопку поиска в заголовке шторки (нужно приложение поиска nubia / Mifavor). После изменения перезапустите System UI.</string>
+    <string name="loc_1310" formatted="false">В строку</string>
+    <string name="loc_1311" formatted="false">Отключает звуки начала, окончания и ошибки NFC (NfcService.playSound). Перезапустите службу NFC (выключите и включите NFC).</string>
+    <string name="loc_1312" formatted="false">Беззвучные уведомления при разблокировке</string>
+    <string name="loc_1313" formatted="false">Простой</string>
+    <string name="loc_1314" formatted="false">Простой: тонкая настройка скрыта</string>
+    <string name="loc_1315" formatted="false">Размер значков приложений на главном экране, в доке, в папках и в меню приложений относительно стандартного размера лаунчера. Сетка не меняется, поэтому при 120 % крупные значки могут оказаться близко к подписям. Перезапустите лаунчер.</string>
+    <string name="loc_1316" formatted="false">Размер названий приложений под значками на главном экране, в доке и в папках. Перезапустите лаунчер.</string>
+    <string name="loc_1317" formatted="false">Размер индикатора скорости сети (работает с любым стилем). После изменения перезапустите System UI.</string>
+    <string name="loc_1318" formatted="false">Размер кнопок меню питания. Применится при следующем открытии меню.</string>
+    <string name="loc_1319" formatted="false">Размер часов в строке состояния (та же настройка, что в «Часы в строке состояния»). Применяется при следующем тике часов.</string>
+    <string name="loc_1320" formatted="false">Без подтверждения режима Diablo</string>
+    <string name="loc_1321" formatted="false">Без проверки APK</string>
+    <string name="loc_1322" formatted="false">Пропускает вход в аккаунт, который магазин требует перед любой онлайн-загрузкой (темы, AOD, обоев, шрифтов).</string>
+    <string name="loc_1323" formatted="false">Наклоняет текст часов.</string>
+    <string name="loc_1324" formatted="false">Чуть плотнее (−0.02 em)</string>
+    <string name="loc_1325" formatted="false">Чуть шире (+0.02 em)</string>
+    <string name="loc_1326" formatted="false">Тонкий</string>
+    <string name="loc_1327" formatted="false">Тонкая (44 dp)</string>
+    <string name="loc_1328" formatted="false">Медленно (2 с)</string>
+    <string name="loc_1329" formatted="false">Мелкий (55 %)</string>
+    <string name="loc_1330" formatted="false">Маленькие (72 dp)</string>
+    <string name="loc_1331" formatted="false">Малый отступ</string>
+    <string name="loc_1332" formatted="false">Подписи малых плиток</string>
+    <string name="loc_1333" formatted="false">Форма малых плиток</string>
+    <string name="loc_1334" formatted="false">Малых плиток в ряду (ландшафт)</string>
+    <string name="loc_1335" formatted="false">Малых плиток в ряду (портрет)</string>
+    <string name="loc_1336" formatted="false">Мини-окно для любого приложения</string>
+    <string name="loc_1337" formatted="false">Названия приложений под значками меню мельче (86 % / 74 % от стандарта). Перезапустите лаунчер.</string>
+    <string name="loc_1338" formatted="false">Меньшие карточки показывают больше соседних приложений. Авто: One UI 8 90 %, карусель и стопка 92 %, cover flow 86 %. Только макет списка. Перезапустите лаунчер.</string>
+    <string name="loc_1339" formatted="false">Дым</string>
+    <string name="loc_1340" formatted="false">Мягкая перезагрузка</string>
+    <string name="loc_1341" formatted="false">Мягкая перезагрузка?</string>
+    <string name="loc_1342" formatted="false">Сплошной</string>
+    <string name="loc_1343" formatted="false">Режим звука</string>
+    <string name="loc_1344" formatted="false">Исходный код</string>
+    <string name="loc_1345" formatted="false">Пробел</string>
+    <string name="loc_1346" formatted="false">Интервал между карточками уведомлений</string>
+    <string name="loc_1347" formatted="false">Расстояние между цифрами часов (вводимое значение — в сотых долях ширины буквы: 5 = 0.05).</string>
+    <string name="loc_1348" formatted="false">Значок динамика</string>
+    <string name="loc_1349" formatted="false">Раздельная шторка (Центр управления)</string>
+    <string name="loc_1350" formatted="false">Разделяет скорость отдачи и загрузки на две маленькие строки вместо одного общего значения. После изменения перезапустите System UI.</string>
+    <string name="loc_1351" formatted="false">Сквиркл</string>
+    <string name="loc_1352" formatted="false">Звёздная пыль</string>
+    <string name="loc_1353" formatted="false">Начать</string>
+    <string name="loc_1354" formatted="false">Статус / вернуть стандартную</string>
+    <string name="loc_1355" formatted="false">Строка состояния</string>
+    <string name="loc_1356" formatted="false">Строка состояния и уведомления</string>
+    <string name="loc_1357" formatted="false">Часы в строке состояния</string>
+    <string name="loc_1358" formatted="false">Формат часов в строке состояния</string>
+    <string name="loc_1359" formatted="false">Высота строки состояния</string>
+    <string name="loc_1360" formatted="false">Значки строки состояния</string>
+    <string name="loc_1361" formatted="false">Боковые отступы строки состояния</string>
+    <string name="loc_1362" formatted="false">Строка состояния, жесты, данные зарядки, вид часов и даты, виджеты и Always-on display</string>
+    <string name="loc_1363" formatted="false">Цвет значков состояния</string>
+    <string name="loc_1364" formatted="false">Размер значков состояния</string>
+    <string name="loc_1365" formatted="false">Стандартно</string>
+    <string name="loc_1366" formatted="false">Стандарт (1 с)</string>
+    <string name="loc_1367" formatted="false">Стандарт (10 %)</string>
+    <string name="loc_1368" formatted="false">Стандарт (10 с)</string>
+    <string name="loc_1369" formatted="false">Стандартно (100 %)</string>
+    <string name="loc_1370" formatted="false">Стандарт (4 больших плитки в 2 ряда)</string>
+    <string name="loc_1371" formatted="false">Стандарт (4)</string>
+    <string name="loc_1372" formatted="false">Стандарт (соотношение из Game Space, если выбрано)</string>
+    <string name="loc_1373" formatted="false">Стандарт (RedMagic)</string>
+    <string name="loc_1374" formatted="false">Стандарт (Super 120 Hz, Ultra — максимальная частота панели)</string>
+    <string name="loc_1375" formatted="false">Стандартно (спрашивать каждый раз)</string>
+    <string name="loc_1376" formatted="false">Стандартно (по центру)</string>
+    <string name="loc_1377" formatted="false">Стандарт (каждую минуту)</string>
+    <string name="loc_1378" formatted="false">Стандартный (вся область анимации)</string>
+    <string name="loc_1379" formatted="false">Стандарт (как у значков)</string>
+    <string name="loc_1380" formatted="false">Стандарт (подпись под значком)</string>
+    <string name="loc_1381" formatted="false">Стандартно (без изменений)</string>
+    <string name="loc_1382" formatted="false">Стандарт (по стилю)</string>
+    <string name="loc_1383" formatted="false">Стандарт (цвет стиля)</string>
+    <string name="loc_1384" formatted="false">Стандарт (форма темы)</string>
+    <string name="loc_1385" formatted="false">Стандарт (общая скорость)</string>
+    <string name="loc_1386" formatted="false">Стандарт (вертикально, рядом с большими плитками)</string>
+    <string name="loc_1387" formatted="false">Стандартный RedMagic</string>
+    <string name="loc_1388" formatted="false">Стандартный регистр</string>
+    <string name="loc_1389" formatted="false">Стандартные часы и дата</string>
+    <string name="loc_1390" formatted="false">Стандартные значки</string>
+    <string name="loc_1391" formatted="false">Настройки стандартного лаунчера и недавних скрыты (они не работают, пока One UI Home — главный экран)</string>
+    <string name="loc_1392" formatted="false">Настройки стандартного лаунчера и недавних показаны</string>
+    <string name="loc_1393" formatted="false">Меню приложений, сетка и поведение стандартного лаунчера</string>
+    <string name="loc_1394" formatted="false">Стандартный вид</string>
+    <string name="loc_1395" formatted="false">Стандартно скорость обновляется каждые 3 секунды.</string>
+    <string name="loc_1396" formatted="false">Остановить на последнем кадре</string>
+    <string name="loc_1397" formatted="false">Остановиться на последнем кадре (как у Samsung) или повторять клип, пока виден экран блокировки (расходует больше заряда). Применится при следующем включении экрана.</string>
+    <string name="loc_1398" formatted="false">Android перестаёт завершать фоновые дочерние процессы (Termux, эмуляторы, синхронизация). Нужна перезагрузка.</string>
+    <string name="loc_1399" formatted="false">Растягивать только игру (экспериментально)</string>
+    <string name="loc_1400" formatted="false">Сила растяжения</string>
+    <string name="loc_1401" formatted="false">Контурный</string>
+    <string name="loc_1402" formatted="false">Сильное (70 %)</string>
+    <string name="loc_1403" formatted="false">Сильнее (каждые 30 с)</string>
+    <string name="loc_1404" formatted="false">Стиль подписей под кнопками. Применится при следующем открытии меню.</string>
+    <string name="loc_1405" formatted="false">Градиент «Закат»</string>
+    <string name="loc_1406" formatted="false">Super Resolution в режиме Diablo</string>
+    <string name="loc_1407" formatted="false">Режим сверхэкономии обычно отключает Always On Display; эта настройка оставляет его включённым (расходует немного батареи).</string>
+    <string name="loc_1408" formatted="false">Повышенное качество изображения в режиме «Баланс»</string>
+    <string name="loc_1409" formatted="false">Вихрь</string>
+    <string name="loc_1410" formatted="false">Синхронизация</string>
+    <string name="loc_1411" formatted="false">Система и приложения</string>
+    <string name="loc_1412" formatted="false">System UI не перезапустился</string>
+    <string name="loc_1413" formatted="false">System UI не перезапустился (всё ещё </string>
+    <string name="loc_1414" formatted="false">Шрифт System UI, анимация загрузки, Магазин тем</string>
+    <string name="loc_1415" formatted="false">System UI перезапущен (</string>
+    <string name="loc_1416" formatted="false">System UI перестаёт показывать окно «прослушивание на высокой громкости» при увеличении громкости медиа в наушниках. Системное ограничение громкости не меняется.</string>
+    <string name="loc_1417" formatted="false">Непрозрачность системных значков</string>
+    <string name="loc_1418" formatted="false">Размер системных значков</string>
+    <string name="loc_1419" formatted="false">Поведение системы: мини-окна, поворот, фоновые процессы, скриншоты, звук</string>
+    <string name="loc_1420" formatted="false">Нажмите на набор для предпросмотра · воспроизводится на экране блокировки при зарядке</string>
+    <string name="loc_1421" formatted="false">Нажмите на вариант, чтобы увидеть его здесь. Ничего не изменится, пока вы не примените.</string>
+    <string name="loc_1422" formatted="false">Нажмите для превью · показывается со следующей загрузки</string>
+    <string name="loc_1423" formatted="false">Нажмите для предпросмотра · воспроизводится, пока палец лежит на сенсоре; положение и длительность сканирования — как у анимации телефона</string>
+    <string name="loc_1424" formatted="false">Время показа по касанию</string>
+    <string name="loc_1425" formatted="false">Бирюзовый</string>
+    <string name="loc_1426" formatted="false">Созвон команды</string>
+    <string name="loc_1427" formatted="false">Капля</string>
+    <string name="loc_1428" formatted="false">Температура</string>
+    <string name="loc_1429" formatted="false">Температура + ток + мощность</string>
+    <string name="loc_1430" formatted="false">Температура + ток · напряжение · мощность</string>
+    <string name="loc_1431" formatted="false">Температура + мощность</string>
+    <string name="loc_1432" formatted="false">Размер текста относительно стандартного.</string>
+    <string name="loc_1433" formatted="false">В этом файле нет видео.</string>
+    <string name="loc_1434" formatted="false">Файл больше 300 MB.</string>
+    <string name="loc_1435" formatted="false">Этот файл не является раскладкой из </string>
+    <string name="loc_1436" formatted="false">Это не zip-файл.</string>
+    <string name="loc_1437" formatted="false">Окно «Разрешить отладку по USB?» подтверждается автоматически с «всегда разрешать с этого компьютера». Включайте только на телефоне, к которому нет доступа посторонним.</string>
+    <string name="loc_1438" formatted="false">Часы AOD показывают секунды и обновляются каждую секунду (немного больше расход энергии). После изменения перезапустите System UI.</string>
+    <string name="loc_1439" formatted="false">AOD показывает цветной значок каждого приложения вместо маленького белого значка уведомления.</string>
+    <string name="loc_1440" formatted="false">В списке клонирования доступны все установленные приложения со значком на рабочем столе, а не только поддерживаемые ZTE. Перезапустите App cloner.</string>
+    <string name="loc_1441" formatted="false">В списке главного экрана по умолчанию (Настройки &gt; Приложения &gt; Приложения по умолчанию &gt; Главный экран) отображаются и сторонние лаунчеры, а не только системные.</string>
+    <string name="loc_1442" formatted="false">Часы экрана блокировки One UI вместо стандартного стиля часов (на AOD остаются свои): циферблат, выбранный ниже, по центру в верхней трети экрана, уведомления под ним. Использует шрифт из раздела «Внешний вид → Шрифт часов экрана блокировки», если он выбран. Перезапустите System UI.</string>
+    <string name="loc_1443" formatted="false">Режим USB, который включается автоматически при подключении кабеля, вместо режима «только зарядка» до вашего выбора.</string>
+    <string name="loc_1444" formatted="false">Always On Display показывает циферблат One UI вместо стиля RedMagic: циферблат, затем дату, батарею (во время зарядки или всегда, если «Батарея на AOD» — «Всегда показывать») и значки уведомлений в раскладке AOD One UI. Использует цвет и положение часов AOD (для градиента — его первый цвет); защита от выгорания по-прежнему сдвигает их. Перерисовывается только раз в минуту.</string>
+    <string name="loc_1445" formatted="false">Меню приложений листается вбок постранично, а не вертикальным списком. Вместе с ним включите «Скрыть быструю прокрутку A–Z». После изменения перезапустите лаунчер.</string>
+    <string name="loc_1446" formatted="false">Форма шкалы: капсула как в One UI, скруглённые, мягкие или острые углы, лист, заострённые концы, тонкая линия с ползунком, сегменты, точки, контур или засечки через каждые 10 %. При формах с углами размытая подложка и кнопка режима звонка получают такие же углы. Работает на панели One UI 8 и на шкале RedMagic. Применится при следующем открытии панели.</string>
+    <string name="loc_1447" formatted="false">Полоса яркости</string>
+    <string name="loc_1448" formatted="false">Название оператора, батарея и значки состояния вверху экрана блокировки скрываются. Применится при следующем появлении экрана блокировки.</string>
+    <string name="loc_1449" formatted="false">Строка даты под часами экрана блокировки не отображается. После изменения заблокируйте и разблокируйте телефон.</string>
+    <string name="loc_1450" formatted="false">Незаполненная часть шкалы: полупрозрачное стекло, прозрачная, затемнённая, сплошная или с лёгким оттенком цвета шкалы. Работает на панели One UI 8 и на шкале RedMagic. Применится при следующем открытии панели.</string>
+    <string name="loc_1451" formatted="false">Циферблат часов One UI на AOD: как у часов One UI на экране блокировки или любой из циферблатов One UI.</string>
+    <string name="loc_1452" formatted="false">Шрифты и библиотеки в составе приложения</string>
+    <string name="loc_1453" formatted="false">Твики фреймворка загружаются при запуске Android, а перехваченные приложения смогут прочитать настройки только после одной перезагрузки.</string>
+    <string name="loc_1454" formatted="false">Фреймворк хуков</string>
+    <string name="loc_1455" formatted="false">Экран блокировки не требует PIN-код/пароль вместо отпечатка пальца через 72 ч. Нужна перезагрузка.</string>
+    <string name="loc_1456" formatted="false">Экран блокировки снова будет показывать обои.</string>
+    <string name="loc_1457" formatted="false">Кнопка с лупой вверху панели: стандарт, также в классических Быстрых настройках или убрана из Центра управления. Перезапустите System UI.</string>
+    <string name="loc_1458" formatted="false">Параметры ниже могут менять каждую часть стиля. После изменения перезапустите лаунчер.</string>
+    <string name="loc_1459" formatted="false">Максимальная частота панели (165 Hz с модом DTBO)</string>
+    <string name="loc_1460" formatted="false">Панель, появляющаяся при нажатии кнопок громкости, выглядит как у Samsung: узкая высокая панель, шкала которой заполняется от круга внизу, со значком динамика / колокольчика внутри заливки (нажмите на него, чтобы отключить звук, как раньше). Работает в свёрнутом и развёрнутом виде. Выкл.: собственная шкала RedMagic, которую тоже можно изменить параметрами ниже. Применится при следующем открытии панели.</string>
+    <string name="loc_1461" formatted="false">Пресет повреждён.</string>
+    <string name="loc_1462" formatted="false">Предпросмотр не может воспроизвести это видео (</string>
+    <string name="loc_1463" formatted="false">Круглая кнопка под карточками, кнопка «Закрыть все» в стиле One UI или без кнопки. «Авто» следует стилю. Перезапустите лаунчер.</string>
+    <string name="loc_1464" formatted="false">Часы в строке состояния обновляются каждую секунду. После изменения перезапустите System UI.</string>
+    <string name="loc_1465" formatted="false">Строка состояния, экран блокировки и панели перезагрузятся; это займёт около двух секунд.</string>
+    <string name="loc_1466" formatted="false">Система не сообщает приложениям и System UI тепловой статус выше NONE (кроме аварийного отключения), поэтому частота обновления и размытие не снижаются при нагреве. Нужна перезагрузка.</string>
+    <string name="loc_1467" formatted="false">Время в стиле часов экрана блокировки не отображается (дата и виджеты остаются). После изменения заблокируйте и разблокируйте телефон.</string>
+    <string name="loc_1468" formatted="false">Не удаётся открыть видео.</string>
+    <string name="loc_1469" formatted="false">Не удалось сохранить видео.</string>
+    <string name="loc_1470" formatted="false">У видео нет длительности.</string>
+    <string name="loc_1471" formatted="false">Длительность видео %.0f с; видео AOD может быть не длиннее 60 с.</string>
+    <string name="loc_1472" formatted="false">Видео больше 100 МБ. Выберите ролик покороче.</string>
+    <string name="loc_1473" formatted="false">Весь значок батареи с процентами (та же настройка, что в «Внешний вид»). Применяется в течение минуты.</string>
+    <string name="loc_1474" formatted="false">Магазин тем</string>
+    <string name="loc_1475" formatted="false">Темы</string>
+    <string name="loc_1476" formatted="false">Темы и отпечаток</string>
+    <string name="loc_1477" formatted="false">Эти приложения раз за разом падали с загруженными твиками, поэтому сейчас работают в стандартном виде:</string>
+    <string name="loc_1478" formatted="false">Эти твики отключают защиту (скриншоты в банковских приложениях, касания через оверлеи, последнее предупреждение перед установкой опасного APK) или позволяют телефону нагреваться сильнее, чем разрешает ZTE. Включайте их, только если точно знаете, что они вам нужны.</string>
+    <string name="loc_1479" formatted="false">Это приложение и входящие в него компоненты</string>
+    <string name="loc_1480" formatted="false">Шрифт этого приложения и шрифт System UI в стиле One UI; цифры часов One UI. SIL Open Font License 1.1</string>
+    <string name="loc_1481" formatted="false">В этом файле нет видео.</string>
+    <string name="loc_1482" formatted="false">Этот параметр меняет функцию «</string>
+    <string name="loc_1483" formatted="false">Эта программа является свободным программным обеспечением: вы можете распространять и/или изменять её на условиях GNU General Public License, опубликованной Free Software Foundation, версии 3 либо (по вашему выбору) любой более поздней версии.\n\nЭта программа распространяется в надежде, что она будет полезной, но БЕЗ КАКИХ-ЛИБО ГАРАНТИЙ; даже без подразумеваемой гарантии ТОВАРНОЙ ПРИГОДНОСТИ или ПРИГОДНОСТИ ДЛЯ ОПРЕДЕЛЁННОЙ ЦЕЛИ. Подробнее см. GNU General Public License: https://www.gnu.org/licenses/gpl-3.0.html\n\nИсходный код: </string>
+    <string name="loc_1484" formatted="false">Это видео нельзя обрезать здесь, а целиком оно слишком большое. Сначала обрежьте его до 20 секунд в видеоредакторе.</string>
+    <string name="loc_1485" formatted="false">Видео короче секунды.</string>
+    <string name="loc_1486" formatted="false">Это видео слишком большое, чтобы использовать его целиком. Сначала обрежьте его до 20 секунд в видеоредакторе.</string>
+    <string name="loc_1487" formatted="false">Плотнее (−0.05 em)</string>
+    <string name="loc_1488" formatted="false">Отделка плиток</string>
+    <string name="loc_1489" formatted="false">Сетка плиток, раскладка больших плиток, подписи, положение ползунка яркости, форма и отделка плиток</string>
+    <string name="loc_1490" formatted="false">Вид плиток</string>
+    <string name="loc_1491" formatted="false">Наклоняет строку даты.</string>
+    <string name="loc_1492" formatted="false">Наклоняет время (текстовые стили часов; стрелки циферблата не меняются).</string>
+    <string name="loc_1493" formatted="false">Режим Diablo переключается сразу, без предупреждения.</string>
+    <string name="loc_1494" formatted="false">Сверху = стандарт. Снизу (One UI) = поле поиска находится внизу над панелью навигации, точки страниц прямо над ним, а меню ⋮ (Сортировка, Изменить, Скрытые приложения) рядом и открывается вверх; приложения начинаются сверху. Нажмите, чтобы искать: пока вы вводите текст, поле наверху, как в стандарте. Скрыто = без строки поиска. Перезапустите лаунчер.</string>
+    <string name="loc_1495" formatted="false">TouPingStatusUtils.isSupportHightFPS всегда true — дублирование на ПК (touping) согласует режим высокой частоты кадров, даже если компьютер его не заявил. Перезапустите «Трансляцию экрана».</string>
+    <string name="loc_1496" formatted="false">Считает любой пакет безопасным: без красного заголовка-предупреждения, без изоляции, без флажка о риске.</string>
+    <string name="loc_1497" formatted="false">Привязка триггеров везде</string>
+    <string name="loc_1498" formatted="false">Включить снова</string>
+    <string name="loc_1499" formatted="false">Включить</string>
+    <string name="loc_1500" formatted="false">Включите в LSPosed</string>
+    <string name="loc_1501" formatted="false">Включить “</string>
+    <string name="loc_1502" formatted="false">Включение режима полёта больше не отключает Bluetooth. Нужна перезагрузка.</string>
+    <string name="loc_1503" formatted="false">Включение режима полёта больше не отключает Wi-Fi / точку доступа. Нужна перезагрузка.</string>
+    <string name="loc_1504" formatted="false">Включение «Установка через USB» в параметрах разработчика больше не запрашивает пароль аккаунта ZTE / nubia; переключатель просто включается.</string>
+    <string name="loc_1505" formatted="false">Включает индикатор скорости сети и показывает его и в верхней строке состояния, а не только в заголовке шторки. После изменения перезапустите System UI.</string>
+    <string name="loc_1506" formatted="false">Настройки приостановлены</string>
+    <string name="loc_1507" formatted="false">Твики приостановлены защитой от сбоев</string>
+    <string name="loc_1508" formatted="false">Твики, которые ослабляют защиту или нагружают железо</string>
+    <string name="loc_1509" formatted="false">Два циферблата</string>
+    <string name="loc_1510" formatted="false">Две карточки с оттенком</string>
+    <string name="loc_1511" formatted="false">Подписи в две строки</string>
+    <string name="loc_1512" formatted="false">Двухцветный</string>
+    <string name="loc_1513" formatted="false">Шрифт часов в строке состояния. Применится при следующем обновлении часов (в течение минуты).</string>
+    <string name="loc_1514" formatted="false">Сверхэкономия</string>
+    <string name="loc_1515" formatted="false">Все анимации отпечатка</string>
+    <string name="loc_1516" formatted="false">Анимация разблокировки</string>
+    <string name="loc_1517" formatted="false">Анимация разблокировки, значок и коллаборационные стили</string>
+    <string name="loc_1518" formatted="false">Разблокировка</string>
+    <string name="loc_1519" formatted="false">Разблокировки для Game Assist, макросов, триггеров и режимов производительности</string>
+    <string name="loc_1520" formatted="false">Открывает стиль отпечатка Black Myth: Wukong.</string>
+    <string name="loc_1521" formatted="false">Открывает коллаборационный стиль отпечатка Chisa и его отрисовку.</string>
+    <string name="loc_1522" formatted="false">Открывает оформление GOLDEN SAGA.</string>
+    <string name="loc_1523" formatted="false">Открывает стиль отпечатка Luo Tianyi.</string>
+    <string name="loc_1524" formatted="false">Открывает стиль Wuthering Waves (заменяет Force Matrix коллаборационной версией).</string>
+    <string name="loc_1525" formatted="false">Пока я их не увижу</string>
+    <string name="loc_1526" formatted="false">Вверх на 2 dp</string>
+    <string name="loc_1527" formatted="false">Вверх на 4 dp</string>
+    <string name="loc_1528" formatted="false">Обновление установлено: </string>
+    <string name="loc_1529" formatted="false">Обновление установлено: перезагрузите телефон, чтобы загрузить его</string>
+    <string name="loc_1530" formatted="false">Обновить текущими настройками</string>
+    <string name="loc_1531" formatted="false">Обновлено &quot;</string>
+    <string name="loc_1532" formatted="false">Отдача / загрузка, чуть крупнее текст</string>
+    <string name="loc_1533" formatted="false">Отдача ↑ / загрузка ↓ в две строки</string>
+    <string name="loc_1534" formatted="false">Использовать</string>
+    <string name="loc_1535" formatted="false">Использовать этот отрезок</string>
+    <string name="loc_1536" formatted="false">Используйте с осторожностью</string>
+    <string name="loc_1537" formatted="false">Использует установленный набор значков (любой в стиле ADW / Nova / Apex из Play Store) для значков приложений на главном экране, в меню приложений и в папках. Приложения без значка в наборе рисуются на фоне набора, если он есть. После выбора лаунчер перезапустится сам.</string>
+    <string name="loc_1538" formatted="false">Vector / LSPosed и Xposed API</string>
+    <string name="loc_1539" formatted="false">Версия </string>
+    <string name="loc_1540" formatted="false">Вертикальный список</string>
+    <string name="loc_1541" formatted="false">Вертикально, слева</string>
+    <string name="loc_1542" formatted="false">Масштаб видео</string>
+    <string name="loc_1543" formatted="false">Видеообои</string>
+    <string name="loc_1544" formatted="false">Громкость</string>
+    <string name="loc_1545" formatted="false">Громкость и питание</string>
+    <string name="loc_1546" formatted="false">Усиление громкости</string>
+    <string name="loc_1547" formatted="false">Усиление громкости сверх максимума</string>
+    <string name="loc_1548" formatted="false">Клавиши громкости</string>
+    <string name="loc_1549" formatted="false">Кнопки громкости меняют приглушённые потоки и в режиме «Не беспокоить». Нужна перезагрузка.</string>
+    <string name="loc_1550" formatted="false">Панель громкости</string>
+    <string name="loc_1551" formatted="false">Панель громкости, меню питания и ограничения громкости</string>
+    <string name="loc_1552" formatted="false">Стиль ползунка громкости</string>
+    <string name="loc_1553" formatted="false">Цвет обоев</string>
+    <string name="loc_1554" formatted="false">Цвет обоев </string>
+    <string name="loc_1555" formatted="false">Цвета обоев и недавние цвета</string>
+    <string name="loc_1556" formatted="false">Искривление</string>
+    <string name="loc_1557" formatted="false">Окрашивает каждую карточку уведомления: в цвет обоев, однотонный цвет или градиент. Текст остаётся читаемым; отделка, непрозрачность и углы карточек продолжают действовать. Применяется сразу.</string>
+    <string name="loc_1558" formatted="false">Волнистый</string>
+    <string name="loc_1559" formatted="false">Ср, 21 окт.</string>
+    <string name="loc_1560" formatted="false">Ср, 21 октября</string>
+    <string name="loc_1561" formatted="false">Среда, 21 октября</string>
+    <string name="loc_1562" formatted="false">Добро пожаловать</string>
+    <string name="loc_1563" formatted="false">Что выбрано, что произошло при последней загрузке, и кнопка возврата к стандартной анимации.</string>
+    <string name="loc_1564" formatted="false">Что это делает</string>
+    <string name="loc_1565" formatted="false">Как будет выглядеть вид One UI 8 с вашими настройками. Нажмите, чтобы увидеть все экраны.</string>
+    <string name="loc_1566" formatted="false">Если предустановленный пакет помечен в прошивке как «загрузить с сервера», магазин запрашивает сервер ZTE с названием модели самого пакета (напр. NX789S для пакета Wukong) вместо модели этого телефона. Работает, только если сервер предлагает этот пакет; ответ записывается в журналы («server url for …»).</string>
+    <string name="loc_1567" formatted="false">Зацикливание, звук и масштаб при воспроизведении настраиваются в разделе Экран блокировки и AOD › Видеообои. После установки этого обновления RM Tweaks </string>
+    <string name="loc_1568" formatted="false">Когда громкость медиа уже на 100 %, каждый сеанс воспроизведения медиа / игры получает дополнительное усиление (LoudnessEnhancer). Громче, чем рассчитан динамик, — возможны перегрузка и искажения; начинайте с малого. Нужна перезагрузка.</string>
+    <string name="loc_1569" formatted="false">Когда воспроизводить видео</string>
+    <string name="loc_1570" formatted="false">Когда вы выбираете соотношение для игры в Game Space (например, 16:10), игра растягивается на весь экран вместо чёрных полос — так же, как в «Растягивать только игру»: растягивается только картинка игры, Game Space и уведомления остаются обычными, касания следуют за картинкой. Задавайте соотношение в Game Space как обычно (в свободном отображении также появляются 3:2, 16:10 и 2:1, а стрелки перемещения скрыты); игры со своим «Видом игры» здесь сохраняют его. После включения перезапустите Game Space. Применяется при следующем открытии игры или смене соотношения.</string>
+    <string name="loc_1571" formatted="false">Где располагаются часы One UI.</string>
+    <string name="loc_1572" formatted="false">Где показывается процент заряда, или скрыть значок / всю батарею. После изменения перезапустите System UI.</string>
+    <string name="loc_1573" formatted="false">Где находятся полосы яркости и громкости на странице Центра управления: стандартные вертикальные полосы рядом с большими плитками, вертикально слева или горизонтальные полосы во всю ширину под / над большими плитками или внизу под малыми плитками. Для вида Samsung выберите стиль ползунка «One UI 8». Только в портретной ориентации (в ландшафтной остаётся стандартная раскладка). Применяется при следующем открытии панели; если нет — перезапустите System UI.</string>
+    <string name="loc_1574" formatted="false">На месте стандартных часов</string>
+    <string name="loc_1575" formatted="false">Где находится текст под каждой малой плиткой, или скрыть его и оставить только значки. Портретная панель; также применяется к малым плиткам Центра управления.</string>
+    <string name="loc_1576" formatted="false">У какого края экрана находится панель громкости: справа (как у RedMagic) или слева — оттуда она и выезжает. Работает на панели One UI 8 и на шкале RedMagic. Применится при следующем открытии панели.</string>
+    <string name="loc_1577" formatted="false">Какой набор кадров System UI показывает при подключении зарядки. Свои кадры берутся из папки, импортированной ниже.</string>
+    <string name="loc_1578" formatted="false">Во время зарядки показывает в реальном времени температуру батареи, ток, напряжение и мощность (данные ядра) под областью подсказок экрана блокировки. После изменения перезапустите System UI.</string>
+    <string name="loc_1579" formatted="false">Белый</string>
+    <string name="loc_1580" formatted="false">Всё видео (полосы сливаются с чёрным AOD)</string>
+    <string name="loc_1581" formatted="false">Видео целиком (чёрные полосы)</string>
+    <string name="loc_1582" formatted="false">Стиль значка Wi-Fi</string>
+    <string name="loc_1583" formatted="false">Значки Wi-Fi, сигнала, Bluetooth и фонарика в каждом наборе</string>
+    <string name="loc_1584" formatted="false">Wi-Fi, сигнал, Bluetooth и другие системные значки справа (та же настройка, что в «Значки строки состояния»). Применяется в течение минуты.</string>
+    <string name="loc_1585" formatted="false">Широко (+0.10 em)</string>
+    <string name="loc_1586" formatted="false">Шире (+0.05 em)</string>
+    <string name="loc_1587" formatted="false">Шире (отступ на 4 dp меньше)</string>
+    <string name="loc_1588" formatted="false">Шире (отступ на 8 dp меньше)</string>
+    <string name="loc_1589" formatted="false">Максимально широко (+0.15 em)</string>
+    <string name="loc_1590" formatted="false">Окна</string>
+    <string name="loc_1591" formatted="false">Если включено «отключать AOD при низком заряде» RedMagic — уровень заряда, при котором он выключается, или никогда (своё значение 0 % = никогда).</string>
+    <string name="loc_1592" formatted="false">Если AOD показывается по касанию экрана — сколько он остаётся видимым перед исчезновением.</string>
+    <string name="loc_1593" formatted="false">При принудительной частоте YouTube, Netflix, Prime Video, Disney+, VLC, MX Player и стандартный видеоплеер всё равно работают на 60 Hz, чтобы избежать рывков.</string>
+    <string name="loc_1594" formatted="false">Без соотношения Game Space игра заполняет весь экран</string>
+    <string name="loc_1595" formatted="false">Словами · hour minute</string>
+    <string name="loc_1596" formatted="false">Словами · it\'s … past …</string>
+    <string name="loc_1597" formatted="false">Червоточина</string>
+    <string name="loc_1598" formatted="false">Wuthering Waves, издание CAMELLYA (CN) · розовый лотос</string>
+    <string name="loc_1599" formatted="false">Wuthering Waves, издание CAMELLYA (CN) · розовый лотос, быстрая зарядка</string>
+    <string name="loc_1600" formatted="false">Издание Wuthering Waves</string>
+    <string name="loc_1601" formatted="false">Любую его часть можно изменить позже или в любой момент вернуться обратно.</string>
+    <string name="loc_1602" formatted="false">Ваши текущие настройки так, как их показывает телефон. Нажмите, чтобы увидеть все экраны.</string>
+    <string name="loc_1603" formatted="false">Ваш заказ отправлен</string>
+    <string name="loc_1604" formatted="false">Остальные параметры недавних приложений остаются без изменений</string>
+    <string name="loc_1605" formatted="false">Своя (импортированный .zip)</string>
+    <string name="loc_1606" formatted="false">перезапуск System UI</string>
+    <string name="loc_1607" formatted="false">все строки</string>
+    <string name="loc_1608" formatted="false">за часами и уведомлениями; на главном экране остаются обычные обои. Через «Установить как…» или «Поделиться › Видео на экране блокировки» в галерее </string>
+    <string name="loc_1609" formatted="false">не удалось создать файл в Download</string>
+    <string name="loc_1610" formatted="false">перемотка невозможна</string>
+    <string name="loc_1611" formatted="false">напр. One UI на каждый день, Игры, Стандарт</string>
+    <string name="loc_1612" formatted="false">ошибки и предупреждения</string>
+    <string name="loc_1613" formatted="false">файл слишком большой</string>
+    <string name="loc_1614" formatted="false">установка хуков</string>
+    <string name="loc_1615" formatted="false">Вид iPad: 4:3, растянуто на весь экран</string>
+    <string name="loc_1616" formatted="false">zip со значками</string>
+    <string name="loc_1617" formatted="false">нет файла</string>
+    <string name="loc_1618" formatted="false">нет видеодорожки</string>
+    <string name="loc_1619" formatted="false">нечего вырезать</string>
+    <string name="loc_1620" formatted="false">Загрузочные анимации nubia-ly или ваша собственная, показываются со следующей загрузки (root; стандартный файл не изменяется)</string>
+    <string name="loc_1621" formatted="false">работают только на китайской прошивке, там скрыты.</string>
+    <string name="loc_1622" formatted="false">тоже открывается этот экран.</string>
+    <string name="loc_1623" formatted="false">один раз перезапустите System UI.</string>
+    <string name="loc_1624" formatted="false">показывает её при загрузке, не трогая исходный файл, и сам возвращает стандартную после двух незавершённых загрузок подряд. Перезагрузитесь, чтобы увидеть.</string>
+    <string name="loc_1625" formatted="false">стандартные значки</string>
+    <string name="loc_1626" formatted="false">”.</string>
+    <string name="loc_1627" formatted="false">…но 60 Hz в видеоприложениях</string>
+    <string name="loc_1628" formatted="false">Язык приложения</string>
+    <string name="loc_1629" formatted="false">Английский</string>
+    <string name="loc_1630" formatted="false">Русский</string>
+    <string name="loc_1631" formatted="false">Внешний вид</string>
+    <string name="loc_1632" formatted="false">Game Space</string>
+    <string name="loc_1633" formatted="false">Magic Voice</string>
+    <string name="loc_1634" formatted="false">Все плагины в неподдерживаемых играх (экспериментально)</string>
+    <string name="loc_1635" formatted="false">Принудительно разрешает проверку доступности плагинов Game Space / Game Assist и добавляет в игровой список идентификаторы, обнаруженные в каталоге PluginConfig прошивки, включая эквалайзер. Плагин будет доступен, только если он установлен в этой прошивке. После изменения перезапустите Game Space и Game Assist.</string>
+    <string name="loc_1636" formatted="false">Ссылки</string>
+    <string name="loc_1637" formatted="false">Ничего не найдено. Попробуйте другое слово или включите «Показывать расширенные настройки» в меню.</string>
+    <string name="loc_1638" formatted="false">Читаемое число в стандартном значке батареи</string>
+    <string name="loc_1639" formatted="false">Чёрный</string>
+    <string name="loc_1640" formatted="false">Значок батареи в строке состояния</string>
+    <string name="loc_1641" formatted="false">Уровень заряда внутри пользовательского значка батареи</string>
+    <string name="loc_1642" formatted="false">Скрыть символ зарядки</string>
+    <string name="loc_1643" formatted="false">Размер значка батареи</string>
+    <string name="loc_1644" formatted="false">Шрифт System UI</string>
+    <string name="loc_1645" formatted="false">Шрифт часов экрана блокировки</string>
+    <string name="loc_1646" formatted="false">Импортировать файл шрифта часов…</string>
+    <string name="xposed_description">Стиль One UI 8 и твики для телефонов REDMAGIC (NX789J, RedMagic OS 11): строка состояния, Центр управления, экран блокировки, лаунчер и недавние приложения, Game Space, анимации зарядки и отпечатка пальца.</string>
     <string name="status_active">Модуль активен</string>
-    <string name="status_inactive">Модуль не активен — включите модуль в LSPosed и перезагрузите устройство</string>
-    <string name="status_scope_hint">Область применения: отметьте все приложения из списка в LSPosed, затем перезапустите их (или перезагрузите смартфон).</string>
-    <string name="logs">Журнал</string>
-    <string name="log_empty">Записей пока нет. Откройте приложение с хуками (Игровое пространство, Лаунчер…) и вернитесь сюда.</string>
+    <string name="status_inactive">Модуль не активен — включите его в LSPosed и перезагрузите телефон</string>
+    <string name="status_scope_hint">Область действия: отметьте все приложения из списка в LSPosed, затем перезапустите их (или перезагрузите телефон).</string>
+    <string name="log_empty">Записей в журнале пока нет. Откройте перехваченное приложение (Game Space, лаунчер…) и вернитесь.</string>
     <string name="clear">Очистить</string>
     <string name="share">Поделиться</string>
     <string name="copy">Копировать</string>
-    <string name="log_share_txt">Отправить как .txt</string>
-    <string name="log_save_txt">Сохранить .txt в Загрузки</string>
+    <string name="log_share_txt">Отправить как файл .txt</string>
+    <string name="log_save_txt">Сохранить .txt в Download</string>
     <string name="log_switch">Запись журнала</string>
     <string name="log_on">Вкл.: твики записывают сюда свои действия</string>
-    <string name="log_off">Выкл.: ничего не записывается (ошибки по-прежнему идут в лог LSPosed)</string>
-    <string name="log_off_empty">Запись журнала отключена. Включите переключатель выше, затем выполните нужное действие для проверки.</string>
-    <string name="restart_hint">Изменения вступят в силу после перезапуска приложения (остановите его принудительно или перезагрузите смартфон).</string>
+    <string name="log_off">Выкл.: ничего не записывается (ошибки по-прежнему попадают в журнал LSPosed)</string>
+    <string name="log_off_empty">Журналирование выключено. Включите «Запись журнала» выше, затем выполните то, что хотите проверить.</string>
+    <string name="restart_hint">Изменения вступят в силу после перезапуска приложения (остановите его принудительно или перезагрузите телефон).</string>
     <string name="enabled_of">Включено: %1$d из %2$d</string>
     <string name="all">Все</string>
     <string name="errors">Ошибки</string>
