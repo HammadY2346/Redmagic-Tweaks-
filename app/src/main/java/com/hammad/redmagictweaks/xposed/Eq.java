@@ -12,11 +12,7 @@ import java.util.Map;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-/**
- * Builds the Game Assist plugin list from the IDs exposed by the firmware PluginConfig.
- * The Equalizer ID is kept as a known fallback, while other IDs are discovered from
- * static strings, arrays, collections, maps and JSON-like catalogue fields at runtime.
- */
+/** Runtime plugin-ID discovery for the firmware's Game Assist PluginConfig catalogue. */
 final class Eq {
     private Eq() {}
     static final String SOUND = "sound_effect";
@@ -34,8 +30,9 @@ final class Eq {
     }
 
     /**
-     * Copy the current firmware list and append every plausible plugin ID exposed by
-     * PluginConfig. This avoids hard-coding a short list that becomes stale across ROMs.
+     * Preserve the ROM's own entries, then append IDs found only in fields that look
+     * like plugin/catalogue declarations. Do not scrape every static String in the
+     * class: unrelated constants can look like IDs and create broken plugin tiles.
      */
     static List<String> withEq(List<?> current, Class<?> config) {
         List<String> out = new ArrayList<>(current == null ? 8 : current.size() + 8);
@@ -49,9 +46,13 @@ final class Eq {
         if (config != null) {
             for (Field f : config.getDeclaredFields()) {
                 if (!Modifier.isStatic(f.getModifiers()) || f.isSynthetic()) continue;
+                String name = f.getName().toLowerCase(Locale.ROOT);
+                boolean catalogueField = name.contains("plugin") || name.contains("catalog")
+                        || name.contains("feature") || name.endsWith("_ids") || name.endsWith("ids");
+                if (!catalogueField) continue;
                 try {
                     f.setAccessible(true);
-                    collect(f.get(null), ids);
+                    collect(f.get(null), ids, true);
                 } catch (Throwable ignored) { }
             }
         }
@@ -61,31 +62,31 @@ final class Eq {
         return out.size() == before ? null : out;
     }
 
-    private static void collect(Object value, LinkedHashSet<String> ids) {
+    private static void collect(Object value, LinkedHashSet<String> ids, boolean allowScalar) {
         if (value == null) return;
         if (value instanceof String) {
             String s = ((String) value).trim();
             Matcher m = JSON_KEY.matcher(s);
             while (m.find()) add(m.group(1), ids);
-            add(s, ids);
+            if (allowScalar && m.reset().find() == false) add(s, ids);
             return;
         }
         if (value instanceof Map) {
             Map<?, ?> map = (Map<?, ?>) value;
             for (Map.Entry<?, ?> e : map.entrySet()) {
-                collect(e.getKey(), ids);
-                collect(e.getValue(), ids);
+                collect(e.getKey(), ids, true);
+                collect(e.getValue(), ids, true);
             }
             return;
         }
         if (value instanceof Collection) {
-            for (Object item : (Collection<?>) value) collect(item, ids);
+            for (Object item : (Collection<?>) value) collect(item, ids, true);
             return;
         }
         Class<?> type = value.getClass();
         if (type.isArray()) {
             int n = Array.getLength(value);
-            for (int i = 0; i < n; i++) collect(Array.get(value, i), ids);
+            for (int i = 0; i < n; i++) collect(Array.get(value, i), ids, true);
         }
     }
 
