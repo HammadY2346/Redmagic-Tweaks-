@@ -1,6 +1,5 @@
 package com.hammad.redmagictweaks.ui;
 
-import android.content.Context;
 import android.os.Bundle;
 import android.view.MenuItem;
 import android.widget.EditText;
@@ -19,6 +18,7 @@ import com.hammad.redmagictweaks.Looks;
 import com.hammad.redmagictweaks.Pending;
 import com.hammad.redmagictweaks.Presets;
 import com.hammad.redmagictweaks.R;
+import com.hammad.redmagictweaks.L;
 import com.hammad.redmagictweaks.Root;
 import com.hammad.redmagictweaks.UiPrefs;
 
@@ -31,16 +31,11 @@ import java.util.List;
 public abstract class BaseActivity extends AppCompatActivity {
     protected RestartBar restartBar;
 
-    @Override protected void attachBaseContext(Context newBase) {
-        super.attachBaseContext(AppLanguage.wrap(newBase));
-    }
-
     /** Settings changed from a dialog (a look or layout applied, a reset): the screen redraws. */
     protected abstract void onSettingsChanged();
 
     @Override public void setContentView(int layoutResID) {
         super.setContentView(layoutResID);
-        com.hammad.redmagictweaks.RussianText.apply(findViewById(android.R.id.content));
         Ui.fonts(findViewById(android.R.id.content));
         android.view.View col = findViewById(R.id.collapsing);
         if (col instanceof com.google.android.material.appbar.CollapsingToolbarLayout) {
@@ -53,7 +48,6 @@ public abstract class BaseActivity extends AppCompatActivity {
 
     @Override protected void onResume() {
         super.onResume();
-        com.hammad.redmagictweaks.RussianText.apply(findViewById(android.R.id.content));
         if (restartBar != null) restartBar.update();
         com.hammad.redmagictweaks.ModuleUpdate.check(this);
     }
@@ -82,7 +76,7 @@ public abstract class BaseActivity extends AppCompatActivity {
     protected void setupOneUiHome(android.view.Menu menu) {
         MenuItem m = menu.findItem(R.id.action_oneui_home);
         if (m == null) return;
-        m.setVisible(!com.hammad.redmagictweaks.FlavorBits.publicBuild());
+        m.setVisible(true);
         m.setChecked(UiPrefs.oneUiHome(this));
         if (com.hammad.redmagictweaks.WhatsNew.isNew(this, MENU_ONE_UI_HOME, com.hammad.redmagictweaks.WhatsNew.since(MENU_ONE_UI_HOME)))
             m.setTitle(com.hammad.redmagictweaks.WhatsNew.withPill(this, m.getTitle(), "NEW"));
@@ -93,12 +87,12 @@ public abstract class BaseActivity extends AppCompatActivity {
     /** Menu › New badges: how long the "NEW" badges of new settings stay, or mark them all as seen. */
     protected void pickNewBadges() {
         final int[] pick = {UiPrefs.newBadges(this)};
-        new com.google.android.material.dialog.MaterialAlertDialogBuilder(this).setTitle("NEW badges")
+        new com.google.android.material.dialog.MaterialAlertDialogBuilder(this).setTitle(L.t(this, "NEW badges"))
                 .setSingleChoiceItems(com.hammad.redmagictweaks.WhatsNew.MODES, pick[0], (d, w) -> pick[0] = w)
                 .setPositiveButton(android.R.string.ok, (d, w) -> { UiPrefs.setNewBadges(this, pick[0]); onSettingsChanged(); })
-                .setNeutralButton("Mark all as seen", (d, w) -> {
+                .setNeutralButton(L.t(this, "Mark all as seen"), (d, w) -> {
                     UiPrefs.markAllSeen(this, com.hammad.redmagictweaks.WhatsNew.keys());
-                    Toast.makeText(this, "Every NEW badge is cleared", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(this, L.t(this, "Every NEW badge is cleared"), Toast.LENGTH_SHORT).show();
                     onSettingsChanged();
                 })
                 .setNegativeButton(android.R.string.cancel, null).show();
@@ -130,8 +124,8 @@ public abstract class BaseActivity extends AppCompatActivity {
     }
 
     protected void confirm(String title, String msg, Runnable action) {
-        new MaterialAlertDialogBuilder(this).setTitle(title).setMessage(msg)
-                .setPositiveButton("Go", (d, w) -> new Thread(action).start())
+        new MaterialAlertDialogBuilder(this).setTitle(L.t(this, title)).setMessage(L.t(this, msg))
+                .setPositiveButton(L.t(this, "Go"), (d, w) -> new Thread(action).start())
                 .setNegativeButton(android.R.string.cancel, null).show();
     }
 
@@ -154,7 +148,7 @@ public abstract class BaseActivity extends AppCompatActivity {
                 .setMessage(preset == Presets.STOCK || preset == Presets.STOCK_LAUNCHER
                         ? "Every setting of this look goes back to stock. Your current setup is saved first, so you can go back from Saved layouts."
                         : "Changes the settings this look uses; everything else stays. Your current setup is saved first, so you can go back from Saved layouts.")
-                .setPositiveButton("Apply", (d, w) -> {
+                .setPositiveButton(L.t(this, "Apply"), (d, w) -> {
                     try { LayoutStore.saveCurrent(this, AUTO_BACKUP); } catch (Throwable ignored) { }
                     Presets.apply(this, preset);
                     for (Object[] e : preset) Pending.add(this, Catalog.item((String) e[0]));
@@ -194,9 +188,9 @@ public abstract class BaseActivity extends AppCompatActivity {
     protected void showLayouts() {
         final List<LayoutStore.Layout> all = LayoutStore.all(this);
         java.text.DateFormat df = java.text.DateFormat.getDateTimeInstance(java.text.DateFormat.MEDIUM, java.text.DateFormat.SHORT);
-        MaterialAlertDialogBuilder b = new MaterialAlertDialogBuilder(this).setTitle("Saved layouts");
+        MaterialAlertDialogBuilder b = new MaterialAlertDialogBuilder(this).setTitle(L.t(this, "Saved layouts"));
         if (all.isEmpty()) {
-            b.setMessage("Save everything you've set up (Control Center, status bar, launcher, looks…) as a named layout, then switch between layouts or go back to one any time. Layouts can also be exported to a file to keep or share.");
+            b.setMessage(L.t(this, "Save everything you've set up (Control Center, status bar, launcher, looks…) as a named layout, then switch between layouts or go back to one any time. Layouts can also be exported to a file to keep or share."));
         } else {
             CharSequence[] items = new CharSequence[all.size()];
             for (int i = 0; i < all.size(); i++) {
@@ -205,9 +199,9 @@ public abstract class BaseActivity extends AppCompatActivity {
             }
             b.setItems(items, (d, which) -> layoutActions(all.get(which)));
         }
-        b.setPositiveButton("Save current…", (d, w) -> saveCurrent())
-                .setNeutralButton("Import…", (d, w) -> importLauncher.launch(new String[]{"application/json", "text/plain", "application/octet-stream"}))
-                .setNegativeButton("Close", null)
+        b.setPositiveButton(L.t(this, "Save current…"), (d, w) -> saveCurrent())
+                .setNeutralButton(L.t(this, "Import…"), (d, w) -> importLauncher.launch(new String[]{"application/json", "text/plain", "application/octet-stream"}))
+                .setNegativeButton(L.t(this, "Close"), null)
                 .show();
     }
 
@@ -228,9 +222,9 @@ public abstract class BaseActivity extends AppCompatActivity {
             try {
                 switch (which) {
                     case 0:
-                        new MaterialAlertDialogBuilder(this).setTitle("Apply \"" + l.name + "\"?")
-                                .setMessage("All settings are replaced by this layout. Your current settings are saved first as \"" + AUTO_BACKUP + "\", so you can go back.")
-                                .setPositiveButton("Apply", (d2, w2) -> applyLayout(l))
+                        new MaterialAlertDialogBuilder(this).setTitle(L.t(this, "Apply \"") + l.name + "\"?")
+                                .setMessage(L.t(this, "All settings are replaced by this layout. Your current settings are saved first as \"") + AUTO_BACKUP + "\", so you can go back.")
+                                .setPositiveButton(L.t(this, "Apply"), (d2, w2) -> applyLayout(l))
                                 .setNegativeButton(android.R.string.cancel, null).show();
                         break;
                     case 1:
@@ -247,12 +241,12 @@ public abstract class BaseActivity extends AppCompatActivity {
                         exportLauncher.launch(BuildConfig.DATA_ID + "-" + l.name.replaceAll("[^A-Za-z0-9._-]+", "_") + ".json");
                         break;
                     default:
-                        new MaterialAlertDialogBuilder(this).setTitle("Delete \"" + l.name + "\"?")
-                                .setPositiveButton("Delete", (d2, w2) -> { try { LayoutStore.delete(this, l.name); onSettingsChanged(); showLayouts(); } catch (Throwable ignored) { } })
+                        new MaterialAlertDialogBuilder(this).setTitle(L.t(this, "Delete \"") + l.name + "\"?")
+                                .setPositiveButton(L.t(this, "Delete"), (d2, w2) -> { try { LayoutStore.delete(this, l.name); onSettingsChanged(); showLayouts(); } catch (Throwable ignored) { } })
                                 .setNegativeButton(android.R.string.cancel, null).show();
                 }
             } catch (Throwable t) { Toast.makeText(this, t.getMessage(), Toast.LENGTH_LONG).show(); }
-        }).setNegativeButton("Back", (d, w) -> showLayouts()).show();
+        }).setNegativeButton(L.t(this, "Back"), (d, w) -> showLayouts()).show();
     }
 
     protected void applyLayout(LayoutStore.Layout l) {
@@ -278,13 +272,17 @@ public abstract class BaseActivity extends AppCompatActivity {
         box.setPadding(p, p / 2, p, 0);
         box.addView(et);
         new MaterialAlertDialogBuilder(this).setTitle(title).setView(box)
-                .setPositiveButton("Save", (d, w) -> {
+                .setPositiveButton(L.t(this, "Save"), (d, w) -> {
                     String n = et.getText().toString().trim();
-                    if (n.isEmpty()) { Toast.makeText(this, "Give the layout a name", Toast.LENGTH_SHORT).show(); return; }
+                    if (n.isEmpty()) { Toast.makeText(this, L.t(this, "Give the layout a name"), Toast.LENGTH_SHORT).show(); return; }
                     cb.onName(n);
                 })
                 .setNegativeButton(android.R.string.cancel, null).show();
     }
 
     @Override protected void onCreate(Bundle savedInstanceState) { super.onCreate(savedInstanceState); }
+
+    @Override protected void onTitleChanged(CharSequence title, int color) {
+        super.onTitleChanged(com.hammad.redmagictweaks.L.t(this, title), color);
+    }
 }
