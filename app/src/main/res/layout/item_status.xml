@@ -28,9 +28,9 @@
         <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
             android:orientation="vertical">
             <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                android:text="Safe mode" android:textColor="@color/text" android:textSize="16sp" />
+                android:text="@string/loc_1209" android:textColor="@color/text" android:textSize="16sp" />
             <TextView android:id="@+id/safe_sub" android:layout_width="wrap_content" android:layout_height="wrap_content"
-                android:text="Pauses every tweak, keeps your settings" android:textColor="@color/text_dim" android:textSize="12.5sp" />
+                android:text="@string/loc_1046" android:textColor="@color/text_dim" android:textSize="12.5sp" />
         </LinearLayout>
         <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/safe_switch"
             android:layout_width="wrap_content" android:layout_height="wrap_content" />
