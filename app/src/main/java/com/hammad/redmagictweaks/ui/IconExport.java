@@ -17,6 +17,7 @@ import android.os.Handler;
 import android.os.Looper;
 import android.provider.MediaStore;
 import android.widget.Toast;
+import com.hammad.redmagictweaks.L;
 
 import java.io.ByteArrayOutputStream;
 import java.io.OutputStream;
@@ -41,7 +42,7 @@ final class IconExport {
     static final int SIZE = 230;
 
     static void run(final Activity a) {
-        Toast.makeText(a, "Exporting app icons…", Toast.LENGTH_SHORT).show();
+        Toast.makeText(a, L.t(a, "Exporting app icons…"), Toast.LENGTH_SHORT).show();
         new Thread(() -> {
             String msg;
             try {
@@ -51,7 +52,7 @@ final class IconExport {
                 msg = "Icon export failed: " + t;
             }
             final String m = msg;
-            new Handler(Looper.getMainLooper()).post(() -> Toast.makeText(a, m, Toast.LENGTH_LONG).show());
+            new Handler(Looper.getMainLooper()).post(() -> Toast.makeText(a, L.t(a, m), Toast.LENGTH_LONG).show());
         }, "rmtweaks-icon-export").start();
     }
 
