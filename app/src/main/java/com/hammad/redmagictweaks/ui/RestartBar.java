@@ -11,6 +11,7 @@ import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.hammad.redmagictweaks.LogStore;
 import com.hammad.redmagictweaks.Pending;
 import com.hammad.redmagictweaks.R;
+import com.hammad.redmagictweaks.L;
 import com.hammad.redmagictweaks.Root;
 
 import java.util.ArrayList;
@@ -72,15 +73,15 @@ final class RestartBar {
             s = new StringBuilder("Update installed: reboot the phone to load it");
             if (!parts.isEmpty()) s.append(" (Restart only reloads ").append(join(parts)).append("; game and system tweaks need the reboot)");
         }
-        text.setText(s);
+        text.setText(L.t(a, s));
         if (!parts.isEmpty()) {
-            action.setText("Restart");
+            action.setText(L.t(a, "Restart"));
             action.setOnClickListener(v -> restart());
             secondary.setVisibility(reboot > 0 ? View.VISIBLE : View.GONE);
-            secondary.setText("Reboot");
+            secondary.setText(L.t(a, "Reboot"));
             secondary.setOnClickListener(v -> reboot());
         } else {
-            action.setText("Reboot");
+            action.setText(L.t(a, "Reboot"));
             action.setOnClickListener(v -> reboot());
             secondary.setVisibility(View.GONE);
         }
@@ -109,7 +110,7 @@ final class RestartBar {
 
     private void restart() {
         busy = true;
-        text.setText("Restarting…");
+        text.setText(L.t(a, "Restarting…"));
         action.setEnabled(false);
         final boolean sys = Pending.systemUi(a) > 0;
         final List<String> apps = Pending.apps(a);
@@ -134,14 +135,14 @@ final class RestartBar {
                 busy = false;
                 action.setEnabled(true);
                 if (failed) {
-                    new MaterialAlertDialogBuilder(a).setTitle("System UI did not restart")
-                            .setMessage("Its process kept running, so the changes are not showing yet. A soft reboot restarts it for sure (about 15 seconds).")
-                            .setPositiveButton("Soft reboot", (d, w) -> softReboot())
-                            .setNegativeButton("Later", null).show();
+                    new MaterialAlertDialogBuilder(a).setTitle(L.t(a, "System UI did not restart"))
+                            .setMessage(L.t(a, "Its process kept running, so the changes are not showing yet. A soft reboot restarts it for sure (about 15 seconds)."))
+                            .setPositiveButton(L.t(a, "Soft reboot"), (d, w) -> softReboot())
+                            .setNegativeButton(L.t(a, "Later"), null).show();
                 } else if (m != null) {
-                    Toast.makeText(a, m, Toast.LENGTH_LONG).show();
+                    Toast.makeText(a, L.t(a, m), Toast.LENGTH_LONG).show();
                 } else {
-                    Toast.makeText(a, "Applied", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(a, L.t(a, "Applied"), Toast.LENGTH_SHORT).show();
                 }
                 update();
             });
@@ -149,11 +150,11 @@ final class RestartBar {
     }
 
     private void reboot() {
-        new MaterialAlertDialogBuilder(a).setTitle("Reboot needed")
-                .setMessage("Framework tweaks load when Android starts. A soft reboot restarts Android without restarting the phone (about 15 seconds); a full reboot takes longer.")
-                .setPositiveButton("Reboot", (d, w) -> { Pending.clearAll(a); new Thread(Root::reboot).start(); })
-                .setNeutralButton("Soft reboot", (d, w) -> softReboot())
-                .setNegativeButton("Later", null).show();
+        new MaterialAlertDialogBuilder(a).setTitle(L.t(a, "Reboot needed"))
+                .setMessage(L.t(a, "Framework tweaks load when Android starts. A soft reboot restarts Android without restarting the phone (about 15 seconds); a full reboot takes longer."))
+                .setPositiveButton(L.t(a, "Reboot"), (d, w) -> { Pending.clearAll(a); new Thread(Root::reboot).start(); })
+                .setNeutralButton(L.t(a, "Soft reboot"), (d, w) -> softReboot())
+                .setNegativeButton(L.t(a, "Later"), null).show();
     }
 
     private void softReboot() {
