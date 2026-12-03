@@ -341,8 +341,18 @@ public final class RussianText {
 
 
     }
+    /** Translate only when this app's selected locale is Russian (not merely when the phone is Russian). */
+    private static boolean isRussianAppLocale() {
+        try {
+            String tags = androidx.appcompat.app.AppCompatDelegate.getApplicationLocales().toLanguageTags();
+            return tags != null && tags.toLowerCase(java.util.Locale.ROOT).startsWith("ru");
+        } catch (Throwable ignored) {
+            return false;
+        }
+    }
+
     public static String t(String value) {
-        if (value == null) return null;
+        if (value == null || !isRussianAppLocale()) return value;
         String translated = TEXT.get(value);
         if (translated != null) return translated;
         String trimmed = value.trim();
