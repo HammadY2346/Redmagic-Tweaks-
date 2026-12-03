@@ -25,6 +25,7 @@ import com.google.android.material.chip.ChipGroup;
 import com.google.android.material.materialswitch.MaterialSwitch;
 import com.hammad.redmagictweaks.LogStore;
 import com.hammad.redmagictweaks.R;
+import com.hammad.redmagictweaks.L;
 
 import java.io.File;
 import java.io.OutputStream;
@@ -32,8 +33,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.List;
 
-public class LogActivity extends BaseActivity {
-    @Override protected void onSettingsChanged() { reload(); }
+public class LogActivity extends AppCompatActivity {
     private final List<String> all = new ArrayList<>();
     private final List<String> shown = new ArrayList<>();
     private int filter = 0; // 0 all, 1 errors, 2 hook installs
@@ -52,7 +52,7 @@ public class LogActivity extends BaseActivity {
             if (id == R.id.action_copy) {
                 ClipboardManager cm = getSystemService(ClipboardManager.class);
                 cm.setPrimaryClip(ClipData.newPlainText((com.hammad.redmagictweaks.BuildConfig.APP_NAME + " log"), String.join("\n", shown)));
-                Toast.makeText(this, com.hammad.redmagictweaks.RussianText.t("Copied"), Toast.LENGTH_SHORT).show();
+                Toast.makeText(this, L.t(this, "Copied"), Toast.LENGTH_SHORT).show();
                 return true;
             }
             if (id == R.id.action_share) { shareTxt(); return true; }
@@ -65,7 +65,7 @@ public class LogActivity extends BaseActivity {
         logSwitch.setOnCheckedChangeListener((b, on) -> {
             if (on == LogStore.enabled(this)) return;
             LogStore.setEnabled(this, on);
-            Toast.makeText(this, com.hammad.redmagictweaks.RussianText.t(on ? "Logging on" : "Logging off"), Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, L.t(this, on ? "Logging on" : "Logging off"), Toast.LENGTH_SHORT).show();
             reload();
         });
         ChipGroup filters = findViewById(R.id.filters);
@@ -86,7 +86,7 @@ public class LogActivity extends BaseActivity {
 
     /** The lines shown (current filter) as a .txt file through the share sheet. */
     private void shareTxt() {
-        if (shown.isEmpty()) { Toast.makeText(this, com.hammad.redmagictweaks.RussianText.t("Nothing to share"), Toast.LENGTH_SHORT).show(); return; }
+        if (shown.isEmpty()) { Toast.makeText(this, L.t(this, "Nothing to share"), Toast.LENGTH_SHORT).show(); return; }
         try {
             File f = LogStore.exportTxt(this, shown, filterName());
             Uri u = FileProvider.getUriForFile(this, getPackageName() + ".files", f);
@@ -97,13 +97,13 @@ public class LogActivity extends BaseActivity {
             s.setClipData(ClipData.newRawUri(f.getName(), u));
             startActivity(Intent.createChooser(s, "Share " + f.getName()));
         } catch (Throwable t) {
-            Toast.makeText(this, com.hammad.redmagictweaks.RussianText.t("Can't share the log: ") + t.getMessage(), Toast.LENGTH_LONG).show();
+            Toast.makeText(this, "Can't share the log: " + t.getMessage(), Toast.LENGTH_LONG).show();
         }
     }
 
     /** The lines shown as Download/<app>-log-<time>.txt (no storage permission needed). */
     private void saveTxt() {
-        if (shown.isEmpty()) { Toast.makeText(this, com.hammad.redmagictweaks.RussianText.t("Nothing to save"), Toast.LENGTH_SHORT).show(); return; }
+        if (shown.isEmpty()) { Toast.makeText(this, L.t(this, "Nothing to save"), Toast.LENGTH_SHORT).show(); return; }
         String name = LogStore.txtName();
         try {
             ContentValues cv = new ContentValues();
@@ -115,9 +115,9 @@ public class LogActivity extends BaseActivity {
             try (OutputStream out = getContentResolver().openOutputStream(u)) {
                 out.write(LogStore.txt(this, shown, filterName()).getBytes(StandardCharsets.UTF_8));
             }
-            Toast.makeText(this, com.hammad.redmagictweaks.RussianText.t("Saved Download/") + name, Toast.LENGTH_LONG).show();
+            Toast.makeText(this, "Saved Download/" + name, Toast.LENGTH_LONG).show();
         } catch (Throwable t) {
-            Toast.makeText(this, com.hammad.redmagictweaks.RussianText.t("Can't save the log: ") + t.getMessage(), Toast.LENGTH_LONG).show();
+            Toast.makeText(this, "Can't save the log: " + t.getMessage(), Toast.LENGTH_LONG).show();
         }
     }
 
