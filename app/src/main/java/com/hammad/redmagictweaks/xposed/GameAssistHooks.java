@@ -24,6 +24,8 @@ final class GameAssistHooks {
 
     static void install(ClassLoader cl) {
         unfreeze(cl);
+        // Do not hook QSTile.isAppEnable(): it represents each tile's own enabled state,
+        // not merely whether the plugin is supported by the current game.
         superResolution(cl);
         dialogs(cl);
         activeMode(cl);
@@ -269,55 +271,76 @@ final class GameAssistHooks {
         Lx.i("GameAssist: active-mode hooks " + n);
     }
 
-    /** Every plugin / overlay feature enabled for every package, plus the plugin-list entry for unsupported games. */
+    /** GAME_UNFREEZE is separate; GAME_ALL_PLUGINS must never override a user's per-plugin on/off choice. */
+    private static boolean allPluginsOn() { return Cfg.on(Features.GAME_UNFREEZE); }
+
+    /**
+     * PluginConfig has a second gate besides isPluginEnable(): its catalogue/list method.
+     * Firmware builds commonly obfuscate this to g(Context). Discover IDs from catalogue-related
+     * static fields rather than relying on a hard-coded list of plugin names.
+     */
+    private static void pluginCatalogue(Class<?> pc) {
+        java.lang.reflect.Method method = H.resolveAny(pc, java.util.List.class, H.types(Context.class),
+                "getPluginList", "getPlugins", "g");
+        if (method == null) {
+            Lx.w("GameAssist: plugin catalogue method not found; hidden plugin IDs cannot be added on this firmware");
+            return;
+        }
+        H.hook(method, new XC_MethodHook() {
+            private boolean logged;
+            @Override protected void afterHookedMethod(MethodHookParam p) {
+                if (!Cfg.on(Features.GAME_ALL_PLUGINS)) return;
+                Object result = p.getResult();
+                if (!(result instanceof java.util.List)) return;
+                java.util.List<?> current = (java.util.List<?>) result;
+                java.util.List<String> expanded = Eq.withAllPlugins(current, pc);
+                if (expanded == null) return;
+                p.setResult(expanded);
+                if (!logged) {
+                    logged = true;
+                    Lx.i("GameAssist: plugin catalogue expanded " + current.size() + " -> " + expanded.size()
+                            + " (added " + (expanded.size() - current.size()) + " firmware IDs)");
+                }
+            }
+        });
+        Lx.i("GameAssist: plugin catalogue hook installed: " + method.getName());
+    }
+
+    /** Every plugin / overlay feature enabled for every package. */
     private static void unfreeze(ClassLoader cl) {
         Class<?> pc = H.cls(cl, PLUGIN_CONFIG);
         if (pc != null) {
-            final java.util.Set<String> seen = java.util.Collections.synchronizedSet(new java.util.HashSet<String>());
-            XC_MethodHook on = new XC_MethodHook() {
-                @Override protected void beforeHookedMethod(MethodHookParam p) {
-                    if (!Cfg.on(Features.GAME_UNFREEZE) && !Cfg.on(Features.GAME_EQ_ANY)) return;
-                    if (p.args.length > 1 && p.args[1] instanceof String && seen.add((String) p.args[1]))
-                        Lx.i("GameAssist: plugin " + p.args[1] + " -> on");
-                    p.setResult(true);
-                }
-            };
-            int n = 0;
-            if (H.hook(H.resolveAny(pc, boolean.class, H.types(Context.class, String.class), "isPluginEnable", "k"), on)) n++;
-            if (H.hook(H.resolveAny(pc, boolean.class, H.types(Context.class, String.class, String.class), "isPluginEnable", "l"), on)) n++;
-            if (H.hook(H.resolveAny(pc, boolean.class, H.types(Context.class, String.class, String.class, boolean.class), "isPluginEnable"), on)) n++;
-            Lx.i("GameAssist: plugin eligibility hooks " + n + "/3");
-
-            final Class<?> config = pc;
-            H.hook(H.resolveAny(pc, java.util.List.class, H.types(Context.class), "g"), new XC_MethodHook() {
-                private boolean logged;
-                @Override protected void afterHookedMethod(MethodHookParam p) {
-                    if (!Cfg.on(Features.GAME_EQ_ANY)) return;
-                    Object r = p.getResult();
-                    if (!(r instanceof java.util.List)) return;
-                    java.util.List<String> add = Eq.withEq((java.util.List<?>) r, config);
-                    if (add == null) return;
-                    p.setResult(add);
-                    if (!logged) {
-                        logged = true;
-                        Lx.i("GameAssist: plugin list + discovered plugin IDs (" + ((java.util.List<?>) r).size() + " -> " + add.size() + ")");
-                    }
-                }
-            });
+            // isPluginEnable(Context, String)            -> firmware 11.0.11: k(Context, String)
+            H.constant(pc, "isPluginEnable", boolean.class, H.types(Context.class, String.class), true, GameAssistHooks::allPluginsOn);
+            // isPluginEnable(Context, String, String)    -> l(Context, String, String)
+            // global firmware (checked on 10.5.8 GB) has isPluginEnable(Context, String, String, boolean) instead; only by its
+            // real name, so the signature fallback never grabs an unrelated obfuscated method on China firmware
+            java.lang.reflect.Method four = H.find(pc, "isPluginEnable", Context.class, String.class, String.class, boolean.class);
+            if (four != null) {
+                H.hook(four, new XC_MethodHook() {
+                    @Override protected void beforeHookedMethod(MethodHookParam p) { if (allPluginsOn()) p.setResult(true); }
+                });
+                Lx.i("GameAssist: isPluginEnable(Context, String, String, boolean) hooked (global layout)");
+            } else {
+                H.constant(pc, "isPluginEnable", boolean.class, H.types(Context.class, String.class, String.class), true, GameAssistHooks::allPluginsOn);
+            }
         }
+        // PluginConfig has a separate catalogue gate; expand it only for the all-plugins option.
+        if (pc != null) pluginCatalogue(pc);
+        // Bundle flags exchanged between Game Assist and its plugins.
         XC_MethodHook bundleHook = new XC_MethodHook() {
             @Override protected void afterHookedMethod(MethodHookParam p) {
                 Object k = p.args[0];
-                if (Cfg.on(Features.GAME_UNFREEZE)) {
-                    if ("is_need_show_linkview".equals(k) || "isMacroEnable".equals(k) || "isPackageEnable".equals(k)) p.setResult(true);
-                } else if (Cfg.on(Features.GAME_EQ_ANY) && k instanceof String && Eq.isEq((String) k)) {
+                if (Cfg.on(Features.GAME_UNFREEZE)
+                        && ("is_need_show_linkview".equals(k) || "isMacroEnable".equals(k) || "isPackageEnable".equals(k))) {
                     p.setResult(true);
-                    Lx.i("GameAssist: audio plugin flag " + k + " -> true");
+                    return;
                 }
             }
         };
         H.hook(H.find(BaseBundle.class, "getBoolean", String.class), bundleHook);
         H.hook(H.find(BaseBundle.class, "getBoolean", String.class, boolean.class), bundleHook);
+        // Panel bottom bar: always show the shoulder-key button (SubViewController.initView -> o(ViewGroup))
         Class<?> svc = H.cls(cl, "cn.nubia.gameassist.operation.SubViewController");
         if (svc != null) {
             H.hook(H.resolveAny(svc, void.class, H.types(android.view.ViewGroup.class), "initView", "o"), new XC_MethodHook() {
@@ -333,7 +356,7 @@ final class GameAssistHooks {
                 }
             });
         }
-        Lx.i("GameAssist: plugin hooks ready");
+        Lx.i("GameAssist: unfreeze hooks ready");
     }
 
     /** Super Resolution + Diablo coexistence, no auto-disable. */
