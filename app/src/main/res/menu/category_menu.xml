@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <item android:id="@+id/action_advanced" android:title="@string/loc_1279" android:checkable="true" app:showAsAction="never" />
-    <item android:id="@+id/action_detailed" android:title="@string/loc_0479" android:checkable="true" app:showAsAction="never" />
-    <item android:id="@+id/action_oneui_home" android:title="@string/loc_0744" android:checkable="true" app:showAsAction="never" />
-    <item android:id="@+id/action_new_badges" android:title="@string/loc_0906" app:showAsAction="never" />
-    <item android:id="@+id/action_global" android:title="@string/loc_0629" android:checkable="true" app:showAsAction="never" />
-    <item android:id="@+id/action_reset_page" android:title="@string/loc_1169" app:showAsAction="never" />
-</menu>

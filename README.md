@@ -13,22 +13,13 @@ explains every setting in place, and a **fail-safe** brings the phone back to st
   <img src="docs/images/app-3-status-bar.png" width="32%" alt="Status bar category with its live preview">
 </p>
 
-**Latest: [v1.2.0](../../releases/latest)** · English and Русский
+**Latest: [v1.3.0](../../releases/latest)** · English and Русский
 
-## What's new in v1.2
+## What's new in v1.3
 
-- **Русский язык**: ⋮ → **App language** switches the whole app to Russian. Every sentence is Russian before the screen is drawn.
-- **The One UI layouts are back**: the one-tap One UI 8 look, One UI 8 Control Center, lock screen and AOD clocks,
-  volume panel, power menu, System UI font, and the drawer's own app order.
-- **Gaming**: frame interpolation in every game with its target refresh rate, game full screen, Game view, every Game
-  Space plugin in every game, launch boost, Game Assist defer, Game Lab AI speed.
-- **Lock screen & AOD**: your own video on the lock screen and AOD, AOD clock position.
-- **Battery & charging**: battery health page, charge separation at 100 %, the China firmware's charging animations
-  (golden staff, CAMELLYA pink lotus, blue ring, crystal cube) and charging that follows the theme.
-- **Launcher**: icon packs (installed, from a zip / theme file, or two built-in One UI 8 sets), icon shape, icon size, label size, hidden labels,
-  folder columns and rows. Icon pack and icon shape also apply on third-party launchers (tick One UI Home in LSPosed).
-- **Android 15 China (10.5.6 / 10.5.8)**: brightness bar shape and Game Space Free display.
-- **System**: Google international mode.
+- **Native Русский язык / English selector**: ⋮ → **App language** uses Android's native per-app locale API (`AppCompatDelegate.setApplicationLocales` and resource-backed strings) to switch the entire app without changing your phone's language or resetting tweak settings.
+- **Show all Game Space plugins (including Sound Equalizer)**: discovers hidden firmware plugin IDs from `PluginConfig` (including `sound_effect` / Sound Equalizer) and shows them in Game Assist while keeping every plugin's own on/off switch independent.
+- **Built on v1.2**: includes all v1.2 features — One UI 8 layouts & Control Center, lock screen and AOD video wallpaper, CN charging animations (golden staff, CAMELLYA pink lotus, blue ring, crystal cube, follow the theme), icon packs (installed, zip/theme, two built-in One UI 8 sets) & icon shape on third-party launchers including One UI Home, Game view & frame interpolation, Android 15 China (10.5.6 / 10.5.8) fixes, battery health & charge separation, and Google international mode.
 
 ## Supported phones
 
@@ -45,7 +36,8 @@ explains every setting in place, and a **fail-safe** brings the phone back to st
 
 ## Install
 
-1. Download the APK from [Releases](../../releases) and install it.
+1. Download the APK from [Releases](../../releases) and install it. This repository publishes the app and docs only —
+   the source stays private.
 2. In LSPosed, enable **RedMagic Tweaks** and tick every app in its recommended scope (System Framework, System UI,
    launcher, Game Space apps, Settings, Theme Store and the rest). LSPosed may warn about system apps; that is expected.
 3. Reboot once.
@@ -85,20 +77,10 @@ RedMagic Tweaks has a fail-safe:
   - boot into your root manager's safe mode, which turns off LSPosed and every module
 - **Logs**: turn on Record logs in the app, reproduce the problem, then Share as .txt and attach it to an issue.
 
-## Building
+## Source
 
-```sh
-./gradlew assemblePublicRelease
-```
-
-The APK lands in `app/build/outputs/apk/public/release/`. Without a signing key it is signed with the debug key. CI
-(`.github/workflows/build.yml`) builds every push and publishes a release for every `v*` tag, or when it is run by hand
-from the Actions page with a version in "release". `Previews` renders the
-app's look previews with Robolectric so drawings can be checked without a phone.
-
-Source layout: `app/src/main/java/com/hammad/redmagictweaks/` holds the settings app and the feature catalogue,
-`xposed/` the hooks (`Entry` dispatches per app, one `*Hooks` class per app), `*Art` classes the drawing code shared by
-the hooks and the previews.
+This public repo is **RedMagic Tweaks** releases and documentation only (README, release notes, screenshots). The
+application source is not published here. Install builds from [Releases](../../releases).
 
 ## Credits
 
@@ -118,5 +100,4 @@ Artwork and trademarks belong to their owners.
 
 ## License
 
-[GNU General Public License v3.0](LICENSE). Bundled third-party assets keep their own licences (see
-`app/src/main/assets/licenses`).
+[GNU General Public License v3.0](LICENSE). Bundled third-party assets in the APK keep their own licences.
