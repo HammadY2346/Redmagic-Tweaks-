@@ -1667,4 +1667,6 @@
     <string name="loc_1644" formatted="false">System UI font</string>
     <string name="loc_1645" formatted="false">Lock screen clock font</string>
     <string name="loc_1646" formatted="false">Import a clock font file…</string>
+    <string name="game_all_plugins_title">Every plugin in every game</string>
+    <string name="game_all_plugins_desc">Allows every plugin for every game and adds plugin IDs discovered in the firmware catalogue when the ROM hides them. Each plugin keeps its own on/off switch. Unsupported plugins may appear but may not function on this ROM or in every game. Restart Game Assist after changing.</string>
 </resources>
