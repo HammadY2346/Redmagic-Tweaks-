@@ -1,11 +1,8 @@
 # RedMagic Tweaks
 
-An LSPosed module and settings app for **REDMAGIC** phones. About 315 tweaks for the status bar, Control Center,
-lock screen and always-on display, notifications, volume and power menu, the stock launcher and its recent apps,
-Game Space, charging and fingerprint animations, boot animations and system extras.
+An LSPosed module and settings app for **REDMAGIC** phones. Status bar, Control Center, lock screen and always-on display, notifications, volume and power menu, the stock launcher and recent apps, Game Space, charging and fingerprint animations, `.MTZ`/`.ZMTP` themes, boot animations and system extras.
 
-Every tweak is **off** until you turn it on, every visual option shows a **preview before you apply it**, Detailed mode
-explains every setting in place, and a **fail-safe** brings the phone back to stock if something goes wrong.
+Every tweak is **off** until you turn it on, every visual option shows a **preview before you apply it**, Detailed mode explains every setting in place, and a **fail-safe** brings the phone back to stock if something goes wrong.
 
 > Not affiliated with nubia, ZTE or REDMAGIC. REDMAGIC is their trademark.
 
@@ -13,20 +10,24 @@ explains every setting in place, and a **fail-safe** brings the phone back to st
   <img src="docs/images/app-3-status-bar.png" width="32%" alt="Status bar category with its live preview">
 </p>
 
-**Latest: [v1.3.0](../../releases/latest)** · English and Русский
+**Latest: [v1.4.0](../../releases/latest)** · English and Русский
 
-## What's new in v1.3
+## What's new in v1.4
 
-- **Native Русский язык / English selector**: ⋮ → **App language** uses Android's native per-app locale API (`AppCompatDelegate.setApplicationLocales` and resource-backed strings) to switch the entire app without changing your phone's language or resetting tweak settings.
-- **Show all Game Space plugins (including Sound Equalizer)**: discovers hidden firmware plugin IDs from `PluginConfig` (including `sound_effect` / Sound Equalizer) and shows them in Game Assist while keeping every plugin's own on/off switch independent.
-- **Built on v1.2**: includes all v1.2 features — One UI 8 layouts & Control Center, lock screen and AOD video wallpaper, CN charging animations (golden staff, CAMELLYA pink lotus, blue ring, crystal cube, follow the theme), icon packs (installed, zip/theme, two built-in One UI 8 sets) & icon shape on third-party launchers including One UI Home, Game view & frame interpolation, Android 15 China (10.5.6 / 10.5.8) fixes, battery health & charge separation, and Google international mode.
+- **New default App UI layout + switcher**: defaults to the redesigned 3-tab floating capsule layout (`One UI · Floating Nav`), with the App appearance switcher (`Look & feel` / ⋮ → **App appearance**) keeping all 6 layouts selectable anytime.
+- **Xiaomi `.MTZ` / `.MTX` 3D Icon Engine & `.ZMTP` Converter**: Built-in **MTZ Theme Studio** imports `.MTZ`/`.MTX`/`.ZIP` themes, applies 3D icons system-wide (stock + third-party launchers), and converts `.MTZ`/`.MTX` into native RedMagic `.ZMTP` themes.
+- **UI polish & Control Center upgrades**: One UI 8.5 Control Center refinements, **Landscape Quick Panel fix** (restores the top 2 pills & Settings gear in landscape), Dynamic Island / Live Pill, standard Liquid Glass presets, notification blur corners & heads-up rim fixes, and 3D workspace page transitions.
+- **Everyday QoL, Audio & Privacy**: screen-off Volume track skip & Power torch, Volume cursor & always-media volume, Bluetooth per-device volume memory & auto-resume, notification cooldown & keyword mute, auto-strip URL tracking params, clipboard auto-clear, and per-game auto Charge Separation.
+- **Multi-build stability**: RedMagicOS `11.0.9` / `11.0.11` / `11.0.12` CN & Global Android 15–16 hook compatibility and ART charging animation stability fix.
+
+> Looking for the standalone RedMagic 12 Pro+ (`12.0.21`) GameSpace port? Check out [HammadY2346/RM12-GameSpace-Port](https://github.com/HammadY2346/RM12-GameSpace-Port).
 
 ## Supported phones
 
 | Phone | Firmware | Status |
 |---|---|---|
 | REDMAGIC 10S Pro / 10 Pro (NX789J) | **Global / EEA RedMagic OS 11** (Android 16) | Supported. Every hook is checked against the global firmware (11.0.4) |
-| REDMAGIC 10S Pro / 10 Pro (NX789J) | China RedMagic OS 11.0.11 (Android 16) | Works (the app was developed on it). The build offers the same tweaks as on global; the few China-only extras (Phone Manager, Magic Voice, screen cast extras, the Chinese installer) are not included |
+| REDMAGIC 10S Pro / 10 Pro (NX789J) | China RedMagic OS `11.0.12` / `11.0.11` (Android 16) | Works (tested on `11.0.12` / `11.0.11`). China-only extras (Phone Manager, Magic Voice, screen cast extras, the Chinese installer) are not included |
 | Other REDMAGIC models | RedMagic OS 10 / 11 | Not tested. Most hooks look classes up by name and skip what they can't find, so a tweak may simply do nothing |
 
 ## Requirements
@@ -48,19 +49,19 @@ explains every setting in place, and a **fail-safe** brings the phone back to st
 
 | Category | Highlights |
 |---|---|
-| **Looks** | One UI 8 look or back to stock in one tap, saved layouts you can switch between, export and import |
-| **Status bar** | Clock fonts, size, colour, seconds and date · battery shapes and readouts · 16 icon packs · Wi-Fi and signal styles · network speed · notification icon limit and "+N" count |
-| **Quick panel** | Split shade (Control Center) with the One UI 8 layout, columns, gaps, slider position and style · tile and slider colours · classic panel grids, tile shapes and finishes |
-| **Notifications** | Card finishes, corners and opacity · no automatic heads-up · keep after unlock · original app icons |
-| **Lock screen & AOD** | One UI lock and AOD clocks · your own video on the lock screen and AOD · AOD clock position · clock and date colours, size, position and rotation · hide widgets and hints · double-tap to sleep · AOD seconds, date, brightness and burn-in protection |
-| **Fingerprint** | Unlock animations (stock, collab and originals) · import your own frames · idle icon styles, colours and size · collaboration styles |
-| **Volume & power** | Volume bar width, height, shape, colours and gradients, icon place, level number, side, position and timeout · power menu button finish, position, layout and dim · no high-volume warning · volume in Do Not Disturb |
-| **Charging & battery** | Charging animations (stock, collab and four originals) · import your own frames · charging readout on the lock screen · ultra power saving · charge separation (also at 100 %) · battery health page |
+| **Looks** | One UI 8 / Liquid Glass / Cyber Neon / AquaCore looks or back to stock in one tap, saved layouts you can switch between, export and import |
+| **Status bar** | Clock fonts, size, colour, seconds and date · Dynamic Island / Live Pill · battery shapes and readouts · 16 icon packs · Wi-Fi and signal styles · network speed · notification icon limit and "+N" count |
+| **Quick panel** | Split shade (Control Center) with One UI 8.5 refinements & Landscape Quick Panel fix · columns, gaps, slider position and style · tile and slider colours · Liquid Glass presets · classic panel grids, tile shapes and finishes |
+| **Notifications** | Card finishes, blur corners, heads-up blur & rim fixes · notification cooldown · keyword mute · keep after unlock · original app icons |
+| **Lock screen & AOD** | One UI lock and AOD clocks · AquaCore & Deuterium clean-room clocks · your own video on the lock screen and AOD · AOD clock position · clock and date colours, size, position and rotation · hide widgets and hints · double-tap to sleep · AOD seconds, date, brightness and burn-in protection |
+| **Fingerprint** | Built-in procedural & imported unlock animations · idle icon styles, colours and size · collaboration styles |
+| **Volume & power** | Volume bar width, height, shape, colours and gradients, icon place, level number, side, position and timeout · Volume cursor & always-media · screen-off Volume track skip & Power torch · power menu button finish, position, layout and dim · no high-volume warning · volume in Do Not Disturb |
+| **Charging & battery** | Built-in procedural & imported charging animations · charging readout on the lock screen · ultra power saving · charge separation (also at 100 %, plus per-game auto) · battery health page |
 | **Display & performance** | Auto refresh rate up to the panel's top rate (144 Hz stock, 165 Hz with a panel mod on Android 16) · force refresh rate in every app, 60 Hz in video apps · screen timeout 30 min / never · small windows for every app |
-| **Home, drawer & recents** | Icon packs (also from a zip / theme file), icon shape and size · horizontal paged app drawer with your own order · grid, dock, labels and folders · **recent apps styles: carousel, stack, cover flow, grid, list** |
-| **Gaming** | Frame interpolation in every game · game full screen · Game view · Game Assist in every app · macros and combos in any game · Super Resolution with Diablo mode · key mapping and fan light options |
+| **Home, drawer & recents** | **Xiaomi `.MTZ` / `.MTX` 3D Icon Engine & `.ZMTP` Theme Converter** · icon packs (zip/theme, built-in sets), icon shape and size · horizontal paged app drawer with your own order · 3D workspace page transitions · grid, dock, labels and folders · **recent apps styles: carousel, stack, cover flow, grid, list** |
+| **Gaming** | Frame interpolation in every game · game full screen · Game view · Game Assist in every app · macros and combos in any game · Super Resolution with Diablo mode · key mapping and fan light options · per-game auto Charge Separation |
 | **Fonts, themes & boot** | Lock clock font import · boot animations (RisingOS set plus your own) · Theme Store collaboration packs |
-| **System & apps** | Settings extras · Google international mode · gestures · NFC · app cloning · airplane mode keeps Wi-Fi / Bluetooth · block ZTE telemetry |
+| **System & apps** | Settings extras · Google international mode · gestures · NFC · Bluetooth per-device volume memory & auto-resume · auto-strip URL tracking params · smart clipboard auto-clear · app cloning · airplane mode keeps Wi-Fi / Bluetooth · block ZTE telemetry |
 | **Advanced** | Screenshots in protected apps, no thermal throttling of the refresh rate, phantom-process limit off and other tweaks that need care |
 
 ## If something goes wrong
@@ -80,7 +81,7 @@ RedMagic Tweaks has a fail-safe:
 ## Source
 
 This public repo is **RedMagic Tweaks** releases and documentation only (README, release notes, screenshots). The
-application source is not published here. Install builds from [Releases](../../releases).
+application source stays private in `HammadY2346/rm-tweaks`. Install builds from [Releases](../../releases).
 
 ## Credits
 
@@ -91,7 +92,7 @@ application source is not published here. Install builds from [Releases](../../r
 | [RisingOS Revived](https://github.com/RisingOS-Revived) | Battery shapes, Wi-Fi and signal artwork, fingerprint icons and animations (Apache 2.0, notices in `app/src/main/assets/licenses`), boot animations (via nubia-ly) |
 | **RedMagic Helper** by 酷安@卒迹 | Game Space hook targets (Game Assist everywhere, macros, Super Resolution with Diablo, combo and AI trigger speed). RedMagic Tweaks re-implements these hooks |
 | Icon pack authors | Acherus, Aurora, Circular, Filled, Gradicon, Kai, Lorn, Nostalgic, OxygenOS, Outline, Plumpy, Pavlova UI, Rounded, Sam, Victor, Xperia (via nubia-ly) |
-| [Iconify](https://github.com/Mahmud0808/Iconify) by Mahmud0808 | Inspiration for an organised customisation app |
+| **Mahmud0808** ([Iconify](https://github.com/Mahmud0808/Iconify)) & **Austin Young** | Inspiration for floating pill nav, bento showcase, segmented cards, and clean-room shade blur / toast / neon concepts |
 | [Inter](https://rsms.me/inter/) (Rasmus Andersson), [Poppins](https://github.com/itfoundry/Poppins) (Indian Type Foundry) | The app's font, SIL Open Font License 1.1 |
 | [Vector / LSPosed](https://github.com/JingMatrix/Vector), [Xposed API](https://api.xposed.info/) | Hook framework |
 | Android Open Source Project, Material Components for Android | Platform and UI library, Apache License 2.0 |
