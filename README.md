@@ -7,7 +7,9 @@ Every tweak is **off** until you turn it on, every visual option shows a **previ
 > Not affiliated with nubia, ZTE or REDMAGIC. REDMAGIC is their trademark.
 
 <p align="center">
-  <img src="docs/images/app-3-status-bar.png" width="32%" alt="Status bar category with its live preview">
+  <img src="docs/images/app-1-home.png" width="30%" alt="RedMagic Tweaks Home">
+  <img src="docs/images/app-3-status-bar.png" width="30%" alt="Status bar category with its live preview">
+  <img src="docs/images/app-4-quick-panel.png" width="30%" alt="Quick panel Control Center with live preview">
 </p>
 
 **Latest: [v1.5.0](../../releases/latest)** · English and Русский
