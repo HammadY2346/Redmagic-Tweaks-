@@ -19,8 +19,6 @@ Every tweak is **off** until you turn it on, every visual option shows a **previ
 - **Stability & Hook Fixes**: fixed `ArrayIndexOutOfBoundsException` on 1-arg `*icon*` hooks in `SensorFingerprintHooks`, and added missing-font caching & strict clock-face gating from v1.4.0 user logs.
 - **Includes everything from v1.4**: 3-tab floating capsule layout (`One UI · Floating Nav`) + 6-layout switcher, One UI 8.5 Control Center + Landscape Quick Panel fix, Dynamic Island / Live Pill, `.MTZ`/`.MTX` → `.ZMTP` converter, 3D workspace transitions, volume/power QoL shortcuts, Bluetooth per-device volume memory, notification cooldown & keyword mute, URL tracker stripping, clipboard auto-clear, and per-game auto Charge Separation.
 
-> Looking for the standalone RedMagic 12 Pro+ (`12.0.21`) GameSpace port? Check out [HammadY2346/RM12-GameSpace-Port](https://github.com/HammadY2346/RM12-GameSpace-Port).
-
 ## Supported phones
 
 | Phone | Firmware | Status |
