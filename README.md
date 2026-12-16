@@ -10,15 +10,14 @@ Every tweak is **off** until you turn it on, every visual option shows a **previ
   <img src="docs/images/app-3-status-bar.png" width="32%" alt="Status bar category with its live preview">
 </p>
 
-**Latest: [v1.4.0](../../releases/latest)** · English and Русский
+**Latest: [v1.5.0](../../releases/latest)** · English and Русский
 
-## What's new in v1.4
+## What's new in v1.5
 
-- **New default App UI layout + switcher**: defaults to the redesigned 3-tab floating capsule layout (`One UI · Floating Nav`), with the App appearance switcher (`Look & feel` / ⋮ → **App appearance**) keeping all 6 layouts selectable anytime.
-- **Xiaomi `.MTZ` / `.MTX` 3D Icon Engine & `.ZMTP` Converter**: Built-in **MTZ Theme Studio** imports `.MTZ`/`.MTX`/`.ZIP` themes, applies 3D icons system-wide (stock + third-party launchers), and converts `.MTZ`/`.MTX` into native RedMagic `.ZMTP` themes.
-- **UI polish & Control Center upgrades**: One UI 8.5 Control Center refinements, **Landscape Quick Panel fix** (restores the top 2 pills & Settings gear in landscape), Dynamic Island / Live Pill, standard Liquid Glass presets, notification blur corners & heads-up rim fixes, and 3D workspace page transitions.
-- **Everyday QoL, Audio & Privacy**: screen-off Volume track skip & Power torch, Volume cursor & always-media volume, Bluetooth per-device volume memory & auto-resume, notification cooldown & keyword mute, auto-strip URL tracking params, clipboard auto-clear, and per-game auto Charge Separation.
-- **Multi-build stability**: RedMagicOS `11.0.9` / `11.0.11` / `11.0.12` CN & Global Android 15–16 hook compatibility and ART charging animation stability fix.
+- **MTZ Theme Studio Fixes & 60 FPS 3D MAML Icons**: fixed nested `icons` extraction so `.MTZ` themes with `preview/` or `wallpaper/` folders no longer fail with *"no icons found"*; added a live 60 FPS 3D MAML fancy icon engine (animated clock hands, live calendar, spring animations, RedMagic stock app aliases), an 18-step `<IconFilters>` compositor + pipeline inspector, per-app custom icon picker, and an always-visible **Restore stock icons** button/dialog.
+- **In-App GitHub Update Checker**: checks GitHub Releases automatically on launch (every 6 hours, toggleable in Settings) and manually from **Settings** or **About & credits**, showing a Home update banner, changelog, and direct APK download button.
+- **Stability & Hook Fixes**: fixed `ArrayIndexOutOfBoundsException` on 1-arg `*icon*` hooks in `SensorFingerprintHooks`, and added missing-font caching & strict clock-face gating from v1.4.0 user logs.
+- **Includes everything from v1.4**: 3-tab floating capsule layout (`One UI · Floating Nav`) + 6-layout switcher, One UI 8.5 Control Center + Landscape Quick Panel fix, Dynamic Island / Live Pill, `.MTZ`/`.MTX` → `.ZMTP` converter, 3D workspace transitions, volume/power QoL shortcuts, Bluetooth per-device volume memory, notification cooldown & keyword mute, URL tracker stripping, clipboard auto-clear, and per-game auto Charge Separation.
 
 > Looking for the standalone RedMagic 12 Pro+ (`12.0.21`) GameSpace port? Check out [HammadY2346/RM12-GameSpace-Port](https://github.com/HammadY2346/RM12-GameSpace-Port).
 
