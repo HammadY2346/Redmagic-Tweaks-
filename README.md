@@ -19,6 +19,8 @@ Every tweak is **off** until you turn it on, every visual option shows a **previ
 - **Stability & Hook Fixes**: fixed `ArrayIndexOutOfBoundsException` on 1-arg `*icon*` hooks in `SensorFingerprintHooks`, and added missing-font caching & strict clock-face gating from v1.4.0 user logs.
 - **Includes everything from v1.4**: 3-tab floating capsule layout (`One UI · Floating Nav`) + 6-layout switcher, One UI 8.5 Control Center + Landscape Quick Panel fix, Dynamic Island / Live Pill, `.MTZ`/`.MTX` → `.ZMTP` converter, 3D workspace transitions, volume/power QoL shortcuts, Bluetooth per-device volume memory, notification cooldown & keyword mute, URL tracker stripping, clipboard auto-clear, and per-game auto Charge Separation.
 
+> Looking for the standalone RedMagic 12 Pro+ (`12.0.21`) GameSpace port? Check out [HammadY2346/RM12-GameSpace-Port](https://github.com/HammadY2346/RM12-GameSpace-Port).
+
 ## Supported phones
 
 | Phone | Firmware | Status |
@@ -34,8 +36,7 @@ Every tweak is **off** until you turn it on, every visual option shows a **previ
 
 ## Install
 
-1. Download the APK from [Releases](../../releases) and install it. This repository publishes the app and docs only —
-   the source stays private.
+1. Download the APK from [Releases](../../releases) and install it.
 2. In LSPosed, enable **RedMagic Tweaks** and tick every app in its recommended scope (System Framework, System UI,
    launcher, Game Space apps, Settings, Theme Store and the rest). LSPosed may warn about system apps; that is expected.
 3. Reboot once.
@@ -74,11 +75,6 @@ RedMagic Tweaks has a fail-safe:
   - untick RedMagic Tweaks in LSPosed and reboot
   - boot into your root manager's safe mode, which turns off LSPosed and every module
 - **Logs**: turn on Record logs in the app, reproduce the problem, then Share as .txt and attach it to an issue.
-
-## Source
-
-This public repo is **RedMagic Tweaks** releases and documentation only (README, release notes, screenshots). The
-application source stays private in `HammadY2346/rm-tweaks`. Install builds from [Releases](../../releases).
 
 ## Credits
 
