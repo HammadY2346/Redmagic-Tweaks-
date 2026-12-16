@@ -78,20 +78,10 @@ RedMagic Tweaks has a fail-safe:
 
 ## Credits
 
-| Who | What RedMagic Tweaks uses |
-|---|---|
-| **Hammad Yasin** ([HammadY2346](https://github.com/HammadY2346)) | Author: NX789J research, the module and app |
-| **EliteDarkKaiser / Austin Young**, [nubia-ly](https://github.com/austineyoung2000/nubia-ly) | Quick Settings, status bar, clock, icon, notification, volume and power menu backends; fingerprint and charging catalogue; boot animation set. Used with permission |
-| [RisingOS Revived](https://github.com/RisingOS-Revived) | Battery shapes, Wi-Fi and signal artwork, fingerprint icons and animations (Apache 2.0, notices in `app/src/main/assets/licenses`), boot animations (via nubia-ly) |
-| **RedMagic Helper** by 酷安@卒迹 | Game Space hook targets (Game Assist everywhere, macros, Super Resolution with Diablo, combo and AI trigger speed). RedMagic Tweaks re-implements these hooks |
-| Icon pack authors | Acherus, Aurora, Circular, Filled, Gradicon, Kai, Lorn, Nostalgic, OxygenOS, Outline, Plumpy, Pavlova UI, Rounded, Sam, Victor, Xperia (via nubia-ly) |
-| **Mahmud0808** ([Iconify](https://github.com/Mahmud0808/Iconify)) & **Austin Young** | Inspiration for floating pill nav, bento showcase, segmented cards, and clean-room shade blur / toast / neon concepts |
-| [Inter](https://rsms.me/inter/) (Rasmus Andersson), [Poppins](https://github.com/itfoundry/Poppins) (Indian Type Foundry) | The app's font, SIL Open Font License 1.1 |
-| [Vector / LSPosed](https://github.com/JingMatrix/Vector), [Xposed API](https://api.xposed.info/) | Hook framework |
-| Android Open Source Project, Material Components for Android | Platform and UI library, Apache License 2.0 |
+- **Hammad Yasin** ([HammadY2346](https://github.com/HammadY2346)) — Author & developer: REDMAGIC 10S Pro (`NX789J`) research, RedMagic OS 11 Xposed hooks, MTZ 3D icon engine, One UI 8 & Control Center layouts, and app development.
 
 Artwork and trademarks belong to their owners.
 
 ## License
 
-[GNU General Public License v3.0](LICENSE). Bundled third-party assets in the APK keep their own licences.
+[GNU General Public License v3.0](LICENSE). Bundled open-source fonts and libraries keep their own licences (viewable in **About → Open-source licences** inside the app).
